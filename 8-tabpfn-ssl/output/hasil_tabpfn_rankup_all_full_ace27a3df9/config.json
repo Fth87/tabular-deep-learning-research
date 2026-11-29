@@ -1,0 +1,30 @@
+{
+  "mode": "full",
+  "args": [
+    "--pack",
+    "all",
+    "--datasets",
+    "nhanes,pendigits,superconductivity",
+    "--percents",
+    "1,10,30",
+    "--seeds",
+    "42,123,456",
+    "--steps",
+    "3000",
+    "--max-unlabeled",
+    "5000",
+    "--workers",
+    "2"
+  ],
+  "packages": [
+    "tabpfn==10.2.0",
+    "tabm==0.0.3"
+  ],
+  "weights_sha256": "ece4d67eadfea42eb0e610df5189bea60cb7f31073d81e9c7a019b76eacf0be3",
+  "data_sha256": "d6724d3a853d0076fd5f8716493267382159616675b436865be2d8d77515cff6",
+  "source_sha256": {
+    "stage8_common.py": "d304457495bbd00dfd370eae386da5a9cc3f9fd6fd0288b7686cd8ec8272129d",
+    "tabpfn_konteks.py": "213f3c9d3d654a8dd3b2d47a3c8e0dee8507421e1852ed103a5ad7a1db4e621b",
+    "tabpfn_rankup.py": "d5b279657b7fef746e0405f51b0d04f56d7006e2df84687ba0c0b3901406e285"
+  }
+}
