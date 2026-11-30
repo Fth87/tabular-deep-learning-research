@@ -1,0 +1,167 @@
+{
+  "methods": [
+    {
+      "dataset": "superconductivity",
+      "percent": 10,
+      "seed": 42,
+      "method": "tabpfn",
+      "selected_step": null,
+      "validation_history": [],
+      "validation": {
+        "mse": 150.19619750976562,
+        "mae": 7.671628952026367,
+        "r2": 0.874048113822937,
+        "spearman": 0.9253890668106258
+      },
+      "test": {
+        "mse": 163.61114501953125,
+        "mae": 7.646768569946289,
+        "r2": 0.8570719361305237,
+        "spearman": 0.913704995314481
+      }
+    },
+    {
+      "dataset": "superconductivity",
+      "percent": 10,
+      "seed": 42,
+      "method": "adapter_local",
+      "selected_step": 120,
+      "validation_history": [
+        {
+          "step": 60,
+          "validation": 150.24508666992188,
+          "supervised": -0.971213698387146,
+          "anchor": 0.028216008096933365,
+          "consistency": 0.0
+        },
+        {
+          "step": 120,
+          "validation": 149.9016876220703,
+          "supervised": -0.4318477511405945,
+          "anchor": 0.056366026401519775,
+          "consistency": 0.0
+        }
+      ],
+      "validation": {
+        "mse": 149.9016876220703,
+        "mae": 7.639458179473877,
+        "r2": 0.8742951154708862,
+        "spearman": 0.9257125889699408
+      },
+      "test": {
+        "mse": 163.2000732421875,
+        "mae": 7.610724449157715,
+        "r2": 0.8574310541152954,
+        "spearman": 0.9137881584011923
+      }
+    },
+    {
+      "dataset": "superconductivity",
+      "percent": 10,
+      "seed": 42,
+      "method": "adapter_random",
+      "selected_step": 120,
+      "validation_history": [
+        {
+          "step": 60,
+          "validation": 149.9856719970703,
+          "supervised": -0.8956334590911865,
+          "anchor": 0.023406583815813065,
+          "consistency": 0.0
+        },
+        {
+          "step": 120,
+          "validation": 149.52159118652344,
+          "supervised": -0.27106234431266785,
+          "anchor": 0.029086731374263763,
+          "consistency": 0.0
+        }
+      ],
+      "validation": {
+        "mse": 149.52159118652344,
+        "mae": 7.5974202156066895,
+        "r2": 0.874613881111145,
+        "spearman": 0.9258993729463593
+      },
+      "test": {
+        "mse": 162.99371337890625,
+        "mae": 7.571871757507324,
+        "r2": 0.8576112985610962,
+        "spearman": 0.9141766562734608
+      }
+    },
+    {
+      "dataset": "superconductivity",
+      "percent": 10,
+      "seed": 42,
+      "method": "adapter_neighbors",
+      "selected_step": 120,
+      "validation_history": [
+        {
+          "step": 60,
+          "validation": 150.1552734375,
+          "supervised": -0.9294102787971497,
+          "anchor": 0.023125331848859787,
+          "consistency": 0.0
+        },
+        {
+          "step": 120,
+          "validation": 150.04808044433594,
+          "supervised": -0.40065816044807434,
+          "anchor": 0.05291282385587692,
+          "consistency": 0.0
+        }
+      ],
+      "validation": {
+        "mse": 150.04808044433594,
+        "mae": 7.6362385749816895,
+        "r2": 0.8741723299026489,
+        "spearman": 0.9256024255001247
+      },
+      "test": {
+        "mse": 163.1138153076172,
+        "mae": 7.604013919830322,
+        "r2": 0.8575063943862915,
+        "spearman": 0.9138226942716499
+      }
+    },
+    {
+      "dataset": "superconductivity",
+      "percent": 10,
+      "seed": 42,
+      "method": "adapter_ssl",
+      "selected_step": 120,
+      "validation_history": [
+        {
+          "step": 60,
+          "validation": 150.1616668701172,
+          "supervised": -0.9292727708816528,
+          "anchor": 0.023143716156482697,
+          "consistency": 0.000149477637023665
+        },
+        {
+          "step": 120,
+          "validation": 150.04544067382812,
+          "supervised": -0.3988417983055115,
+          "anchor": 0.05298946797847748,
+          "consistency": 0.0008319008047692478
+        }
+      ],
+      "validation": {
+        "mse": 150.04544067382812,
+        "mae": 7.636531829833984,
+        "r2": 0.8741745352745056,
+        "spearman": 0.9256093654456448
+      },
+      "test": {
+        "mse": 163.10951232910156,
+        "mae": 7.604359149932861,
+        "r2": 0.8575101494789124,
+        "spearman": 0.9138242000948499
+      }
+    }
+  ],
+  "identity_max_abs_diff": 0.0028228759765625,
+  "bank_rows": 256,
+  "unlabeled_query_rows": 128
+}

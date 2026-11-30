@@ -1,0 +1,207 @@
+{
+  "methods": [
+    {
+      "dataset": "nhanes",
+      "percent": 10,
+      "seed": 456,
+      "method": "tabpfn",
+      "selected_step": null,
+      "validation_history": [],
+      "validation": {
+        "mse": 0.8440951704978943,
+        "mae": 0.741443395614624,
+        "r2": 0.1349172592163086,
+        "spearman": 0.3724443713407552,
+        "qwk": 0.24391150771518866,
+        "ordinal_mae": 0.7079081632653061,
+        "accuracy": 0.4107142857142857,
+        "qwk_calibrated": 0.3490022409561413
+      },
+      "test": {
+        "mse": 0.833533763885498,
+        "mae": 0.7395443320274353,
+        "r2": 0.14574134349822998,
+        "spearman": 0.3814895864404067,
+        "qwk": 0.26322013853691506,
+        "ordinal_mae": 0.6989795918367347,
+        "accuracy": 0.4030612244897959,
+        "qwk_calibrated": 0.33838995131660354
+      }
+    },
+    {
+      "dataset": "nhanes",
+      "percent": 10,
+      "seed": 456,
+      "method": "adapter_local",
+      "selected_step": 60,
+      "validation_history": [
+        {
+          "step": 60,
+          "validation": 0.3633817095293992,
+          "supervised": -3.207331657409668,
+          "anchor": 1.4460444450378418,
+          "consistency": 0.0
+        },
+        {
+          "step": 120,
+          "validation": 0.3607672606978978,
+          "supervised": -3.5149950981140137,
+          "anchor": 1.931957483291626,
+          "consistency": 0.0
+        }
+      ],
+      "validation": {
+        "mse": 0.8805158734321594,
+        "mae": 0.7504574656486511,
+        "r2": 0.09759098291397095,
+        "spearman": 0.3765068384684748,
+        "qwk": 0.30400000000000005,
+        "ordinal_mae": 0.7385204081632653,
+        "accuracy": 0.38137755102040816,
+        "qwk_calibrated": 0.3633817095293992
+      },
+      "test": {
+        "mse": 0.8837599754333496,
+        "mae": 0.7530177235603333,
+        "r2": 0.09426629543304443,
+        "spearman": 0.3738670617987811,
+        "qwk": 0.3262344447266263,
+        "ordinal_mae": 0.7193877551020408,
+        "accuracy": 0.39540816326530615,
+        "qwk_calibrated": 0.34361411942636455
+      }
+    },
+    {
+      "dataset": "nhanes",
+      "percent": 10,
+      "seed": 456,
+      "method": "adapter_random",
+      "selected_step": 60,
+      "validation_history": [
+        {
+          "step": 60,
+          "validation": 0.3646889339451499,
+          "supervised": -3.2230944633483887,
+          "anchor": 1.53196382522583,
+          "consistency": 0.0
+        },
+        {
+          "step": 120,
+          "validation": 0.3633817095293992,
+          "supervised": -3.411008596420288,
+          "anchor": 2.4488892555236816,
+          "consistency": 0.0
+        }
+      ],
+      "validation": {
+        "mse": 0.882233738899231,
+        "mae": 0.7503665089607239,
+        "r2": 0.09583038091659546,
+        "spearman": 0.3778884551083186,
+        "qwk": 0.2998218376177145,
+        "ordinal_mae": 0.7423469387755102,
+        "accuracy": 0.37755102040816324,
+        "qwk_calibrated": 0.3646889339451499
+      },
+      "test": {
+        "mse": 0.8827670216560364,
+        "mae": 0.7522864937782288,
+        "r2": 0.09528392553329468,
+        "spearman": 0.3756127774566707,
+        "qwk": 0.31790281329923287,
+        "ordinal_mae": 0.7219387755102041,
+        "accuracy": 0.39413265306122447,
+        "qwk_calibrated": 0.3454287067740408
+      }
+    },
+    {
+      "dataset": "nhanes",
+      "percent": 10,
+      "seed": 456,
+      "method": "adapter_neighbors",
+      "selected_step": 120,
+      "validation_history": [
+        {
+          "step": 60,
+          "validation": 0.3607672606978978,
+          "supervised": -3.262417793273926,
+          "anchor": 1.514191746711731,
+          "consistency": 0.0
+        },
+        {
+          "step": 120,
+          "validation": 0.36861060719240213,
+          "supervised": -3.681623935699463,
+          "anchor": 2.1476387977600098,
+          "consistency": 0.0
+        }
+      ],
+      "validation": {
+        "mse": 0.9048547744750977,
+        "mae": 0.7637270092964172,
+        "r2": 0.07264691591262817,
+        "spearman": 0.37734037308090296,
+        "qwk": 0.327747769513521,
+        "ordinal_mae": 0.7385204081632653,
+        "accuracy": 0.3903061224489796,
+        "qwk_calibrated": 0.36861060719240213
+      },
+      "test": {
+        "mse": 0.93146812915802,
+        "mae": 0.7684133052825928,
+        "r2": 0.045371949672698975,
+        "spearman": 0.3736397318019023,
+        "qwk": 0.3204089896740231,
+        "ordinal_mae": 0.7448979591836735,
+        "accuracy": 0.39413265306122447,
+        "qwk_calibrated": 0.3375660217290166
+      }
+    },
+    {
+      "dataset": "nhanes",
+      "percent": 10,
+      "seed": 456,
+      "method": "adapter_ssl",
+      "selected_step": 120,
+      "validation_history": [
+        {
+          "step": 60,
+          "validation": 0.3607672606978978,
+          "supervised": -3.2621090412139893,
+          "anchor": 1.5139789581298828,
+          "consistency": 6.88585132593289e-05
+        },
+        {
+          "step": 120,
+          "validation": 0.36991783160815284,
+          "supervised": -3.256549835205078,
+          "anchor": 2.413219928741455,
+          "consistency": 0.0002728144754655659
+        }
+      ],
+      "validation": {
+        "mse": 0.9379616379737854,
+        "mae": 0.7763864398002625,
+        "r2": 0.03871685266494751,
+        "spearman": 0.37751412682830193,
+        "qwk": 0.32976992795723925,
+        "ordinal_mae": 0.75,
+        "accuracy": 0.38903061224489793,
+        "qwk_calibrated": 0.36991783160815284
+      },
+      "test": {
+        "mse": 0.9705245494842529,
+        "mae": 0.7830483317375183,
+        "r2": 0.0053444504737854,
+        "spearman": 0.37301434895318136,
+        "qwk": 0.32911889944317063,
+        "ordinal_mae": 0.7576530612244898,
+        "accuracy": 0.38392857142857145,
+        "qwk_calibrated": 0.3375566726478282
+      }
+    }
+  ],
+  "identity_max_abs_diff": 0.00010704994201660156,
+  "bank_rows": 256,
+  "unlabeled_query_rows": 128
+}

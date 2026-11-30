@@ -1,0 +1,207 @@
+{
+  "methods": [
+    {
+      "dataset": "nhanes",
+      "percent": 30,
+      "seed": 123,
+      "method": "tabpfn",
+      "selected_step": null,
+      "validation_history": [],
+      "validation": {
+        "mse": 0.8072962164878845,
+        "mae": 0.7214744687080383,
+        "r2": 0.17263120412826538,
+        "spearman": 0.41462206145071784,
+        "qwk": 0.3420788641098851,
+        "ordinal_mae": 0.673469387755102,
+        "accuracy": 0.4260204081632653,
+        "qwk_calibrated": 0.3908334222601644
+      },
+      "test": {
+        "mse": 0.7988021969795227,
+        "mae": 0.7294893860816956,
+        "r2": 0.18133646249771118,
+        "spearman": 0.41406087603919384,
+        "qwk": 0.3227594946734783,
+        "ordinal_mae": 0.6964285714285714,
+        "accuracy": 0.39540816326530615,
+        "qwk_calibrated": 0.42291076194931343
+      }
+    },
+    {
+      "dataset": "nhanes",
+      "percent": 30,
+      "seed": 123,
+      "method": "adapter_local",
+      "selected_step": 60,
+      "validation_history": [
+        {
+          "step": 60,
+          "validation": 0.37122505602390354,
+          "supervised": -3.9217779636383057,
+          "anchor": 0.8684819340705872,
+          "consistency": 0.0
+        },
+        {
+          "step": 120,
+          "validation": 0.37122505602390354,
+          "supervised": -3.6684141159057617,
+          "anchor": 0.9153320789337158,
+          "consistency": 0.0
+        }
+      ],
+      "validation": {
+        "mse": 0.9643470644950867,
+        "mae": 0.7670938968658447,
+        "r2": 0.011675417423248291,
+        "spearman": 0.4049744263401316,
+        "qwk": 0.27116404478331524,
+        "ordinal_mae": 0.7614795918367347,
+        "accuracy": 0.375,
+        "qwk_calibrated": 0.37122505602390354
+      },
+      "test": {
+        "mse": 0.9386456608772278,
+        "mae": 0.7731817364692688,
+        "r2": 0.03801596164703369,
+        "spearman": 0.4124945186668712,
+        "qwk": 0.2886645741189898,
+        "ordinal_mae": 0.7653061224489796,
+        "accuracy": 0.36096938775510207,
+        "qwk_calibrated": 0.4207785125093735
+      }
+    },
+    {
+      "dataset": "nhanes",
+      "percent": 30,
+      "seed": 123,
+      "method": "adapter_random",
+      "selected_step": 60,
+      "validation_history": [
+        {
+          "step": 60,
+          "validation": 0.37383950485540496,
+          "supervised": -4.028265953063965,
+          "anchor": 0.7859619855880737,
+          "consistency": 0.0
+        },
+        {
+          "step": 120,
+          "validation": 0.3673033827766514,
+          "supervised": -3.8329551219940186,
+          "anchor": 1.53485107421875,
+          "consistency": 0.0
+        }
+      ],
+      "validation": {
+        "mse": 0.9014556407928467,
+        "mae": 0.7455428838729858,
+        "r2": 0.07613056898117065,
+        "spearman": 0.409464828136661,
+        "qwk": 0.32477124903538734,
+        "ordinal_mae": 0.7066326530612245,
+        "accuracy": 0.40816326530612246,
+        "qwk_calibrated": 0.37383950485540496
+      },
+      "test": {
+        "mse": 0.8801078796386719,
+        "mae": 0.7542363405227661,
+        "r2": 0.09800916910171509,
+        "spearman": 0.41320066434765373,
+        "qwk": 0.30356615475487303,
+        "ordinal_mae": 0.7448979591836735,
+        "accuracy": 0.3673469387755102,
+        "qwk_calibrated": 0.4220533355125168
+      }
+    },
+    {
+      "dataset": "nhanes",
+      "percent": 30,
+      "seed": 123,
+      "method": "adapter_neighbors",
+      "selected_step": 60,
+      "validation_history": [
+        {
+          "step": 60,
+          "validation": 0.36991783160815284,
+          "supervised": -3.9464917182922363,
+          "anchor": 0.7911287546157837,
+          "consistency": 0.0
+        },
+        {
+          "step": 120,
+          "validation": 0.3659961583609006,
+          "supervised": -3.563447952270508,
+          "anchor": 1.166296124458313,
+          "consistency": 0.0
+        }
+      ],
+      "validation": {
+        "mse": 0.9069481492042542,
+        "mae": 0.7481080889701843,
+        "r2": 0.07050150632858276,
+        "spearman": 0.4066368225953491,
+        "qwk": 0.3271609483139448,
+        "ordinal_mae": 0.7040816326530612,
+        "accuracy": 0.4094387755102041,
+        "qwk_calibrated": 0.36991783160815284
+      },
+      "test": {
+        "mse": 0.8837803602218628,
+        "mae": 0.7561820149421692,
+        "r2": 0.09424543380737305,
+        "spearman": 0.41322613952114456,
+        "qwk": 0.29987044234684435,
+        "ordinal_mae": 0.7474489795918368,
+        "accuracy": 0.3647959183673469,
+        "qwk_calibrated": 0.42537099482586793
+      }
+    },
+    {
+      "dataset": "nhanes",
+      "percent": 30,
+      "seed": 123,
+      "method": "adapter_ssl",
+      "selected_step": 60,
+      "validation_history": [
+        {
+          "step": 60,
+          "validation": 0.36991783160815284,
+          "supervised": -3.946749687194824,
+          "anchor": 0.7909513711929321,
+          "consistency": 1.6405334463343024e-05
+        },
+        {
+          "step": 120,
+          "validation": 0.3659961583609006,
+          "supervised": -3.563138723373413,
+          "anchor": 1.1760473251342773,
+          "consistency": 6.499091250589117e-05
+        }
+      ],
+      "validation": {
+        "mse": 0.9069765210151672,
+        "mae": 0.7481197714805603,
+        "r2": 0.07047241926193237,
+        "spearman": 0.4065953176588464,
+        "qwk": 0.3271609483139448,
+        "ordinal_mae": 0.7040816326530612,
+        "accuracy": 0.4094387755102041,
+        "qwk_calibrated": 0.36991783160815284
+      },
+      "test": {
+        "mse": 0.8837862610816956,
+        "mae": 0.7561872601509094,
+        "r2": 0.09423935413360596,
+        "spearman": 0.41317671768457237,
+        "qwk": 0.29987044234684435,
+        "ordinal_mae": 0.7474489795918368,
+        "accuracy": 0.3647959183673469,
+        "qwk_calibrated": 0.42527481519871246
+      }
+    }
+  ],
+  "identity_max_abs_diff": 0.00014829635620117188,
+  "bank_rows": 256,
+  "unlabeled_query_rows": 128
+}
