@@ -1,0 +1,32 @@
+{
+  "seeds": [
+    42,
+    123,
+    456
+  ],
+  "kumo_size": "medium",
+  "kumo_estimators": 8,
+  "chunk": 256,
+  "min_confidence": 0.85,
+  "per_label": 3,
+  "mass_ratio": 0.5,
+  "split_sha256": {
+    "manifest.json": "b8078eab733bdf1f623ead506eddcf5ff50cd008c0b06c86539df79b5886f442",
+    "test.npz": "0d7c89b9b8a0067cc9de7f901283015c4baa06aecf8ee47dffa9d0d6eb8709ca",
+    "train_labeled.npz": "2387dd373fd53d13993b031b976057594203370b86e56cf4cebcad47c0a2d70c",
+    "train_unlabeled.npz": "28375a5aadb571a612363d388327a0fd2f18b11852bfac023fcd715a349a1de4",
+    "validation.npz": "802dd3b010f6c2ac8003ee37ac4b8ca3b74c479952a695ada9a4f25ea0d02c46"
+  },
+  "checkpoint_sha256": "ece4d67eadfea42eb0e610df5189bea60cb7f31073d81e9c7a019b76eacf0be3",
+  "packages": {
+    "teachers_tabpfn": "10.2.0",
+    "structured_data_models": "0.3.0",
+    "weighted_tabpfn": "9.2.0",
+    "weightedpfn_revision": "9c9c4ba56c7ff766f63a1f832c779f4b5836ff90"
+  },
+  "source_sha256": {
+    "tabpfn_weighted_kumo.py": "d197e1dab780a2ca35dfb7266c81c0a5aa949031c2a18517c6eab454e90a57e4",
+    "tabpfn_konteks.py": "213f3c9d3d654a8dd3b2d47a3c8e0dee8507421e1852ed103a5ad7a1db4e621b",
+    "stage8_common.py": "d304457495bbd00dfd370eae386da5a9cc3f9fd6fd0288b7686cd8ec8272129d"
+  }
+}
