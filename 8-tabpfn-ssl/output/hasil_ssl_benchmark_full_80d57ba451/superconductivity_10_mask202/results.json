@@ -1,0 +1,135 @@
+[
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 202,
+    "method": "tabpfn",
+    "metric": "mse",
+    "n_labeled": 1500,
+    "n_unlabeled": 13506,
+    "pseudo_context_rows": 760,
+    "recipe": {},
+    "validation_selection": 147.2884063720703,
+    "validation_audit": 151.28054809570312,
+    "test": 166.40518188476562
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 202,
+    "method": "supervised_ensemble",
+    "metric": "mse",
+    "n_labeled": 1500,
+    "n_unlabeled": 13506,
+    "pseudo_context_rows": 760,
+    "recipe": {
+      "candidate": "extra_trees",
+      "weight": 0.25
+    },
+    "validation_selection": 146.9176534575165,
+    "validation_audit": 151.46693493893338,
+    "test": 166.25422489075874
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 202,
+    "method": "residual_labeled",
+    "metric": "mse",
+    "n_labeled": 1500,
+    "n_unlabeled": 13506,
+    "pseudo_context_rows": 760,
+    "recipe": {
+      "candidate": "anchor",
+      "weight": 0.0
+    },
+    "validation_selection": 147.2884063720703,
+    "validation_audit": 151.28054809570312,
+    "test": 166.40518188476562
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 202,
+    "method": "residual_ssl",
+    "metric": "mse",
+    "n_labeled": 1500,
+    "n_unlabeled": 13506,
+    "pseudo_context_rows": 760,
+    "recipe": {
+      "candidate": "anchor",
+      "weight": 0.0
+    },
+    "validation_selection": 147.2884063720703,
+    "validation_audit": 151.28054809570312,
+    "test": 166.40518188476562
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 202,
+    "method": "graph_ssl",
+    "metric": "mse",
+    "n_labeled": 1500,
+    "n_unlabeled": 13506,
+    "pseudo_context_rows": 760,
+    "recipe": {
+      "candidate": "anchor",
+      "weight": 0.0
+    },
+    "validation_selection": 147.2884063720703,
+    "validation_audit": 151.28054809570312,
+    "test": 166.40518188476562
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 202,
+    "method": "selftrain_teacher",
+    "metric": "mse",
+    "n_labeled": 1500,
+    "n_unlabeled": 13506,
+    "pseudo_context_rows": 760,
+    "recipe": {
+      "candidate": "anchor",
+      "weight": 0.0
+    },
+    "validation_selection": 147.2884063720703,
+    "validation_audit": 151.28054809570312,
+    "test": 166.40518188476562
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 202,
+    "method": "selftrain_graph",
+    "metric": "mse",
+    "n_labeled": 1500,
+    "n_unlabeled": 13506,
+    "pseudo_context_rows": 760,
+    "recipe": {
+      "candidate": "anchor",
+      "weight": 0.0
+    },
+    "validation_selection": 147.2884063720703,
+    "validation_audit": 151.28054809570312,
+    "test": 166.40518188476562
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 202,
+    "method": "ssl_ensemble",
+    "metric": "mse",
+    "n_labeled": 1500,
+    "n_unlabeled": 13506,
+    "pseudo_context_rows": 760,
+    "recipe": {
+      "candidate": "anchor",
+      "weight": 0.0
+    },
+    "validation_selection": 146.9176534575165,
+    "validation_audit": 151.46693493893338,
+    "test": 166.25422489075874
+  }
+]
