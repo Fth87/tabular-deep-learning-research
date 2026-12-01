@@ -1,0 +1,57 @@
+{
+  "dataset": "superconductivity",
+  "percent": 30,
+  "seed": 123,
+  "method": "head_only",
+  "selected_epoch": 24,
+  "trainable_parameters": 9320328,
+  "history": [
+    {
+      "epoch": 0,
+      "validation_score": 104.38278198242188,
+      "mean_train_loss": null
+    },
+    {
+      "epoch": 4,
+      "validation_score": 104.32508087158203,
+      "mean_train_loss": 0.45665452059577494
+    },
+    {
+      "epoch": 8,
+      "validation_score": 104.26969909667969,
+      "mean_train_loss": 0.42797016396242027
+    },
+    {
+      "epoch": 12,
+      "validation_score": 104.23722839355469,
+      "mean_train_loss": 0.3856193896602182
+    },
+    {
+      "epoch": 16,
+      "validation_score": 104.20420837402344,
+      "mean_train_loss": 0.43672850202111635
+    },
+    {
+      "epoch": 20,
+      "validation_score": 104.2040786743164,
+      "mean_train_loss": 0.42317107670447407
+    },
+    {
+      "epoch": 24,
+      "validation_score": 104.18232727050781,
+      "mean_train_loss": 0.4349208456628463
+    }
+  ],
+  "validation": {
+    "mse": 104.18232727050781,
+    "mae": 5.982962608337402,
+    "r2": 0.912634551525116,
+    "spearman": 0.9465660777913996
+  },
+  "test": {
+    "mse": 116.04771423339844,
+    "mae": 6.0424909591674805,
+    "r2": 0.8986225724220276,
+    "spearman": 0.9380441015006289
+  }
+}

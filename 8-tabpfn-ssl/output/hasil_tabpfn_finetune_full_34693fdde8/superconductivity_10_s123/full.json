@@ -1,0 +1,42 @@
+{
+  "dataset": "superconductivity",
+  "percent": 10,
+  "seed": 123,
+  "method": "full",
+  "selected_epoch": 0,
+  "trainable_parameters": 213782392,
+  "history": [
+    {
+      "epoch": 0,
+      "validation_score": 149.85464477539062,
+      "mean_train_loss": null
+    },
+    {
+      "epoch": 4,
+      "validation_score": 184.76589965820312,
+      "mean_train_loss": 0.41057421565055846
+    },
+    {
+      "epoch": 8,
+      "validation_score": 236.0745086669922,
+      "mean_train_loss": 0.39628193974494935
+    },
+    {
+      "epoch": 12,
+      "validation_score": 228.8054962158203,
+      "mean_train_loss": 0.34350125789642333
+    }
+  ],
+  "validation": {
+    "mse": 149.85464477539062,
+    "mae": 7.6728129386901855,
+    "r2": 0.8743345737457275,
+    "spearman": 0.9257700104349954
+  },
+  "test": {
+    "mse": 163.38327026367188,
+    "mae": 7.627131462097168,
+    "r2": 0.8572710156440735,
+    "spearman": 0.9142838500095224
+  }
+}
