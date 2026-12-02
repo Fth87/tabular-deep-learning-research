@@ -1,0 +1,32 @@
+{
+  "datasets": [
+    "nhanes",
+    "pendigits",
+    "superconductivity"
+  ],
+  "study": "complete",
+  "percents": [
+    1,
+    10,
+    30
+  ],
+  "masks": [
+    42,
+    101,
+    202,
+    303,
+    404
+  ],
+  "chunk": 256,
+  "tabpfn_version": "10.2.0",
+  "weights_sha256": "ece4d67eadfea42eb0e610df5189bea60cb7f31073d81e9c7a019b76eacf0be3",
+  "source_sha256": {
+    "tabpfn_graph_multiview.py": "80727fb459b4f490ca828f62397ef8495aefb936e2ccd538a0d9efd75a6a26e7",
+    "tabpfn_ssl_benchmark.py": "4a5d1c3cd461e3ba9e9817ffba3dc72bddb5311a0bab2fb152a7fb4a376c1663",
+    "tabpfn_konteks.py": "213f3c9d3d654a8dd3b2d47a3c8e0dee8507421e1852ed103a5ad7a1db4e621b",
+    "stage8_common.py": "d304457495bbd00dfd370eae386da5a9cc3f9fd6fd0288b7686cd8ec8272129d",
+    "tabpfn_pendigits.py": "a4bd9303162ad8849c184dc995789810ad5ed3cc41163b86e851bffd11069742",
+    "pendigits_coordinate_scaler.json": "3674291ce5a0bd1d34b8229e28a598c5ee453fa7e4a4868b0b0e0ebb08f0c349",
+    "graph_multiview_masks.json": "e69f79e25eaaa806a31331a408f1c569a5169a9a143f852e9b5281511cbc667b"
+  }
+}

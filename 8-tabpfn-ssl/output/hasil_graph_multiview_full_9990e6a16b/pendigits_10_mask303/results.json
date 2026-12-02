@@ -1,0 +1,174 @@
+[
+  {
+    "percent": 10,
+    "mask": 303,
+    "method": "tabpfn",
+    "recipe": {},
+    "n_labeled": 599,
+    "validation_selection": 0.9919230711063213,
+    "validation_audit": 0.984064510534672,
+    "test": 0.9694385089259218
+  },
+  {
+    "percent": 10,
+    "mask": 303,
+    "method": "graph_ssl_v1",
+    "recipe": {
+      "candidate": "anchor",
+      "weight": 0.0
+    },
+    "n_labeled": 599,
+    "validation_selection": 0.9919230711063213,
+    "validation_audit": 0.984064510534672,
+    "test": 0.9694385089259218
+  },
+  {
+    "percent": 10,
+    "mask": 303,
+    "method": "supervised_multiview",
+    "recipe": {
+      "candidate": "labeled_knn",
+      "weight": 0.75
+    },
+    "n_labeled": 599,
+    "validation_selection": 0.9932735914878773,
+    "validation_audit": 0.9786032492610405,
+    "test": 0.9690119464101578
+  },
+  {
+    "percent": 10,
+    "mask": 303,
+    "method": "graph_path",
+    "recipe": {
+      "candidate": "anchor",
+      "weight": 0.0
+    },
+    "n_labeled": 599,
+    "validation_selection": 0.9919230711063213,
+    "validation_audit": 0.984064510534672,
+    "test": 0.9694385089259218
+  },
+  {
+    "percent": 10,
+    "mask": 303,
+    "method": "graph_raster",
+    "recipe": {
+      "candidate": "raster",
+      "weight": 0.5
+    },
+    "n_labeled": 599,
+    "validation_selection": 0.9972649514482017,
+    "validation_audit": 0.9879726166216972,
+    "test": 0.9863041148434692
+  },
+  {
+    "percent": 10,
+    "mask": 303,
+    "method": "graph_multiview",
+    "recipe": {
+      "candidate": "multiview",
+      "weight": 0.5
+    },
+    "n_labeled": 599,
+    "validation_selection": 0.9944773941778857,
+    "validation_audit": 0.9880701630255129,
+    "test": 0.9779902667014516
+  },
+  {
+    "percent": 10,
+    "mask": 303,
+    "method": "graph_multiview_gated",
+    "recipe": {
+      "candidate": "anchor",
+      "weight": 0.0
+    },
+    "n_labeled": 599,
+    "validation_selection": 0.9919230711063213,
+    "validation_audit": 0.984064510534672,
+    "test": 0.9694385089259218
+  },
+  {
+    "percent": 10,
+    "mask": 303,
+    "method": "cluster_spectral_auto",
+    "recipe": {
+      "candidate": "cluster",
+      "weight": 0.25
+    },
+    "n_labeled": 599,
+    "validation_selection": 0.9959301876688957,
+    "validation_audit": 0.9852931575960838,
+    "test": 0.9773617922130263,
+    "k": 24
+  },
+  {
+    "percent": 10,
+    "mask": 303,
+    "method": "cluster_spectral_k10",
+    "recipe": {
+      "candidate": "cluster",
+      "weight": 0.25
+    },
+    "n_labeled": 599,
+    "validation_selection": 0.9959301876688957,
+    "validation_audit": 0.9879940400583024,
+    "test": 0.9748287050727196,
+    "k": 10
+  },
+  {
+    "percent": 10,
+    "mask": 303,
+    "method": "cluster_kmeans_auto",
+    "recipe": {
+      "candidate": "cluster",
+      "weight": 0.25
+    },
+    "n_labeled": 599,
+    "validation_selection": 0.9946398124048201,
+    "validation_audit": 0.9853895475048702,
+    "test": 0.9724560269581145,
+    "k": 10
+  },
+  {
+    "percent": 10,
+    "mask": 303,
+    "method": "cluster_kmeans_k10",
+    "recipe": {
+      "candidate": "cluster",
+      "weight": 0.25
+    },
+    "n_labeled": 599,
+    "validation_selection": 0.9946398124048201,
+    "validation_audit": 0.9853895475048702,
+    "test": 0.9724560269581145,
+    "k": 10
+  },
+  {
+    "percent": 10,
+    "mask": 303,
+    "method": "cluster_gmm_auto",
+    "recipe": {
+      "candidate": "cluster",
+      "weight": 0.5
+    },
+    "n_labeled": 599,
+    "validation_selection": 0.9932617307759581,
+    "validation_audit": 0.9840399568431911,
+    "test": 0.981992339087056,
+    "k": 32
+  },
+  {
+    "percent": 10,
+    "mask": 303,
+    "method": "cluster_gmm_k10",
+    "recipe": {
+      "candidate": "anchor",
+      "weight": 0.0
+    },
+    "n_labeled": 599,
+    "validation_selection": 0.9919230711063213,
+    "validation_audit": 0.984064510534672,
+    "test": 0.9694385089259218,
+    "k": 10
+  }
+]

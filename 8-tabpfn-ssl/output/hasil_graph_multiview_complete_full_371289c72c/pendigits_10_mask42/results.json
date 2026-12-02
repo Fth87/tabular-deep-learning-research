@@ -1,0 +1,215 @@
+[
+  {
+    "dataset": "pendigits",
+    "metric": "macro_f1",
+    "percent": 10,
+    "mask": 42,
+    "method": "tabpfn",
+    "recipe": {},
+    "n_labeled": 599,
+    "validation_selection": 0.9906937220134513,
+    "validation_audit": 0.9865994078665695,
+    "test": 0.9707811940319564
+  },
+  {
+    "dataset": "pendigits",
+    "metric": "macro_f1",
+    "percent": 10,
+    "mask": 42,
+    "method": "graph_ssl_v1",
+    "recipe": {
+      "candidate": "legacy",
+      "weight": 0.5
+    },
+    "n_labeled": 599,
+    "validation_selection": 0.9921468551070441,
+    "validation_audit": 0.9855070678673474,
+    "test": 0.9695604876457699
+  },
+  {
+    "dataset": "pendigits",
+    "metric": "macro_f1",
+    "percent": 10,
+    "mask": 42,
+    "method": "supervised_multiview",
+    "recipe": {
+      "candidate": "labeled_knn",
+      "weight": 0.5
+    },
+    "n_labeled": 599,
+    "validation_selection": 0.9920682685856616,
+    "validation_audit": 0.9879884709502542,
+    "test": 0.9718742220733301
+  },
+  {
+    "dataset": "pendigits",
+    "metric": "macro_f1",
+    "percent": 10,
+    "mask": 42,
+    "method": "graph_path",
+    "recipe": {
+      "candidate": "path",
+      "weight": 0.5
+    },
+    "n_labeled": 599,
+    "validation_selection": 0.993429755666211,
+    "validation_audit": 0.9841738297194663,
+    "test": 0.9712532048441022
+  },
+  {
+    "dataset": "pendigits",
+    "metric": "macro_f1",
+    "percent": 10,
+    "mask": 42,
+    "method": "graph_raster",
+    "recipe": {
+      "candidate": "raster",
+      "weight": 0.5
+    },
+    "n_labeled": 599,
+    "validation_selection": 0.9919767746964954,
+    "validation_audit": 0.989323349505814,
+    "test": 0.9808040891954336
+  },
+  {
+    "dataset": "pendigits",
+    "metric": "macro_f1",
+    "percent": 10,
+    "mask": 42,
+    "method": "graph_multiview",
+    "recipe": {
+      "candidate": "multiview",
+      "weight": 0.75
+    },
+    "n_labeled": 599,
+    "validation_selection": 0.9947118596316928,
+    "validation_audit": 0.9854535155152779,
+    "test": 0.9765597795766239
+  },
+  {
+    "dataset": "pendigits",
+    "metric": "macro_f1",
+    "percent": 10,
+    "mask": 42,
+    "method": "graph_multiview_gated",
+    "recipe": {
+      "candidate": "gated",
+      "weight": 1.0
+    },
+    "n_labeled": 599,
+    "validation_selection": 0.992092460207964,
+    "validation_audit": 0.9879877208804982,
+    "test": 0.9730184630556848
+  },
+  {
+    "dataset": "pendigits",
+    "metric": "macro_f1",
+    "percent": 10,
+    "mask": 42,
+    "method": "cluster_spectral_auto",
+    "recipe": {
+      "candidate": "cluster",
+      "weight": 0.5
+    },
+    "n_labeled": 599,
+    "validation_selection": 0.9920949918869051,
+    "validation_audit": 0.9880325037331428,
+    "test": 0.9795505640423755,
+    "k": 24
+  },
+  {
+    "dataset": "pendigits",
+    "metric": "macro_f1",
+    "percent": 10,
+    "mask": 42,
+    "method": "cluster_spectral_k10",
+    "recipe": {
+      "candidate": "cluster",
+      "weight": 0.5
+    },
+    "n_labeled": 599,
+    "validation_selection": 0.9920949918869051,
+    "validation_audit": 0.984191239327135,
+    "test": 0.9741775175895351,
+    "k": 10
+  },
+  {
+    "dataset": "pendigits",
+    "metric": "macro_f1",
+    "percent": 10,
+    "mask": 42,
+    "method": "cluster_kmeans_auto",
+    "recipe": {
+      "candidate": "cluster",
+      "weight": 0.5
+    },
+    "n_labeled": 599,
+    "validation_selection": 0.99204222670622,
+    "validation_audit": 0.9841238717870351,
+    "test": 0.9655924638098762,
+    "k": 10
+  },
+  {
+    "dataset": "pendigits",
+    "metric": "macro_f1",
+    "percent": 10,
+    "mask": 42,
+    "method": "cluster_kmeans_k10",
+    "recipe": {
+      "candidate": "cluster",
+      "weight": 0.5
+    },
+    "n_labeled": 599,
+    "validation_selection": 0.99204222670622,
+    "validation_audit": 0.9841238717870351,
+    "test": 0.9655924638098762,
+    "k": 10
+  },
+  {
+    "dataset": "pendigits",
+    "metric": "macro_f1",
+    "percent": 10,
+    "mask": 42,
+    "method": "cluster_gmm_auto",
+    "recipe": {
+      "candidate": "cluster",
+      "weight": 0.5
+    },
+    "n_labeled": 599,
+    "validation_selection": 0.9920949918869051,
+    "validation_audit": 0.9868027988544373,
+    "test": 0.9801371771631354,
+    "k": 32
+  },
+  {
+    "dataset": "pendigits",
+    "metric": "macro_f1",
+    "percent": 10,
+    "mask": 42,
+    "method": "cluster_gmm_k10",
+    "recipe": {
+      "candidate": "cluster",
+      "weight": 0.5
+    },
+    "n_labeled": 599,
+    "validation_selection": 0.9921161426525229,
+    "validation_audit": 0.9893329280498755,
+    "test": 0.9692272474914363,
+    "k": 10
+  },
+  {
+    "dataset": "pendigits",
+    "metric": "macro_f1",
+    "percent": 10,
+    "mask": 42,
+    "method": "graph_teacher_affinity",
+    "recipe": {
+      "candidate": "teacher_affinity",
+      "weight": 0.75
+    },
+    "n_labeled": 599,
+    "validation_selection": 0.9947118596316928,
+    "validation_audit": 0.9867375176960907,
+    "test": 0.9796356887919361
+  }
+]
