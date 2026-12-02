@@ -1,0 +1,117 @@
+{
+  "metrics": {
+    "validation_selection": {
+      "macro_f1": 0.8434210700475487,
+      "accuracy": 0.8491321762349799
+    },
+    "validation_audit": {
+      "macro_f1": 0.840677049674093,
+      "accuracy": 0.848
+    },
+    "test": {
+      "macro_f1": 0.7965257444807614,
+      "accuracy": 0.8118925100057176
+    }
+  },
+  "training": {
+    "best_step": 75,
+    "history": [
+      {
+        "step": 1,
+        "selection_score": 0.21380364813078678,
+        "loss": 2.5507006645202637,
+        "acceptance": null
+      },
+      {
+        "step": 25,
+        "selection_score": 0.822184002522681,
+        "loss": 0.5989565253257751,
+        "acceptance": null
+      },
+      {
+        "step": 50,
+        "selection_score": 0.8174820374641272,
+        "loss": 0.45690590143203735,
+        "acceptance": null
+      },
+      {
+        "step": 75,
+        "selection_score": 0.8434210700475487,
+        "loss": 0.11458021402359009,
+        "acceptance": null
+      },
+      {
+        "step": 100,
+        "selection_score": 0.8190234146059329,
+        "loss": 0.06333731859922409,
+        "acceptance": null
+      }
+    ],
+    "backbone_trainable": 0,
+    "head_trainable": 142282,
+    "first_backbone_update": null,
+    "eval_context_rows": [
+      30,
+      51,
+      57,
+      49,
+      34,
+      39,
+      20,
+      16,
+      31,
+      23,
+      6,
+      40,
+      52,
+      9,
+      21,
+      48,
+      45,
+      22,
+      15,
+      56,
+      38,
+      28,
+      32,
+      14,
+      4,
+      13,
+      17,
+      33,
+      43,
+      18,
+      2,
+      3,
+      47,
+      55,
+      36,
+      46,
+      1,
+      24,
+      27,
+      8,
+      41,
+      11,
+      53,
+      12,
+      44,
+      54,
+      35,
+      5,
+      37,
+      25,
+      42,
+      58,
+      19,
+      10,
+      0,
+      29,
+      7,
+      26,
+      50
+    ],
+    "seconds": 14.85487333600031,
+    "peak_cuda_bytes": 924922880
+  }
+}

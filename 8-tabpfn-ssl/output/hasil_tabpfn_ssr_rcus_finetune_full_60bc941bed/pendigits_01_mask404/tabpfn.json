@@ -1,0 +1,22 @@
+{
+  "metrics": {
+    "validation_selection": {
+      "macro_f1": 0.8591268845574052,
+      "accuracy": 0.8651535380507344
+    },
+    "validation_audit": {
+      "macro_f1": 0.839325971870457,
+      "accuracy": 0.848
+    },
+    "test": {
+      "macro_f1": 0.7882323448854482,
+      "accuracy": 0.8027444253859348
+    }
+  },
+  "training": {
+    "backbone_trainable": 0,
+    "first_backbone_update": null,
+    "seconds": 7.403785561999939,
+    "peak_cuda_bytes": 1026480640
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "metrics": {
+    "validation_selection": {
+      "mse": 1.005009651184082,
+      "mae": 0.7839968800544739,
+      "r2": -0.038112759590148926,
+      "spearman": 0.21316637990252232,
+      "qwk": 0.006165228113440224,
+      "ordinal_mae": 0.7423469387755102,
+      "accuracy": 0.4005102040816326,
+      "qwk_calibrated": 0.20685111989459815
+    },
+    "validation_audit": {
+      "mse": 0.9858732223510742,
+      "mae": 0.781541645526886,
+      "r2": -0.0026024580001831055,
+      "spearman": 0.25784815319982246,
+      "qwk": 0.0,
+      "ordinal_mae": 0.75,
+      "accuracy": 0.39540816326530615,
+      "qwk_calibrated": 0.27657480314960625
+    },
+    "test": {
+      "mse": 0.9749483466148376,
+      "mae": 0.7769460678100586,
+      "r2": 0.0008106231689453125,
+      "spearman": 0.2880178565979286,
+      "qwk": 0.010310562099967502,
+      "ordinal_mae": 0.7487244897959183,
+      "accuracy": 0.39413265306122447,
+      "qwk_calibrated": 0.2839468069403256
+    }
+  },
+  "training": {
+    "best_step": 25,
+    "history": [
+      {
+        "step": 1,
+        "selection_score": 0.19367588932806323,
+        "loss": 1.0191055536270142,
+        "acceptance": null
+      },
+      {
+        "step": 25,
+        "selection_score": 0.20685111989459815,
+        "loss": 0.9022524356842041,
+        "acceptance": null
+      },
+      {
+        "step": 50,
+        "selection_score": 0.19894598155467724,
+        "loss": 0.8805054426193237,
+        "acceptance": null
+      },
+      {
+        "step": 75,
+        "selection_score": 0.09881422924901184,
+        "loss": 0.6644124984741211,
+        "acceptance": null
+      },
+      {
+        "step": 100,
+        "selection_score": 0.13043478260869568,
+        "loss": 0.5375626087188721,
+        "acceptance": null
+      }
+    ],
+    "backbone_trainable": 204462072,
+    "head_trainable": 141827,
+    "first_backbone_update": {
+      "parameter": "x_embed.fourier.frequencies",
+      "max_abs_change_first_step": 1.0013580322265625e-05
+    },
+    "eval_context_rows": [
+      29,
+      18,
+      13,
+      33,
+      26,
+      24,
+      16,
+      7,
+      27,
+      19,
+      3,
+      9,
+      2,
+      0,
+      22,
+      20,
+      12,
+      25,
+      8,
+      10,
+      1,
+      30,
+      4,
+      23,
+      35,
+      28,
+      14,
+      21,
+      31,
+      32,
+      5,
+      15,
+      6,
+      11,
+      34,
+      17
+    ],
+    "seconds": 48.128965092000044,
+    "peak_cuda_bytes": 3423177216
+  }
+}
