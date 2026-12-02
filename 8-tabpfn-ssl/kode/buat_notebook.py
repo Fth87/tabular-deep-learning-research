@@ -8,7 +8,8 @@ from statistics import mean
 from textwrap import dedent
 
 HERE = Path(__file__).resolve().parent
-STAGE5 = HERE.parent / "5-augmentasi-latent/kode"
+NOTEBOOKS = HERE.parent / "notebook"
+STAGE5 = HERE.parents[1] / "5-augmentasi-latent/kode"
 cells = []
 
 
@@ -33,7 +34,7 @@ def writefile(name):
 
 
 def historical_baselines():
-    root = HERE.parent
+    root = HERE.parents[1]
     stage7 = root / "7-tabpfn-latent"
     series = {
         "Tahap 5 · TabM": ([root / "5-augmentasi-latent/hasil/results.jsonl"],
@@ -215,7 +216,7 @@ def main():
         "kernelspec": {"display_name": "Python 3", "language": "python", "name": "python3"},
         "language_info": {"name": "python", "file_extension": ".py"},
     }, "nbformat": 4, "nbformat_minor": 5}
-    path = HERE / "kaggle_tabpfn_konteks.ipynb"
+    path = NOTEBOOKS / "kaggle_tabpfn_konteks.ipynb"
     path.write_text(json.dumps(notebook, ensure_ascii=False, indent=1) + "\n")
     print(path)
 

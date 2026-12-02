@@ -34,3 +34,7 @@ arsip/
 
 # salinan lokal paper pihak ketiga; sumber asli ada di indeks referensi
 /referensi/papers/6_augmentasi_foundation_model/*.pdf
+
+# Prediksi per baris dan bobot run tahap 8 disimpan bersama arsip lokal.
+/8-tabpfn-ssl/output/hasil_*/**/*.npz
+/8-tabpfn-ssl/output/hasil_*/**/*.pt

@@ -65,7 +65,7 @@ def find_data(explicit):
     if explicit:
         candidates = [Path(explicit).expanduser()]
     else:
-        candidates = [HERE.parent / "5-augmentasi-latent/data"]
+        candidates = [root / "5-augmentasi-latent/data" for root in (HERE.parent, HERE.parents[1])]
         candidates += [p.parent for p in sorted(Path("/kaggle/input").rglob("label_01"))]
     for path in candidates:
         if all(part.is_file() for part in split_files(path)):
@@ -164,7 +164,7 @@ def teacher(model, x, task, chunk):
     return chunked(infer, x, chunk).astype(np.float32)
 
 
-def build_base(new_model, task, splits, unlabeled_rows, seed, chunk):
+def build_base(new_model, task, splits, unlabeled_rows, seed, chunk, *, unlabeled_teacher=True):
     x, y = splits["train_labeled"]
     model = new_model()
     labeled = []
@@ -179,7 +179,8 @@ def build_base(new_model, task, splits, unlabeled_rows, seed, chunk):
         ("val", splits["validation"][0]), ("test", splits["test"][0]),
     ):
         base[f"e_{name}"] = embedding(model, query, chunk)
-        base[f"t_{name}"] = teacher(model, query, task, chunk)
+        if name != "unl" or unlabeled_teacher:
+            base[f"t_{name}"] = teacher(model, query, task, chunk)
     return base
 
 

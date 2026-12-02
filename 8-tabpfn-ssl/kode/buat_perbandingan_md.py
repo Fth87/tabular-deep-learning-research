@@ -11,7 +11,7 @@ from matplotlib.ticker import MaxNLocator
 
 from visualisasi_peringkat import DATASETS, INK, MUTED, PALETTE, PERCENTS, RULE, heading_metric, is_minimize
 
-OUTPUT = Path(__file__).resolve().parent / "output"
+OUTPUT = Path(__file__).resolve().parents[1] / "output"
 FIGURES = OUTPUT / "grafik_validation_3_seed"
 SEEDS = "42,123,456"
 PER_GRAPH = 34

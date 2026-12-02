@@ -16,7 +16,7 @@ from matplotlib.backends.backend_pdf import PdfPages
 from matplotlib.ticker import MaxNLocator
 from sklearn.metrics import cohen_kappa_score
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 STAGE8 = ROOT / "8-tabpfn-ssl"
 OUTPUT = STAGE8 / "output"
 DATA = ROOT / "5-augmentasi-latent/data"
