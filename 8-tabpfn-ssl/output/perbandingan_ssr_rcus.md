@@ -23,6 +23,8 @@ Setiap panel mengurutkan skor dari empat kelompok. Batang oranye menunjukkan Gau
 
 ### NHANES · QWK mentah ↑
 
+[Lihat grafik MAE, Akurasi, Ordinal MAE, dan MSE](#nhanes--metrik-tambahan).
+
 ![Grafik validasi NHANES untuk 1%, 10%, dan 30% label.](grafik_ssr_rcus/nhanes.png)
 
 | Kelompok | Metode | 1% label | 10% label | 30% label |
@@ -68,6 +70,35 @@ Setiap panel mengurutkan skor dari empat kelompok. Batang oranye menunjukkan Gau
 
 Angular strong memperbaiki rerata baseline di **4 dari 9 kondisi**, sedangkan angular weak + strong di **2 dari 9**. Hitungan ini membandingkan rerata tiga seed per kondisi.
 
+## NHANES · metrik tambahan
+
+Peringkat dihitung ulang untuk masing-masing metrik dari delapan metode dan tiga seed yang sama. **MAE kontinu** dan **MSE** memakai nilai prediksi sebelum pembulatan. **Akurasi** dan **Ordinal MAE** memakai prediksi yang dibulatkan ke level terdekat.
+
+**TabPFN 3.5 langsung** mendapat rerata validasi terbaik pada keempat metrik di ketiga fraksi label. Pada grafik QWK mentah, **distilasi + angular** mendapat rerata terbaik di ketiga fraksi.
+
+| Metrik | 1% label | 10% label | 30% label |
+|---|---:|---:|---:|
+| MAE kontinu ↓ | 0,7820 | 0,7411 | 0,7213 |
+| Akurasi ↑ | 0,4082 | 0,4099 | 0,4222 |
+| Ordinal MAE ↓ | 0,7313 | 0,7105 | 0,6769 |
+| MSE ↓ | 0,9171 | 0,8431 | 0,8067 |
+
+### MAE kontinu ↓
+
+![Peringkat validasi NHANES berdasarkan MAE kontinu untuk 1%, 10%, dan 30% label.](grafik_ssr_rcus/nhanes_mae.png)
+
+### Akurasi ↑
+
+![Peringkat validasi NHANES berdasarkan akurasi untuk 1%, 10%, dan 30% label.](grafik_ssr_rcus/nhanes_accuracy.png)
+
+### Ordinal MAE ↓
+
+![Peringkat validasi NHANES berdasarkan Ordinal MAE untuk 1%, 10%, dan 30% label.](grafik_ssr_rcus/nhanes_ordinal_mae.png)
+
+### MSE ↓
+
+![Peringkat validasi NHANES berdasarkan MSE untuk 1%, 10%, dan 30% label.](grafik_ssr_rcus/nhanes_mse.png)
+
 ## Pemilihan pembanding TabPFN 3.5
 
 ![Arsitektur distilasi TabPFN 3.5 dengan augmentasi angular di latent MLP.](../gambar/arsitektur/tabpfn_distilasi_angular.png)
@@ -88,7 +119,9 @@ Jalankan **Gaussian, Zero-out, dan SCARF** secara terpisah pada representasi *st
 
 ### 2. TabPFN 3.5 + RankUp dengan distilasi dan augmentasi latent
 
-**Ekstraksi fitur.** TabPFN 3.5 menerima fitur tabular dan konteks dari data train berlabel. Ambil vektor per baris dengan `get_embeddings` dan rata-ratakan embedding dari anggota ensemble. Untuk baris train berlabel, ekstrak embedding per fold dengan konteks dari fold lain agar label baris itu sendiri tidak masuk konteks. Untuk train tanpa label, validasi, dan test, pakai konteks train berlabel. Simpan embedding per split dan seed untuk dipakai oleh semua varian. [Implementasi ekstraksi dan pembagian fold](../tabpfn_konteks.py).
+[Notebook Kaggle untuk RankUp dan ablasi distilasi](../notebook/kaggle_tabpfn_rankup.ipynb) sudah disiapkan. Hasil run belum tersedia.
+
+**Ekstraksi fitur.** TabPFN 3.5 menerima fitur tabular dan konteks dari data train berlabel. Ambil vektor per baris dengan `get_embeddings` dan rata-ratakan embedding dari anggota ensemble. Untuk baris train berlabel, ekstrak embedding per fold dengan konteks dari fold lain agar label baris itu sendiri tidak masuk konteks. Untuk train tanpa label, validasi, dan test, pakai konteks train berlabel. Simpan embedding per split dan seed untuk dipakai oleh semua varian. [Implementasi ekstraksi dan pembagian fold](../kode/tabpfn_konteks.py).
 
 **Training.** Bekukan bobot TabPFN dan latih **MLP serta head-nya** dari embedding tersebut. Pakai label asli untuk loss supervised. Pada data tanpa label, pakai loss RankUp dengan head regresi dan **ARC** (*auxiliary ranking classifier*) untuk NHANES dan Superconductivity, serta pseudo-label kelas **RankUp-CLS** untuk Pen Digits. Jika distilasi aktif, tambahkan loss agar prediksi MLP mengikuti prediksi TabPFN pada baris tanpa label yang sama. Jika augmentasi aktif, terapkan angular pada latent *strong view* MLP dengan cosine **0,30–0,50**.
 
@@ -99,7 +132,7 @@ Jalankan **Gaussian, Zero-out, dan SCARF** secara terpisah pada representasi *st
 | RankUp + embedding TabPFN + distilasi | Ya | Tidak |
 | RankUp + embedding TabPFN + distilasi + angular | Ya | Ya |
 
-Pertahankan embedding, arsitektur MLP, dan konfigurasi RankUp yang sama di keempat varian. Tabel ini menguji kontribusi distilasi dan augmentasi secara terpisah. Gunakan **distilasi TabPFN 3.5 + angular latent** dari kelompok 4 sebagai pembanding untuk melihat apakah menambahkan RankUp memperbaiki hasil. [Implementasi distilasi yang sudah ada](../tabpfn_konteks.py).
+Pertahankan embedding, arsitektur MLP, dan konfigurasi RankUp yang sama di keempat varian. Tabel ini menguji kontribusi distilasi dan augmentasi secara terpisah. Gunakan **distilasi TabPFN 3.5 + angular latent** dari kelompok 4 sebagai pembanding untuk melihat apakah menambahkan RankUp memperbaiki hasil. [Implementasi distilasi yang sudah ada](../kode/tabpfn_konteks.py).
 
 ### 3. Posisi augmentasi dan TabPFN yang ikut dilatih
 
