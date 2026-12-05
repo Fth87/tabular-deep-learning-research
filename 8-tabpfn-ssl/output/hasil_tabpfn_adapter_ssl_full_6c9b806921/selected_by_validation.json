@@ -1,0 +1,65 @@
+[
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "method": "tabpfn",
+    "metric": "qwk_calibrated",
+    "validation_mean": 0.26446839540426137
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "method": "adapter_ssl",
+    "metric": "qwk_calibrated",
+    "validation_mean": 0.3616387436417316
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "method": "tabpfn",
+    "metric": "qwk_calibrated",
+    "validation_mean": 0.39257638814783197
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "method": "tabpfn",
+    "metric": "macro_f1",
+    "validation_mean": 0.9092410053898036
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "method": "adapter_random",
+    "metric": "macro_f1",
+    "validation_mean": 0.9898016096478567
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "method": "adapter_local",
+    "metric": "macro_f1",
+    "validation_mean": 0.9970703311321855
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "method": "adapter_random",
+    "metric": "mse",
+    "validation_mean": 286.61456298828125
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "method": "adapter_random",
+    "metric": "mse",
+    "validation_mean": 149.29903157552084
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "method": "adapter_local",
+    "metric": "mse",
+    "validation_mean": 105.46417999267578
+  }
+]

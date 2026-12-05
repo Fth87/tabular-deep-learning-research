@@ -1,0 +1,120 @@
+{
+  "metrics": {
+    "validation_selection": {
+      "macro_f1": 0.8521226677867091,
+      "accuracy": 0.855807743658211
+    },
+    "validation_audit": {
+      "macro_f1": 0.8704958839670576,
+      "accuracy": 0.8733333333333333
+    },
+    "test": {
+      "macro_f1": 0.8449126460011221,
+      "accuracy": 0.8453401943967982
+    }
+  },
+  "training": {
+    "best_step": 75,
+    "history": [
+      {
+        "step": 1,
+        "selection_score": 0.34971506766166194,
+        "loss": 2.4799845218658447,
+        "acceptance": null
+      },
+      {
+        "step": 25,
+        "selection_score": 0.8336745688218226,
+        "loss": 0.5507237911224365,
+        "acceptance": null
+      },
+      {
+        "step": 50,
+        "selection_score": 0.8366922134808025,
+        "loss": 0.21227499842643738,
+        "acceptance": null
+      },
+      {
+        "step": 75,
+        "selection_score": 0.8521226677867091,
+        "loss": 0.08234855532646179,
+        "acceptance": null
+      },
+      {
+        "step": 100,
+        "selection_score": 0.8372729091042121,
+        "loss": 0.03429265320301056,
+        "acceptance": null
+      }
+    ],
+    "backbone_trainable": 204644088,
+    "head_trainable": 142282,
+    "first_backbone_update": {
+      "parameter": "x_embed.fourier.frequencies",
+      "max_abs_change_first_step": 1.0013580322265625e-05
+    },
+    "eval_context_rows": [
+      29,
+      35,
+      28,
+      9,
+      8,
+      46,
+      15,
+      7,
+      4,
+      22,
+      33,
+      3,
+      10,
+      55,
+      57,
+      30,
+      2,
+      37,
+      26,
+      45,
+      24,
+      16,
+      32,
+      18,
+      52,
+      44,
+      49,
+      56,
+      39,
+      27,
+      42,
+      31,
+      13,
+      48,
+      50,
+      41,
+      25,
+      0,
+      43,
+      12,
+      19,
+      40,
+      20,
+      1,
+      53,
+      36,
+      23,
+      58,
+      51,
+      14,
+      21,
+      54,
+      38,
+      5,
+      47,
+      6,
+      11,
+      34,
+      17
+    ],
+    "seconds": 51.80679069300004,
+    "peak_cuda_bytes": 3398577152
+  }
+}

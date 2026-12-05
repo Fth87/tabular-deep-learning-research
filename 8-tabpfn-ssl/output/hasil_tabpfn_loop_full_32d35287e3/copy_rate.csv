@@ -1,0 +1,136 @@
+dataset,label_percent,seed,backbone,name,method,strategy,round,n,copy_rate,rule,mean_abs_delta
+nhanes,1,42,tabpfn,tabpfn_loop_hard_k1,loop,hard,1,180,0.9888888888888889,level terdekat sama,0.01136360689997673
+nhanes,1,42,tabpfn,tabpfn_loop_hard_k2,loop,hard,2,180,0.9888888888888889,level terdekat sama,0.01125918235629797
+nhanes,1,42,tabpfn,tabpfn_loop_sample_k1,loop,sample,1,180,0.5166666666666667,level terdekat sama,0.5547331591447194
+nhanes,1,42,tabpfn,tabpfn_loop_sample_k2,loop,sample,2,180,0.6388888888888888,level terdekat sama,0.4103734705183241
+nhanes,1,42,tabpfn,tabpfn_cfmic_sample_m4,cfmic,sample,1,180,0.32222222222222224,level terdekat sama,0.8721780551804437
+nhanes,1,456,tabpfn,tabpfn_loop_hard_k1,loop,hard,1,180,1.0,level terdekat sama,0.0031941744964569807
+nhanes,1,456,tabpfn,tabpfn_loop_hard_k2,loop,hard,2,180,1.0,level terdekat sama,0.0011452966136857867
+nhanes,1,456,tabpfn,tabpfn_loop_sample_k1,loop,sample,1,180,0.95,level terdekat sama,0.056833317736163735
+nhanes,1,456,tabpfn,tabpfn_loop_sample_k2,loop,sample,2,180,0.9444444444444444,level terdekat sama,0.05826010002444188
+nhanes,1,456,tabpfn,tabpfn_cfmic_sample_m4,cfmic,sample,1,180,0.38333333333333336,level terdekat sama,0.7348922815587785
+pendigits,1,123,tabpfn,tabpfn_loop_hard_k1,loop,hard,1,295,1.0,kelas sama,
+pendigits,1,123,tabpfn,tabpfn_loop_hard_k2,loop,hard,2,295,1.0,kelas sama,
+pendigits,1,123,tabpfn,tabpfn_loop_sample_k1,loop,sample,1,295,1.0,kelas sama,
+pendigits,1,123,tabpfn,tabpfn_loop_sample_k2,loop,sample,2,295,1.0,kelas sama,
+pendigits,1,123,tabpfn,tabpfn_cfmic_sample_m4,cfmic,sample,1,295,0.8440677966101695,kelas sama,
+superconductivity,1,42,tabpfn,tabpfn_loop_hard_k1,loop,hard,1,750,0.0013333333333333333,median mendekati target,0.16007927060127258
+superconductivity,1,42,tabpfn,tabpfn_loop_hard_k2,loop,hard,2,750,0.0,median mendekati target,0.09335477650165558
+superconductivity,1,42,tabpfn,tabpfn_loop_sample_k1,loop,sample,1,750,0.0,median mendekati target,6.802048363640835
+superconductivity,1,42,tabpfn,tabpfn_loop_sample_k2,loop,sample,2,750,0.0,median mendekati target,6.962970119611763
+superconductivity,1,42,tabpfn,tabpfn_cfmic_sample_m4,cfmic,sample,1,750,0.0,median mendekati target,11.308489625972808
+superconductivity,1,456,tabpfn,tabpfn_loop_hard_k1,loop,hard,1,750,0.0,median mendekati target,0.16027721762657166
+superconductivity,1,456,tabpfn,tabpfn_loop_hard_k2,loop,hard,2,750,0.0026666666666666666,median mendekati target,0.09436840564012527
+superconductivity,1,456,tabpfn,tabpfn_loop_sample_k1,loop,sample,1,750,0.0,median mendekati target,8.449718465725917
+superconductivity,1,456,tabpfn,tabpfn_loop_sample_k2,loop,sample,2,750,0.0,median mendekati target,8.666305597690505
+superconductivity,1,456,tabpfn,tabpfn_cfmic_sample_m4,cfmic,sample,1,750,0.0,median mendekati target,13.415703645571014
+nhanes,10,123,tabpfn,tabpfn_loop_hard_k1,loop,hard,1,1825,0.9912328767123287,level terdekat sama,0.010695806704461575
+nhanes,10,123,tabpfn,tabpfn_loop_hard_k2,loop,hard,2,1825,0.9961643835616438,level terdekat sama,0.004795117769390345
+nhanes,10,123,tabpfn,tabpfn_loop_sample_k1,loop,sample,1,1825,0.6136986301369863,level terdekat sama,0.4252175987287335
+nhanes,10,123,tabpfn,tabpfn_loop_sample_k2,loop,sample,2,1825,0.6454794520547945,level terdekat sama,0.38575948300426954
+nhanes,10,123,tabpfn,tabpfn_cfmic_sample_m4,cfmic,sample,1,1825,0.5079452054794521,level terdekat sama,0.5872607329446975
+pendigits,10,42,tabpfn,tabpfn_loop_hard_k1,loop,hard,1,2995,1.0,kelas sama,
+pendigits,10,42,tabpfn,tabpfn_loop_hard_k2,loop,hard,2,2995,1.0,kelas sama,
+pendigits,10,42,tabpfn,tabpfn_loop_sample_k1,loop,sample,1,2995,0.9979966611018364,kelas sama,
+pendigits,10,42,tabpfn,tabpfn_loop_sample_k2,loop,sample,2,2995,0.9996661101836394,kelas sama,
+pendigits,10,42,tabpfn,tabpfn_cfmic_sample_m4,cfmic,sample,1,2995,0.9819699499165275,kelas sama,
+pendigits,10,456,tabpfn,tabpfn_loop_hard_k1,loop,hard,1,2995,1.0,kelas sama,
+pendigits,10,456,tabpfn,tabpfn_loop_hard_k2,loop,hard,2,2995,1.0,kelas sama,
+pendigits,10,456,tabpfn,tabpfn_loop_sample_k1,loop,sample,1,2995,0.9969949916527546,kelas sama,
+pendigits,10,456,tabpfn,tabpfn_loop_sample_k2,loop,sample,2,2995,0.9993322203672788,kelas sama,
+pendigits,10,456,tabpfn,tabpfn_cfmic_sample_m4,cfmic,sample,1,2995,0.9772954924874792,kelas sama,
+superconductivity,10,123,tabpfn,tabpfn_loop_hard_k1,loop,hard,1,5000,0.0048,median mendekati target,0.10771474242210388
+superconductivity,10,123,tabpfn,tabpfn_loop_hard_k2,loop,hard,2,5000,0.0022,median mendekati target,0.0878482311964035
+superconductivity,10,123,tabpfn,tabpfn_loop_sample_k1,loop,sample,1,5000,0.0002,median mendekati target,4.367463366047828
+superconductivity,10,123,tabpfn,tabpfn_loop_sample_k2,loop,sample,2,5000,0.0,median mendekati target,4.102601165964668
+superconductivity,10,123,tabpfn,tabpfn_cfmic_sample_m4,cfmic,sample,1,5000,0.0004,median mendekati target,7.430138889795794
+nhanes,30,42,tabpfn,tabpfn_loop_hard_k1,loop,hard,1,2559,0.9921844470496287,level terdekat sama,0.012110257521271706
+nhanes,30,42,tabpfn,tabpfn_loop_hard_k2,loop,hard,2,2559,0.9953106682297772,level terdekat sama,0.005203523673117161
+nhanes,30,42,tabpfn,tabpfn_loop_sample_k1,loop,sample,1,2559,0.5588120359515436,level terdekat sama,0.4771887435723022
+nhanes,30,42,tabpfn,tabpfn_loop_sample_k2,loop,sample,2,2559,0.49628761234857366,level terdekat sama,0.5243806850285957
+nhanes,30,42,tabpfn,tabpfn_cfmic_sample_m4,cfmic,sample,1,2559,0.47870261821023835,level terdekat sama,0.6092926819793132
+nhanes,30,456,tabpfn,tabpfn_loop_hard_k1,loop,hard,1,2559,0.9886674482219617,level terdekat sama,0.013609648682177067
+nhanes,30,456,tabpfn,tabpfn_loop_hard_k2,loop,hard,2,2559,0.9972645564673701,level terdekat sama,0.00429553771391511
+nhanes,30,456,tabpfn,tabpfn_loop_sample_k1,loop,sample,1,2559,0.5752246971473232,level terdekat sama,0.45891624179003804
+nhanes,30,456,tabpfn,tabpfn_loop_sample_k2,loop,sample,2,2559,0.6787807737397421,level terdekat sama,0.3294042279683971
+nhanes,30,456,tabpfn,tabpfn_cfmic_sample_m4,cfmic,sample,1,2559,0.45720984759671746,level terdekat sama,0.6219105603360441
+pendigits,30,123,tabpfn,tabpfn_loop_hard_k1,loop,hard,1,4197,1.0,kelas sama,
+pendigits,30,123,tabpfn,tabpfn_loop_hard_k2,loop,hard,2,4197,1.0,kelas sama,
+pendigits,30,123,tabpfn,tabpfn_loop_sample_k1,loop,sample,1,4197,0.9992852037169406,kelas sama,
+pendigits,30,123,tabpfn,tabpfn_loop_sample_k2,loop,sample,2,4197,0.9997617345723135,kelas sama,
+pendigits,30,123,tabpfn,tabpfn_cfmic_sample_m4,cfmic,sample,1,4197,0.9926137717417203,kelas sama,
+superconductivity,30,42,tabpfn,tabpfn_loop_hard_k1,loop,hard,1,5000,0.0008,median mendekati target,0.15486301481723785
+superconductivity,30,42,tabpfn,tabpfn_loop_hard_k2,loop,hard,2,5000,0.0014,median mendekati target,0.1185443326830864
+superconductivity,30,42,tabpfn,tabpfn_loop_sample_k1,loop,sample,1,5000,0.0002,median mendekati target,2.824613517782109
+superconductivity,30,42,tabpfn,tabpfn_loop_sample_k2,loop,sample,2,5000,0.0004,median mendekati target,2.608708068479259
+superconductivity,30,42,tabpfn,tabpfn_cfmic_sample_m4,cfmic,sample,1,5000,0.0,median mendekati target,5.7854958350824655
+superconductivity,30,456,tabpfn,tabpfn_loop_hard_k1,loop,hard,1,5000,0.0018,median mendekati target,0.16468647122383118
+superconductivity,30,456,tabpfn,tabpfn_loop_hard_k2,loop,hard,2,5000,0.001,median mendekati target,0.12687790393829346
+superconductivity,30,456,tabpfn,tabpfn_loop_sample_k1,loop,sample,1,5000,0.0,median mendekati target,2.741595182211633
+superconductivity,30,456,tabpfn,tabpfn_loop_sample_k2,loop,sample,2,5000,0.0002,median mendekati target,2.4884294529123507
+superconductivity,30,456,tabpfn,tabpfn_cfmic_sample_m4,cfmic,sample,1,5000,0.0002,median mendekati target,5.703488353968691
+nhanes,1,123,tabpfn,tabpfn_loop_hard_k1,loop,hard,1,180,1.0,level terdekat sama,0.009547349065542221
+nhanes,1,123,tabpfn,tabpfn_loop_hard_k2,loop,hard,2,180,1.0,level terdekat sama,0.0029464615508913994
+nhanes,1,123,tabpfn,tabpfn_loop_sample_k1,loop,sample,1,180,0.8555555555555555,level terdekat sama,0.14846029937681224
+nhanes,1,123,tabpfn,tabpfn_loop_sample_k2,loop,sample,2,180,0.9166666666666666,level terdekat sama,0.09035281780589786
+nhanes,1,123,tabpfn,tabpfn_cfmic_sample_m4,cfmic,sample,1,180,0.3888888888888889,level terdekat sama,0.7772004856003656
+pendigits,1,42,tabpfn,tabpfn_loop_hard_k1,loop,hard,1,295,1.0,kelas sama,
+pendigits,1,42,tabpfn,tabpfn_loop_hard_k2,loop,hard,2,295,1.0,kelas sama,
+pendigits,1,42,tabpfn,tabpfn_loop_sample_k1,loop,sample,1,295,0.9932203389830508,kelas sama,
+pendigits,1,42,tabpfn,tabpfn_loop_sample_k2,loop,sample,2,295,1.0,kelas sama,
+pendigits,1,42,tabpfn,tabpfn_cfmic_sample_m4,cfmic,sample,1,295,0.8610169491525423,kelas sama,
+pendigits,1,456,tabpfn,tabpfn_loop_hard_k1,loop,hard,1,295,1.0,kelas sama,
+pendigits,1,456,tabpfn,tabpfn_loop_hard_k2,loop,hard,2,295,1.0,kelas sama,
+pendigits,1,456,tabpfn,tabpfn_loop_sample_k1,loop,sample,1,295,0.9932203389830508,kelas sama,
+pendigits,1,456,tabpfn,tabpfn_loop_sample_k2,loop,sample,2,295,0.9932203389830508,kelas sama,
+pendigits,1,456,tabpfn,tabpfn_cfmic_sample_m4,cfmic,sample,1,295,0.735593220338983,kelas sama,
+superconductivity,1,123,tabpfn,tabpfn_loop_hard_k1,loop,hard,1,750,0.0013333333333333333,median mendekati target,0.1261572688817978
+superconductivity,1,123,tabpfn,tabpfn_loop_hard_k2,loop,hard,2,750,0.0013333333333333333,median mendekati target,0.08102666586637497
+superconductivity,1,123,tabpfn,tabpfn_loop_sample_k1,loop,sample,1,750,0.0,median mendekati target,7.698881193320815
+superconductivity,1,123,tabpfn,tabpfn_loop_sample_k2,loop,sample,2,750,0.0,median mendekati target,7.329440468117737
+superconductivity,1,123,tabpfn,tabpfn_cfmic_sample_m4,cfmic,sample,1,750,0.0,median mendekati target,11.286270748026379
+nhanes,10,42,tabpfn,tabpfn_loop_hard_k1,loop,hard,1,1825,0.993972602739726,level terdekat sama,0.0067581674084067345
+nhanes,10,42,tabpfn,tabpfn_loop_hard_k2,loop,hard,2,1825,0.9972602739726028,level terdekat sama,0.004970754496753216
+nhanes,10,42,tabpfn,tabpfn_loop_sample_k1,loop,sample,1,1825,0.6115068493150685,level terdekat sama,0.4262214154576602
+nhanes,10,42,tabpfn,tabpfn_loop_sample_k2,loop,sample,2,1825,0.5884931506849315,level terdekat sama,0.4564143778200019
+nhanes,10,42,tabpfn,tabpfn_cfmic_sample_m4,cfmic,sample,1,1825,0.48,level terdekat sama,0.6226043672431005
+nhanes,10,456,tabpfn,tabpfn_loop_hard_k1,loop,hard,1,1825,0.9978082191780822,level terdekat sama,0.005036558490246534
+nhanes,10,456,tabpfn,tabpfn_loop_hard_k2,loop,hard,2,1825,0.9961643835616438,level terdekat sama,0.004435134120285511
+nhanes,10,456,tabpfn,tabpfn_loop_sample_k1,loop,sample,1,1825,0.5397260273972603,level terdekat sama,0.5206488638708037
+nhanes,10,456,tabpfn,tabpfn_loop_sample_k2,loop,sample,2,1825,0.566027397260274,level terdekat sama,0.4694163578830353
+nhanes,10,456,tabpfn,tabpfn_cfmic_sample_m4,cfmic,sample,1,1825,0.4778082191780822,level terdekat sama,0.6188543022822027
+pendigits,10,123,tabpfn,tabpfn_loop_hard_k1,loop,hard,1,2995,1.0,kelas sama,
+pendigits,10,123,tabpfn,tabpfn_loop_hard_k2,loop,hard,2,2995,1.0,kelas sama,
+pendigits,10,123,tabpfn,tabpfn_loop_sample_k1,loop,sample,1,2995,0.9979966611018364,kelas sama,
+pendigits,10,123,tabpfn,tabpfn_loop_sample_k2,loop,sample,2,2995,0.9976627712854758,kelas sama,
+pendigits,10,123,tabpfn,tabpfn_cfmic_sample_m4,cfmic,sample,1,2995,0.9776293823038398,kelas sama,
+superconductivity,10,42,tabpfn,tabpfn_loop_hard_k1,loop,hard,1,5000,0.0018,median mendekati target,0.10756471008062363
+superconductivity,10,42,tabpfn,tabpfn_loop_hard_k2,loop,hard,2,5000,0.0028,median mendekati target,0.08762051910161972
+superconductivity,10,42,tabpfn,tabpfn_loop_sample_k1,loop,sample,1,5000,0.0,median mendekati target,4.266980964387444
+superconductivity,10,42,tabpfn,tabpfn_loop_sample_k2,loop,sample,2,5000,0.0,median mendekati target,4.2006002998834315
+superconductivity,10,42,tabpfn,tabpfn_cfmic_sample_m4,cfmic,sample,1,5000,0.0,median mendekati target,7.584041827725595
+superconductivity,10,456,tabpfn,tabpfn_loop_hard_k1,loop,hard,1,5000,0.0028,median mendekati target,0.11170247942209244
+superconductivity,10,456,tabpfn,tabpfn_loop_hard_k2,loop,hard,2,5000,0.0016,median mendekati target,0.088733971118927
+superconductivity,10,456,tabpfn,tabpfn_loop_sample_k1,loop,sample,1,5000,0.0,median mendekati target,4.518366039386607
+superconductivity,10,456,tabpfn,tabpfn_loop_sample_k2,loop,sample,2,5000,0.0002,median mendekati target,4.092183803070096
+superconductivity,10,456,tabpfn,tabpfn_cfmic_sample_m4,cfmic,sample,1,5000,0.0,median mendekati target,7.180213888237247
+nhanes,30,123,tabpfn,tabpfn_loop_hard_k1,loop,hard,1,2559,0.9921844470496287,level terdekat sama,0.01145623717457056
+nhanes,30,123,tabpfn,tabpfn_loop_hard_k2,loop,hard,2,2559,0.9980461117624072,level terdekat sama,0.003543348051607609
+nhanes,30,123,tabpfn,tabpfn_loop_sample_k1,loop,sample,1,2559,0.684251660805002,level terdekat sama,0.3254690376423727
+nhanes,30,123,tabpfn,tabpfn_loop_sample_k2,loop,sample,2,2559,0.6869871043376319,level terdekat sama,0.3216192963627364
+nhanes,30,123,tabpfn,tabpfn_cfmic_sample_m4,cfmic,sample,1,2559,0.5123094958968347,level terdekat sama,0.5587446873147957
+pendigits,30,42,tabpfn,tabpfn_loop_hard_k1,loop,hard,1,4197,1.0,kelas sama,
+pendigits,30,42,tabpfn,tabpfn_loop_hard_k2,loop,hard,2,4197,1.0,kelas sama,
+pendigits,30,42,tabpfn,tabpfn_loop_sample_k1,loop,sample,1,4197,1.0,kelas sama,
+pendigits,30,42,tabpfn,tabpfn_loop_sample_k2,loop,sample,2,4197,0.9980938765785085,kelas sama,
+pendigits,30,42,tabpfn,tabpfn_cfmic_sample_m4,cfmic,sample,1,4197,0.9928520371694067,kelas sama,
+pendigits,30,456,tabpfn,tabpfn_loop_hard_k1,loop,hard,1,4197,1.0,kelas sama,
+pendigits,30,456,tabpfn,tabpfn_loop_hard_k2,loop,hard,2,4197,1.0,kelas sama,
+pendigits,30,456,tabpfn,tabpfn_loop_sample_k1,loop,sample,1,4197,1.0,kelas sama,
+pendigits,30,456,tabpfn,tabpfn_loop_sample_k2,loop,sample,2,4197,0.9997617345723135,kelas sama,
+pendigits,30,456,tabpfn,tabpfn_cfmic_sample_m4,cfmic,sample,1,4197,0.9954729568739575,kelas sama,
+superconductivity,30,123,tabpfn,tabpfn_loop_hard_k1,loop,hard,1,5000,0.0008,median mendekati target,0.142571821808815
+superconductivity,30,123,tabpfn,tabpfn_loop_hard_k2,loop,hard,2,5000,0.0012,median mendekati target,0.11167678236961365
+superconductivity,30,123,tabpfn,tabpfn_loop_sample_k1,loop,sample,1,5000,0.0,median mendekati target,2.5470558732394917
+superconductivity,30,123,tabpfn,tabpfn_loop_sample_k2,loop,sample,2,5000,0.0002,median mendekati target,2.243675660111364
+superconductivity,30,123,tabpfn,tabpfn_cfmic_sample_m4,cfmic,sample,1,5000,0.0,median mendekati target,5.40768975144729

@@ -1,0 +1,38 @@
+{
+  "weights_sha256": "ece4d67eadfea42eb0e610df5189bea60cb7f31073d81e9c7a019b76eacf0be3",
+  "masks": [
+    42,
+    101,
+    202,
+    303,
+    404
+  ],
+  "percents": [
+    1,
+    10,
+    30
+  ],
+  "steps": 400,
+  "chunk": 256,
+  "methods": [
+    "tabpfn",
+    "linear_supervised",
+    "mlp_supervised",
+    "mlp_rankup",
+    "mlp_rcus_labeled",
+    "mlp_rcus",
+    "mlp_rcus_angular",
+    "ft_transformer_supervised",
+    "ft_transformer_rankup",
+    "ft_transformer_rcus_labeled",
+    "ft_transformer_rcus",
+    "ft_transformer_rcus_angular",
+    "tabm_supervised",
+    "tabm_rankup",
+    "tabm_rcus_labeled",
+    "tabm_rcus",
+    "tabm_rcus_angular",
+    "blend_selection"
+  ],
+  "device": "Tesla T4"
+}

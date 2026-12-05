@@ -1,0 +1,167 @@
+{
+  "methods": [
+    {
+      "dataset": "superconductivity",
+      "percent": 30,
+      "seed": 123,
+      "method": "tabpfn",
+      "selected_step": null,
+      "validation_history": [],
+      "validation": {
+        "mse": 104.4354248046875,
+        "mae": 6.024624347686768,
+        "r2": 0.9124222993850708,
+        "spearman": 0.9462334829869086
+      },
+      "test": {
+        "mse": 116.16869354248047,
+        "mae": 6.078763961791992,
+        "r2": 0.8985168933868408,
+        "spearman": 0.9376217960511403
+      }
+    },
+    {
+      "dataset": "superconductivity",
+      "percent": 30,
+      "seed": 123,
+      "method": "adapter_local",
+      "selected_step": 60,
+      "validation_history": [
+        {
+          "step": 60,
+          "validation": 104.36158752441406,
+          "supervised": -0.47215527296066284,
+          "anchor": 0.007163166534155607,
+          "consistency": 0.0
+        },
+        {
+          "step": 120,
+          "validation": 104.8248519897461,
+          "supervised": -0.8033486604690552,
+          "anchor": 0.01661643758416176,
+          "consistency": 0.0
+        }
+      ],
+      "validation": {
+        "mse": 104.36158752441406,
+        "mae": 6.057165622711182,
+        "r2": 0.9124842286109924,
+        "spearman": 0.9463994880288246
+      },
+      "test": {
+        "mse": 116.52848815917969,
+        "mae": 6.11776065826416,
+        "r2": 0.8982025980949402,
+        "spearman": 0.9377761359539513
+      }
+    },
+    {
+      "dataset": "superconductivity",
+      "percent": 30,
+      "seed": 123,
+      "method": "adapter_random",
+      "selected_step": 60,
+      "validation_history": [
+        {
+          "step": 60,
+          "validation": 104.24153900146484,
+          "supervised": -0.4658881723880768,
+          "anchor": 0.003154624020680785,
+          "consistency": 0.0
+        },
+        {
+          "step": 120,
+          "validation": 104.60078430175781,
+          "supervised": -0.8131612539291382,
+          "anchor": 0.008450675755739212,
+          "consistency": 0.0
+        }
+      ],
+      "validation": {
+        "mse": 104.24153900146484,
+        "mae": 6.014895439147949,
+        "r2": 0.9125849008560181,
+        "spearman": 0.9466009374061928
+      },
+      "test": {
+        "mse": 116.31779479980469,
+        "mae": 6.075628757476807,
+        "r2": 0.8983866572380066,
+        "spearman": 0.9381497200219476
+      }
+    },
+    {
+      "dataset": "superconductivity",
+      "percent": 30,
+      "seed": 123,
+      "method": "adapter_neighbors",
+      "selected_step": 60,
+      "validation_history": [
+        {
+          "step": 60,
+          "validation": 104.28132629394531,
+          "supervised": -0.46571841835975647,
+          "anchor": 0.006180633790791035,
+          "consistency": 0.0
+        },
+        {
+          "step": 120,
+          "validation": 104.6075668334961,
+          "supervised": -0.8126585483551025,
+          "anchor": 0.010324627161026001,
+          "consistency": 0.0
+        }
+      ],
+      "validation": {
+        "mse": 104.28132629394531,
+        "mae": 6.043104648590088,
+        "r2": 0.9125515222549438,
+        "spearman": 0.9464446933785585
+      },
+      "test": {
+        "mse": 116.4878921508789,
+        "mae": 6.1064252853393555,
+        "r2": 0.8982380628585815,
+        "spearman": 0.9378108860041663
+      }
+    },
+    {
+      "dataset": "superconductivity",
+      "percent": 30,
+      "seed": 123,
+      "method": "adapter_ssl",
+      "selected_step": 60,
+      "validation_history": [
+        {
+          "step": 60,
+          "validation": 104.28152465820312,
+          "supervised": -0.4657299518585205,
+          "anchor": 0.00615901593118906,
+          "consistency": 1.3375439266383182e-05
+        },
+        {
+          "step": 120,
+          "validation": 104.60079193115234,
+          "supervised": -0.8129489421844482,
+          "anchor": 0.01020505279302597,
+          "consistency": 3.711313911480829e-05
+        }
+      ],
+      "validation": {
+        "mse": 104.28152465820312,
+        "mae": 6.043080806732178,
+        "r2": 0.9125513434410095,
+        "spearman": 0.9464453327880172
+      },
+      "test": {
+        "mse": 116.48748016357422,
+        "mae": 6.106395721435547,
+        "r2": 0.8982384204864502,
+        "spearman": 0.9378105524253483
+      }
+    }
+  ],
+  "identity_max_abs_diff": 0.2231597900390625,
+  "bank_rows": 256,
+  "unlabeled_query_rows": 128
+}

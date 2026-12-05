@@ -1,0 +1,115 @@
+{
+  "metrics": {
+    "validation_selection": {
+      "mse": 0.9527658820152283,
+      "mae": 0.7608675360679626,
+      "r2": 0.015851855278015137,
+      "spearman": 0.1801647426050363,
+      "qwk": 0.020757020757020794,
+      "ordinal_mae": 0.7423469387755102,
+      "accuracy": 0.3979591836734694,
+      "qwk_calibrated": 0.1752305665349143
+    },
+    "validation_audit": {
+      "mse": 0.9803574085235596,
+      "mae": 0.7744030952453613,
+      "r2": 0.0030069351196289062,
+      "spearman": 0.16850143192463649,
+      "qwk": 0.0005911912503696604,
+      "ordinal_mae": 0.7602040816326531,
+      "accuracy": 0.3877551020408163,
+      "qwk_calibrated": 0.16062792142876436
+    },
+    "test": {
+      "mse": 0.9651666879653931,
+      "mae": 0.7614792585372925,
+      "r2": 0.010835528373718262,
+      "spearman": 0.19272205207674148,
+      "qwk": 0.006945650286508065,
+      "ordinal_mae": 0.7512755102040817,
+      "accuracy": 0.39158163265306123,
+      "qwk_calibrated": 0.1910717254255061
+    }
+  },
+  "training": {
+    "best_step": 25,
+    "history": [
+      {
+        "step": 1,
+        "selection_score": 0.0566534914361001,
+        "loss": 1.4671119451522827,
+        "acceptance": null
+      },
+      {
+        "step": 25,
+        "selection_score": 0.1752305665349143,
+        "loss": 0.9977542161941528,
+        "acceptance": null
+      },
+      {
+        "step": 50,
+        "selection_score": 0.17259552042160742,
+        "loss": 0.7608202695846558,
+        "acceptance": null
+      },
+      {
+        "step": 75,
+        "selection_score": 0.13570487483530957,
+        "loss": 0.5802919268608093,
+        "acceptance": null
+      },
+      {
+        "step": 100,
+        "selection_score": 0.07246376811594202,
+        "loss": 0.5510198473930359,
+        "acceptance": null
+      }
+    ],
+    "backbone_trainable": 16932608,
+    "head_trainable": 141827,
+    "first_backbone_update": {
+      "parameter": "icl_blocks.22.icl_attention.softmax_scaling_layer.base_mlp.0.weight",
+      "max_abs_change_first_step": 2.002716064453125e-05
+    },
+    "eval_context_rows": [
+      34,
+      21,
+      4,
+      2,
+      13,
+      6,
+      23,
+      17,
+      33,
+      22,
+      1,
+      30,
+      9,
+      15,
+      8,
+      16,
+      11,
+      28,
+      20,
+      14,
+      12,
+      32,
+      3,
+      24,
+      5,
+      35,
+      27,
+      25,
+      31,
+      18,
+      19,
+      10,
+      0,
+      29,
+      7,
+      26
+    ],
+    "seconds": 11.622598135999851,
+    "peak_cuda_bytes": 1133173248
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "percents": [
+    1,
+    10,
+    30
+  ],
+  "masks": [
+    42,
+    101,
+    202,
+    303,
+    404
+  ],
+  "steps": 100,
+  "val_every": 25,
+  "context": 64,
+  "eval_context": 128,
+  "chunk": 96,
+  "weight_sha256": "ece4d67eadfea42eb0e610df5189bea60cb7f31073d81e9c7a019b76eacf0be3"
+}

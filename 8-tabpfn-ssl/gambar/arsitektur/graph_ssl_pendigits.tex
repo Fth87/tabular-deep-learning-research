@@ -1,0 +1,156 @@
+\documentclass[border=8pt]{standalone}
+\usepackage{amsmath,amssymb}
+\usepackage{mathptmx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc}
+
+\definecolor{ink}{HTML}{3A3936}
+\definecolor{muted}{HTML}{6C6A65}
+\definecolor{dataF}{HTML}{F0EFEC}
+\definecolor{modelE}{HTML}{2A78D6}
+\definecolor{modelF}{HTML}{DCE9F9}
+\definecolor{augE}{HTML}{E35822}
+\definecolor{augF}{HTML}{FDE3D6}
+\definecolor{opE}{HTML}{6250D6}
+\definecolor{opF}{HTML}{EBE9FB}
+\definecolor{outE}{HTML}{16805B}
+\definecolor{outF}{HTML}{D9F3E9}
+
+\tikzset{
+  every node/.style={font=\small,text=ink,align=center},
+  title/.style={font=\normalsize\bfseries,anchor=west},
+  note/.style={font=\footnotesize,text=muted},
+  box/.style={rectangle,rounded corners=2.5pt,minimum height=10mm,
+    minimum width=15mm,inner sep=3pt,line width=.7pt},
+  data/.style={box,fill=dataF,draw=muted},
+  model/.style={box,fill=modelF,draw=modelE},
+  geometry/.style={box,fill=augF,draw=augE},
+  op/.style={box,fill=opF,draw=opE},
+  output/.style={box,fill=outF,draw=outE},
+  flow/.style={-{Stealth[length=2mm]},draw=ink,line width=.75pt,rounded corners=2.5pt},
+  edge/.style={draw=muted!70,line width=.6pt},
+  queryedge/.style={draw=outE,dashed,line width=.75pt},
+  vertex/.style={circle,draw=opE,fill=white,minimum size=3.6mm,inner sep=0pt,
+    line width=.65pt,font=\scriptsize},
+  seed/.style={vertex,fill=opE,text=white},
+}
+
+\newcommand{\strokes}{
+  \draw[augE,line width=.85pt] (-.46,.26)--(-.22,.30)--(.05,.29)--(.40,.26)
+      --(.21,.07)--(.03,-.14)--(-.11,-.34)--(-.20,-.48);
+  \foreach \p in {(-.46,.26),(-.22,.30),(.05,.29),(.40,.26),
+                   (.21,.07),(.03,-.14),(-.11,-.34),(-.20,-.48)}
+    \fill[augE] \p circle (1.15pt);
+}
+
+% The same training graph appears before propagation, after propagation and at inference.
+\newcommand{\network}[3]{
+\begin{scope}[shift={(#1,#2)}]
+  \coordinate (a) at (-1.15,.26);
+  \coordinate (b) at (-.53,.80);
+  \coordinate (c) at (.13,.27);
+  \coordinate (d) at (-.54,-.38);
+  \coordinate (e) at (.77,-.31);
+  \coordinate (f) at (1.10,.66);
+  \draw[edge] (a)--(b)--(c)--(f)--(e)--(c)--(d)--(a) (b)--(d)--(e);
+  \ifnum#3=0
+    \foreach \v in {b,c,d,e} \node[vertex] at (\v) {};
+  \else
+    \node[vertex,fill=opE!52,text=white] at (b) {};
+    \node[vertex,fill=opE!34] at (c) {};
+    \node[vertex,fill=opE!62] at (d) {};
+    \node[vertex,fill=opE!18] at (e) {};
+  \fi
+  \node[seed] at (a) {7};
+  \node[seed] at (f) {2};
+\end{scope}
+}
+
+\begin{document}
+\begin{tikzpicture}
+\node[title] at (-.87,1.48) {(a) Graph SSL pada Pen Digits};
+
+\def\g{0}
+\def\m{-1.65}
+\node[data,minimum height=12mm] (train) at (0,\g) {$X_L, X_U$\\[-1pt]{\scriptsize train}};
+\node[geometry,minimum width=23mm,minimum height=12mm] (geo) at (2.46,\g)
+  {Fitur lintasan\\[-1pt]{\scriptsize $16\to46$ fitur}};
+\node[op,minimum width=21mm,minimum height=12mm] (knn) at (5.13,\g)
+  {Graf $k$-NN\\[-1pt]{\scriptsize $k=20$}};
+\node[op,minimum width=26mm,minimum height=12mm] (prop) at (8.04,\g)
+  {Propagasi label\\[-1pt]{\scriptsize 64 iterasi}};
+\node[op,minimum width=22mm,minimum height=12mm] (read) at (11.02,\g)
+  {Interpolasi\\[-1pt]{\scriptsize $k=12$}};
+\node[output,minimum width=25mm,minimum height=19mm] (blend) at (14.1,-.81)
+  {Campuran\\[1pt]$p_{\mathrm{akhir}}$};
+\node[data,minimum width=14mm] (pred) at (16.66,-.81) {$\hat y$\\[-1pt]{\scriptsize argmax}};
+
+\node[data] (labeled) at (0,\m) {$X_L,y_L$\\[-1pt]{\scriptsize konteks}};
+\node[model,minimum width=24mm] (tab) at (5.13,\m)
+  {TabPFN 3.5\\[-1pt]{\scriptsize bobot beku}};
+\node[data,minimum height=6.7mm,minimum width=16mm] (query) at (8.04,\m)
+  {$x_q$\\[-2pt]{\scriptsize kueri}};
+\node[data,minimum height=5mm,minimum width=11mm] (labels) at (8.04,1.02) {$y_L$};
+
+\draw[flow] (train)--(geo);
+\draw[flow] (geo)--(knn);
+\draw[flow] (knn)--(prop);
+\draw[flow] (labels)--(prop);
+\draw[flow] (prop)--(read);
+\draw[flow] (read.east) -- node[note,above] {$p_G$} ++(.48,0) |- ([yshift=3mm]blend.west);
+\draw[flow] (labeled)--(tab);
+\draw[flow] (query.west)--(tab.east);
+\draw[flow] (query.east) -- (11.02,\m) -- node[note,right,pos=.59] {$\phi(x_q)$} (read.south);
+\draw[flow] (tab.south) -- (5.13,-2.45) -- node[note,below,pos=.72] {$p_T$} (12.64,-2.45)
+    |- ([yshift=-3mm]blend.west);
+\draw[flow] (blend)--(pred);
+
+\draw[muted!42] (-.87,-2.87)--(17.40,-2.87);
+\node[title] at (-.87,-3.25) {(b) Dari lintasan ke sinyal kelas};
+
+\begin{scope}[shift={(.29,-4.87)}]
+  \draw[edge,-{Stealth[length=1.35mm]}] (-.70,-.62)--(.65,-.62);
+  \draw[edge,-{Stealth[length=1.35mm]}] (-.70,-.62)--(-.70,.55);
+  \strokes
+\end{scope}
+\node[note] at (.22,-5.88) {8 titik pena};
+\draw[flow] (1.20,-4.78)--(2.36,-4.78);
+\node[note,above] at (1.78,-4.67) {$\phi$};
+
+\network{3.72}{-4.84}{0}
+\node[note] at (3.72,-5.88) {Graf awal};
+\draw[flow] (5.18,-4.78)--(6.42,-4.78);
+\node[note,above] at (5.79,-4.67) {$\times 64$};
+
+\network{7.86}{-4.84}{1}
+\node[note] at (7.86,-5.88) {Skor label terdifusi};
+\draw[flow] (9.32,-4.78)--(10.55,-4.78);
+
+\network{11.96}{-4.84}{1}
+\coordinate (q) at (13.68,-4.59);
+\draw[queryedge] (q)--(12.73,-5.15) (q)--(13.06,-4.18) (q)--(12.09,-4.57);
+\node[vertex,draw=outE,fill=outF,text=outE] at (q) {$q$};
+\node[note] at (12.41,-5.88) {Kueri membaca graf train};
+
+\draw[flow] (13.94,-4.59)--(14.67,-4.59);
+\begin{scope}[shift={(14.92,-4.87)}]
+  \draw[edge] (-.12,-.34)--(2.05,-.34);
+  \foreach \x/\h/\c/\tone in {.24/.41/2/opE!55,1.30/.92/7/opE}{
+    \fill[\tone] (\x,-.34) rectangle ++(.44,\h);
+    \node[note,below] at (\x+.22,-.36) {\c};
+  }
+\end{scope}
+\node[note] at (15.84,-5.88) {Skor kelas kueri};
+
+\node[seed,minimum size=2.8mm] at (-.64,-6.56) {};
+\node[note,anchor=west] at (-.45,-6.56) {Label asli};
+\node[vertex,minimum size=2.8mm] at (1.66,-6.56) {};
+\node[note,anchor=west] at (1.85,-6.56) {Tanpa label};
+\draw[queryedge] (4.00,-6.56)--(4.47,-6.56);
+\node[note,anchor=west] at (4.51,-6.56) {Tetangga kueri};
+
+\node[anchor=east,font=\footnotesize] at (17.40,-6.56)
+  {$H^{t+1}=0.92PH^t+0.08H^0
+    \qquad p_{\mathrm{akhir}}=(1-\beta)p_T+\beta p_G$};
+\end{tikzpicture}
+\end{document}

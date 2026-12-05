@@ -1,0 +1,21 @@
+{
+  "dataset": "superconductivity",
+  "percent": 1,
+  "seed": 42,
+  "method": "tabpfn",
+  "selected_epoch": 0,
+  "trainable_parameters": 0,
+  "history": [],
+  "validation": {
+    "mse": 292.35394287109375,
+    "mae": 12.116374969482422,
+    "r2": 0.754837155342102,
+    "spearman": 0.8607019711988773
+  },
+  "test": {
+    "mse": 320.41131591796875,
+    "mae": 12.500955581665039,
+    "r2": 0.720093846321106,
+    "spearman": 0.8372607491406855
+  }
+}

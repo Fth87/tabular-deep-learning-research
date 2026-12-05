@@ -1,0 +1,50 @@
+{
+  "dataset": "nhanes",
+  "percent": 30,
+  "seed": 42,
+  "method": "head_only",
+  "selected_epoch": 0,
+  "trainable_parameters": 9320328,
+  "history": [
+    {
+      "epoch": 0,
+      "validation_score": 0.3947550955074165,
+      "mean_train_loss": null
+    },
+    {
+      "epoch": 4,
+      "validation_score": 0.3947550955074165,
+      "mean_train_loss": 1.2960253357887268
+    },
+    {
+      "epoch": 8,
+      "validation_score": 0.3947550955074165,
+      "mean_train_loss": 1.3188882172107697
+    },
+    {
+      "epoch": 12,
+      "validation_score": 0.3947550955074165,
+      "mean_train_loss": 1.2856231331825256
+    }
+  ],
+  "validation": {
+    "mse": 0.805290699005127,
+    "mae": 0.7204607725143433,
+    "r2": 0.17468655109405518,
+    "spearman": 0.4159767527918106,
+    "qwk": 0.33956645330961277,
+    "ordinal_mae": 0.6772959183673469,
+    "accuracy": 0.42091836734693877,
+    "qwk_calibrated": 0.3947550955074165
+  },
+  "test": {
+    "mse": 0.7986001968383789,
+    "mae": 0.7284721732139587,
+    "r2": 0.1815434694290161,
+    "spearman": 0.4148854094236553,
+    "qwk": 0.3156749485678114,
+    "ordinal_mae": 0.7040816326530612,
+    "accuracy": 0.38903061224489793,
+    "qwk_calibrated": 0.42501664447403464
+  }
+}

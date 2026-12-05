@@ -1,0 +1,135 @@
+[
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 101,
+    "method": "tabpfn",
+    "metric": "macro_f1",
+    "n_labeled": 599,
+    "n_unlabeled": 5396,
+    "pseudo_context_rows": 764,
+    "recipe": {},
+    "validation_selection": 0.9931718377408034,
+    "validation_audit": 0.9908100543893296,
+    "test": 0.9771190830226674
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 101,
+    "method": "supervised_ensemble",
+    "metric": "macro_f1",
+    "n_labeled": 599,
+    "n_unlabeled": 5396,
+    "pseudo_context_rows": 764,
+    "recipe": {
+      "candidate": "anchor",
+      "weight": 0.0
+    },
+    "validation_selection": 0.9931718377408034,
+    "validation_audit": 0.9908100543893296,
+    "test": 0.9771190830226674
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 101,
+    "method": "residual_labeled",
+    "metric": "macro_f1",
+    "n_labeled": 599,
+    "n_unlabeled": 5396,
+    "pseudo_context_rows": 764,
+    "recipe": {
+      "candidate": "anchor",
+      "weight": 0.0
+    },
+    "validation_selection": 0.9931718377408034,
+    "validation_audit": 0.9908100543893296,
+    "test": 0.9771190830226674
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 101,
+    "method": "residual_ssl",
+    "metric": "macro_f1",
+    "n_labeled": 599,
+    "n_unlabeled": 5396,
+    "pseudo_context_rows": 764,
+    "recipe": {
+      "candidate": "anchor",
+      "weight": 0.0
+    },
+    "validation_selection": 0.9931718377408034,
+    "validation_audit": 0.9908100543893296,
+    "test": 0.9771190830226674
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 101,
+    "method": "graph_ssl",
+    "metric": "macro_f1",
+    "n_labeled": 599,
+    "n_unlabeled": 5396,
+    "pseudo_context_rows": 764,
+    "recipe": {
+      "candidate": "graph_prediction",
+      "weight": 0.5
+    },
+    "validation_selection": 0.9944346649519062,
+    "validation_audit": 0.9921990102610441,
+    "test": 0.975064764244328
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 101,
+    "method": "selftrain_teacher",
+    "metric": "macro_f1",
+    "n_labeled": 599,
+    "n_unlabeled": 5396,
+    "pseudo_context_rows": 764,
+    "recipe": {
+      "candidate": "anchor",
+      "weight": 0.0
+    },
+    "validation_selection": 0.9931718377408034,
+    "validation_audit": 0.9908100543893296,
+    "test": 0.9771190830226674
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 101,
+    "method": "selftrain_graph",
+    "metric": "macro_f1",
+    "n_labeled": 599,
+    "n_unlabeled": 5396,
+    "pseudo_context_rows": 764,
+    "recipe": {
+      "candidate": "anchor",
+      "weight": 0.0
+    },
+    "validation_selection": 0.9931718377408034,
+    "validation_audit": 0.9908100543893296,
+    "test": 0.9771190830226674
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 101,
+    "method": "ssl_ensemble",
+    "metric": "macro_f1",
+    "n_labeled": 599,
+    "n_unlabeled": 5396,
+    "pseudo_context_rows": 764,
+    "recipe": {
+      "candidate": "graph_prediction",
+      "weight": 0.5
+    },
+    "validation_selection": 0.9944346649519062,
+    "validation_audit": 0.9921990102610441,
+    "test": 0.975064764244328
+  }
+]

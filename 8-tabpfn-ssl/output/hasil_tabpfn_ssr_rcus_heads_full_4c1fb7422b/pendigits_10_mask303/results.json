@@ -1,0 +1,1080 @@
+{
+  "n_labeled": 599,
+  "n_unlabeled": 5396,
+  "metrics": {
+    "tabpfn": {
+      "validation_selection": {
+        "macro_f1": 0.9919230711063213,
+        "accuracy": 0.9919893190921228
+      },
+      "validation_audit": {
+        "macro_f1": 0.984064510534672,
+        "accuracy": 0.984
+      },
+      "test": {
+        "macro_f1": 0.9694385089259218,
+        "accuracy": 0.9696969696969697
+      }
+    },
+    "linear_supervised": {
+      "validation_selection": {
+        "macro_f1": 0.9905917273283243,
+        "accuracy": 0.9906542056074766
+      },
+      "validation_audit": {
+        "macro_f1": 0.982721606909997,
+        "accuracy": 0.9826666666666667
+      },
+      "test": {
+        "macro_f1": 0.9709672494234963,
+        "accuracy": 0.9705546026300743
+      }
+    },
+    "mlp_supervised": {
+      "validation_selection": {
+        "macro_f1": 0.990466471525934,
+        "accuracy": 0.9906542056074766
+      },
+      "validation_audit": {
+        "macro_f1": 0.9841120806240828,
+        "accuracy": 0.984
+      },
+      "test": {
+        "macro_f1": 0.9673638027340941,
+        "accuracy": 0.9668381932532876
+      }
+    },
+    "mlp_rankup": {
+      "validation_selection": {
+        "macro_f1": 0.990466471525934,
+        "accuracy": 0.9906542056074766
+      },
+      "validation_audit": {
+        "macro_f1": 0.9840383862332802,
+        "accuracy": 0.984
+      },
+      "test": {
+        "macro_f1": 0.9773868706780646,
+        "accuracy": 0.9771297884505432
+      }
+    },
+    "mlp_rcus_labeled": {
+      "validation_selection": {
+        "macro_f1": 0.990466471525934,
+        "accuracy": 0.9906542056074766
+      },
+      "validation_audit": {
+        "macro_f1": 0.9841120806240828,
+        "accuracy": 0.984
+      },
+      "test": {
+        "macro_f1": 0.9676372449601012,
+        "accuracy": 0.9671240708976558
+      }
+    },
+    "mlp_rcus": {
+      "validation_selection": {
+        "macro_f1": 0.990466471525934,
+        "accuracy": 0.9906542056074766
+      },
+      "validation_audit": {
+        "macro_f1": 0.9826996167100972,
+        "accuracy": 0.9826666666666667
+      },
+      "test": {
+        "macro_f1": 0.9701044502154857,
+        "accuracy": 0.9696969696969697
+      }
+    },
+    "mlp_rcus_angular": {
+      "validation_selection": {
+        "macro_f1": 0.9946019541765138,
+        "accuracy": 0.9946595460614153
+      },
+      "validation_audit": {
+        "macro_f1": 0.9907583415836017,
+        "accuracy": 0.9906666666666667
+      },
+      "test": {
+        "macro_f1": 0.9814643942634553,
+        "accuracy": 0.9814179531160663
+      }
+    },
+    "ft_transformer_supervised": {
+      "validation_selection": {
+        "macro_f1": 0.9905352046989606,
+        "accuracy": 0.9906542056074766
+      },
+      "validation_audit": {
+        "macro_f1": 0.9826927914004772,
+        "accuracy": 0.9826666666666667
+      },
+      "test": {
+        "macro_f1": 0.9692007124474271,
+        "accuracy": 0.9685534591194969
+      }
+    },
+    "ft_transformer_rankup": {
+      "validation_selection": {
+        "macro_f1": 0.9892756424115772,
+        "accuracy": 0.9893190921228304
+      },
+      "validation_audit": {
+        "macro_f1": 0.9840962568486316,
+        "accuracy": 0.984
+      },
+      "test": {
+        "macro_f1": 0.9772340764847973,
+        "accuracy": 0.9768439108061749
+      }
+    },
+    "ft_transformer_rcus_labeled": {
+      "validation_selection": {
+        "macro_f1": 0.990466471525934,
+        "accuracy": 0.9906542056074766
+      },
+      "validation_audit": {
+        "macro_f1": 0.984128308173837,
+        "accuracy": 0.984
+      },
+      "test": {
+        "macro_f1": 0.9677277485626362,
+        "accuracy": 0.9671240708976558
+      }
+    },
+    "ft_transformer_rcus": {
+      "validation_selection": {
+        "macro_f1": 0.9892756424115772,
+        "accuracy": 0.9893190921228304
+      },
+      "validation_audit": {
+        "macro_f1": 0.9827506620158285,
+        "accuracy": 0.9826666666666667
+      },
+      "test": {
+        "macro_f1": 0.9733901970370511,
+        "accuracy": 0.97284162378502
+      }
+    },
+    "ft_transformer_rcus_angular": {
+      "validation_selection": {
+        "macro_f1": 0.993268627846259,
+        "accuracy": 0.9933244325767691
+      },
+      "validation_audit": {
+        "macro_f1": 0.987959707855568,
+        "accuracy": 0.988
+      },
+      "test": {
+        "macro_f1": 0.9660972216673793,
+        "accuracy": 0.965980560320183
+      }
+    },
+    "tabm_supervised": {
+      "validation_selection": {
+        "macro_f1": 0.9932659338345344,
+        "accuracy": 0.9933244325767691
+      },
+      "validation_audit": {
+        "macro_f1": 0.9790102606151763,
+        "accuracy": 0.9786666666666667
+      },
+      "test": {
+        "macro_f1": 0.9674304402854537,
+        "accuracy": 0.9668381932532876
+      }
+    },
+    "tabm_rankup": {
+      "validation_selection": {
+        "macro_f1": 0.990532772435364,
+        "accuracy": 0.9906542056074766
+      },
+      "validation_audit": {
+        "macro_f1": 0.9840303693268911,
+        "accuracy": 0.984
+      },
+      "test": {
+        "macro_f1": 0.968296665963765,
+        "accuracy": 0.9676958261863923
+      }
+    },
+    "tabm_rcus_labeled": {
+      "validation_selection": {
+        "macro_f1": 0.9905834417303355,
+        "accuracy": 0.9906542056074766
+      },
+      "validation_audit": {
+        "macro_f1": 0.9828045493272983,
+        "accuracy": 0.9826666666666667
+      },
+      "test": {
+        "macro_f1": 0.9660007383058377,
+        "accuracy": 0.9654088050314465
+      }
+    },
+    "tabm_rcus": {
+      "validation_selection": {
+        "macro_f1": 0.991911622539287,
+        "accuracy": 0.9919893190921228
+      },
+      "validation_audit": {
+        "macro_f1": 0.9828301258902888,
+        "accuracy": 0.9826666666666667
+      },
+      "test": {
+        "macro_f1": 0.9720187252674973,
+        "accuracy": 0.9714122355631789
+      }
+    },
+    "tabm_rcus_angular": {
+      "validation_selection": {
+        "macro_f1": 0.9945574602944223,
+        "accuracy": 0.9946595460614153
+      },
+      "validation_audit": {
+        "macro_f1": 0.9866659801087356,
+        "accuracy": 0.9866666666666667
+      },
+      "test": {
+        "macro_f1": 0.9810234628676785,
+        "accuracy": 0.98084619782733
+      }
+    },
+    "blend_selection": {
+      "validation_selection": {
+        "macro_f1": 0.99593677063925,
+        "accuracy": 0.9959946595460614
+      },
+      "validation_audit": {
+        "macro_f1": 0.985404682736096,
+        "accuracy": 0.9853333333333333
+      },
+      "test": {
+        "macro_f1": 0.9774019363785211,
+        "accuracy": 0.9774156660949114
+      }
+    }
+  },
+  "training": {
+    "linear_supervised": {
+      "step": 100,
+      "parameters": 10410,
+      "history": [
+        {
+          "step": 1,
+          "selection_score": 0.3417698476369185,
+          "accepted": null
+        },
+        {
+          "step": 50,
+          "selection_score": 0.9877613750373516,
+          "accepted": null
+        },
+        {
+          "step": 100,
+          "selection_score": 0.9905917273283243,
+          "accepted": null
+        },
+        {
+          "step": 150,
+          "selection_score": 0.986480241682456,
+          "accepted": null
+        },
+        {
+          "step": 200,
+          "selection_score": 0.989067803144507,
+          "accepted": null
+        },
+        {
+          "step": 250,
+          "selection_score": 0.9877735071533778,
+          "accepted": null
+        },
+        {
+          "step": 300,
+          "selection_score": 0.989067803144507,
+          "accepted": null
+        },
+        {
+          "step": 350,
+          "selection_score": 0.989067803144507,
+          "accepted": null
+        },
+        {
+          "step": 400,
+          "selection_score": 0.987773440170552,
+          "accepted": null
+        }
+      ]
+    },
+    "mlp_supervised": {
+      "step": 250,
+      "parameters": 142538,
+      "history": [
+        {
+          "step": 1,
+          "selection_score": 0.6283487347582073,
+          "accepted": null
+        },
+        {
+          "step": 50,
+          "selection_score": 0.9864511641949042,
+          "accepted": null
+        },
+        {
+          "step": 100,
+          "selection_score": 0.9864533889099345,
+          "accepted": null
+        },
+        {
+          "step": 150,
+          "selection_score": 0.989067803144507,
+          "accepted": null
+        },
+        {
+          "step": 200,
+          "selection_score": 0.989067803144507,
+          "accepted": null
+        },
+        {
+          "step": 250,
+          "selection_score": 0.990466471525934,
+          "accepted": null
+        },
+        {
+          "step": 300,
+          "selection_score": 0.9877255721722449,
+          "accepted": null
+        },
+        {
+          "step": 350,
+          "selection_score": 0.9877255721722449,
+          "accepted": null
+        },
+        {
+          "step": 400,
+          "selection_score": 0.9891686645179234,
+          "accepted": null
+        }
+      ]
+    },
+    "mlp_rankup": {
+      "step": 350,
+      "parameters": 142538,
+      "history": [
+        {
+          "step": 1,
+          "selection_score": 0.6283487347582073,
+          "accepted": 0.0
+        },
+        {
+          "step": 50,
+          "selection_score": 0.9863875563570644,
+          "accepted": 0.0
+        },
+        {
+          "step": 100,
+          "selection_score": 0.9890586879747871,
+          "accepted": 0.23109374940395355
+        },
+        {
+          "step": 150,
+          "selection_score": 0.9904571554077375,
+          "accepted": 0.47468751668930054
+        },
+        {
+          "step": 200,
+          "selection_score": 0.989067803144507,
+          "accepted": 0.6014843583106995
+        },
+        {
+          "step": 250,
+          "selection_score": 0.989067803144507,
+          "accepted": 0.6774375438690186
+        },
+        {
+          "step": 300,
+          "selection_score": 0.989067803144507,
+          "accepted": 0.7279687523841858
+        },
+        {
+          "step": 350,
+          "selection_score": 0.990466471525934,
+          "accepted": 0.765044629573822
+        },
+        {
+          "step": 400,
+          "selection_score": 0.9903497510603338,
+          "accepted": 0.7924999594688416
+        }
+      ]
+    },
+    "mlp_rcus_labeled": {
+      "step": 250,
+      "parameters": 142538,
+      "history": [
+        {
+          "step": 1,
+          "selection_score": 0.6312642409806375,
+          "accepted": null
+        },
+        {
+          "step": 50,
+          "selection_score": 0.9837973331557078,
+          "accepted": null
+        },
+        {
+          "step": 100,
+          "selection_score": 0.9878519903085359,
+          "accepted": null
+        },
+        {
+          "step": 150,
+          "selection_score": 0.989067803144507,
+          "accepted": null
+        },
+        {
+          "step": 200,
+          "selection_score": 0.9877255721722449,
+          "accepted": null
+        },
+        {
+          "step": 250,
+          "selection_score": 0.990466471525934,
+          "accepted": null
+        },
+        {
+          "step": 300,
+          "selection_score": 0.9891242405536719,
+          "accepted": null
+        },
+        {
+          "step": 350,
+          "selection_score": 0.9877255721722449,
+          "accepted": null
+        },
+        {
+          "step": 400,
+          "selection_score": 0.9891580583886685,
+          "accepted": null
+        }
+      ]
+    },
+    "mlp_rcus": {
+      "step": 150,
+      "parameters": 142538,
+      "history": [
+        {
+          "step": 1,
+          "selection_score": 0.6312642409806375,
+          "accepted": 0.0
+        },
+        {
+          "step": 50,
+          "selection_score": 0.9877216213975938,
+          "accepted": 0.0
+        },
+        {
+          "step": 100,
+          "selection_score": 0.9904571554077375,
+          "accepted": 0.2615624964237213
+        },
+        {
+          "step": 150,
+          "selection_score": 0.990466471525934,
+          "accepted": 0.4975000023841858
+        },
+        {
+          "step": 200,
+          "selection_score": 0.9877337381039778,
+          "accepted": 0.6189843416213989
+        },
+        {
+          "step": 250,
+          "selection_score": 0.9877337381039778,
+          "accepted": 0.6913750171661377
+        },
+        {
+          "step": 300,
+          "selection_score": 0.989015633336374,
+          "accepted": 0.7389583587646484
+        },
+        {
+          "step": 350,
+          "selection_score": 0.9904143017178011,
+          "accepted": 0.7741071581840515
+        },
+        {
+          "step": 400,
+          "selection_score": 0.9877337381039778,
+          "accepted": 0.8003515601158142
+        }
+      ]
+    },
+    "mlp_rcus_angular": {
+      "step": 350,
+      "parameters": 142538,
+      "history": [
+        {
+          "step": 1,
+          "selection_score": 0.6312642409806375,
+          "accepted": 0.0
+        },
+        {
+          "step": 50,
+          "selection_score": 0.9865367681584504,
+          "accepted": 0.0
+        },
+        {
+          "step": 100,
+          "selection_score": 0.9890751866210719,
+          "accepted": 0.25703123211860657
+        },
+        {
+          "step": 150,
+          "selection_score": 0.9877824600378091,
+          "accepted": 0.49656251072883606
+        },
+        {
+          "step": 200,
+          "selection_score": 0.9892838894958554,
+          "accepted": 0.6197656393051147
+        },
+        {
+          "step": 250,
+          "selection_score": 0.9917686857366854,
+          "accepted": 0.6941250562667847
+        },
+        {
+          "step": 300,
+          "selection_score": 0.9931674909140238,
+          "accepted": 0.7435416579246521
+        },
+        {
+          "step": 350,
+          "selection_score": 0.9946019541765138,
+          "accepted": 0.7793750166893005
+        },
+        {
+          "step": 400,
+          "selection_score": 0.9892716134453308,
+          "accepted": 0.8062499761581421
+        }
+      ]
+    },
+    "ft_transformer_supervised": {
+      "step": 150,
+      "parameters": 135370,
+      "history": [
+        {
+          "step": 1,
+          "selection_score": 0.6540912113859065,
+          "accepted": null
+        },
+        {
+          "step": 50,
+          "selection_score": 0.9864708725088394,
+          "accepted": null
+        },
+        {
+          "step": 100,
+          "selection_score": 0.9892070238900089,
+          "accepted": null
+        },
+        {
+          "step": 150,
+          "selection_score": 0.9905352046989606,
+          "accepted": null
+        },
+        {
+          "step": 200,
+          "selection_score": 0.989067803144507,
+          "accepted": null
+        },
+        {
+          "step": 250,
+          "selection_score": 0.989067803144507,
+          "accepted": null
+        },
+        {
+          "step": 300,
+          "selection_score": 0.990466471525934,
+          "accepted": null
+        },
+        {
+          "step": 350,
+          "selection_score": 0.989067803144507,
+          "accepted": null
+        },
+        {
+          "step": 400,
+          "selection_score": 0.989067803144507,
+          "accepted": null
+        }
+      ]
+    },
+    "ft_transformer_rankup": {
+      "step": 50,
+      "parameters": 135370,
+      "history": [
+        {
+          "step": 1,
+          "selection_score": 0.6540912113859065,
+          "accepted": 0.0
+        },
+        {
+          "step": 50,
+          "selection_score": 0.9892756424115772,
+          "accepted": 0.3646875023841858
+        },
+        {
+          "step": 100,
+          "selection_score": 0.9878813684410467,
+          "accepted": 0.6543749570846558
+        },
+        {
+          "step": 150,
+          "selection_score": 0.9850550953756463,
+          "accepted": 0.7554166913032532
+        },
+        {
+          "step": 200,
+          "selection_score": 0.9877337381039778,
+          "accepted": 0.8118749856948853
+        },
+        {
+          "step": 250,
+          "selection_score": 0.9877674247260421,
+          "accepted": 0.8450000286102295
+        },
+        {
+          "step": 300,
+          "selection_score": 0.989067803144507,
+          "accepted": 0.8677083253860474
+        },
+        {
+          "step": 350,
+          "selection_score": 0.9877337381039778,
+          "accepted": 0.8846428394317627
+        },
+        {
+          "step": 400,
+          "selection_score": 0.9877337381039778,
+          "accepted": 0.8971874713897705
+        }
+      ]
+    },
+    "ft_transformer_rcus_labeled": {
+      "step": 150,
+      "parameters": 135370,
+      "history": [
+        {
+          "step": 1,
+          "selection_score": 0.6555438799609009,
+          "accepted": null
+        },
+        {
+          "step": 50,
+          "selection_score": 0.9850907691910825,
+          "accepted": null
+        },
+        {
+          "step": 100,
+          "selection_score": 0.9878083555085821,
+          "accepted": null
+        },
+        {
+          "step": 150,
+          "selection_score": 0.990466471525934,
+          "accepted": null
+        },
+        {
+          "step": 200,
+          "selection_score": 0.989067803144507,
+          "accepted": null
+        },
+        {
+          "step": 250,
+          "selection_score": 0.989067803144507,
+          "accepted": null
+        },
+        {
+          "step": 300,
+          "selection_score": 0.990466471525934,
+          "accepted": null
+        },
+        {
+          "step": 350,
+          "selection_score": 0.9891331203589567,
+          "accepted": null
+        },
+        {
+          "step": 400,
+          "selection_score": 0.989067803144507,
+          "accepted": null
+        }
+      ]
+    },
+    "ft_transformer_rcus": {
+      "step": 50,
+      "parameters": 135370,
+      "history": [
+        {
+          "step": 1,
+          "selection_score": 0.6555438799609009,
+          "accepted": 0.0
+        },
+        {
+          "step": 50,
+          "selection_score": 0.9892756424115772,
+          "accepted": 0.37968748807907104
+        },
+        {
+          "step": 100,
+          "selection_score": 0.98922490318361,
+          "accepted": 0.6673437356948853
+        },
+        {
+          "step": 150,
+          "selection_score": 0.9877346529260065,
+          "accepted": 0.765625
+        },
+        {
+          "step": 200,
+          "selection_score": 0.9864005878854772,
+          "accepted": 0.8197656273841858
+        },
+        {
+          "step": 250,
+          "selection_score": 0.9891016209795037,
+          "accepted": 0.851312518119812
+        },
+        {
+          "step": 300,
+          "selection_score": 0.9877346529260065,
+          "accepted": 0.8728646039962769
+        },
+        {
+          "step": 350,
+          "selection_score": 0.9891515624704887,
+          "accepted": 0.8889285326004028
+        },
+        {
+          "step": 400,
+          "selection_score": 0.989067803144507,
+          "accepted": 0.9007031321525574
+        }
+      ]
+    },
+    "ft_transformer_rcus_angular": {
+      "step": 350,
+      "parameters": 135370,
+      "history": [
+        {
+          "step": 1,
+          "selection_score": 0.6555438799609009,
+          "accepted": 0.0
+        },
+        {
+          "step": 50,
+          "selection_score": 0.9892756424115772,
+          "accepted": 0.3824999928474426
+        },
+        {
+          "step": 100,
+          "selection_score": 0.990619564163732,
+          "accepted": 0.6734374761581421
+        },
+        {
+          "step": 150,
+          "selection_score": 0.9864353845665995,
+          "accepted": 0.7759374976158142
+        },
+        {
+          "step": 200,
+          "selection_score": 0.9905571304809392,
+          "accepted": 0.8291406035423279
+        },
+        {
+          "step": 250,
+          "selection_score": 0.9890802766487699,
+          "accepted": 0.8612500429153442
+        },
+        {
+          "step": 300,
+          "selection_score": 0.9864111128377102,
+          "accepted": 0.8827083706855774
+        },
+        {
+          "step": 350,
+          "selection_score": 0.993268627846259,
+          "accepted": 0.8986160755157471
+        },
+        {
+          "step": 400,
+          "selection_score": 0.9918797389573701,
+          "accepted": 0.9107031226158142
+        }
+      ]
+    },
+    "tabm_supervised": {
+      "step": 300,
+      "parameters": 229642,
+      "history": [
+        {
+          "step": 1,
+          "selection_score": 0.24813400854010514,
+          "accepted": null
+        },
+        {
+          "step": 50,
+          "selection_score": 0.9825566568541504,
+          "accepted": null
+        },
+        {
+          "step": 100,
+          "selection_score": 0.9864418518156975,
+          "accepted": null
+        },
+        {
+          "step": 150,
+          "selection_score": 0.9891307009227559,
+          "accepted": null
+        },
+        {
+          "step": 200,
+          "selection_score": 0.9918571367747033,
+          "accepted": null
+        },
+        {
+          "step": 250,
+          "selection_score": 0.9878872943565851,
+          "accepted": null
+        },
+        {
+          "step": 300,
+          "selection_score": 0.9932659338345344,
+          "accepted": null
+        },
+        {
+          "step": 350,
+          "selection_score": 0.9932659338345344,
+          "accepted": null
+        },
+        {
+          "step": 400,
+          "selection_score": 0.990603159595327,
+          "accepted": null
+        }
+      ]
+    },
+    "tabm_rankup": {
+      "step": 350,
+      "parameters": 229642,
+      "history": [
+        {
+          "step": 1,
+          "selection_score": 0.24813400854010514,
+          "accepted": 0.0
+        },
+        {
+          "step": 50,
+          "selection_score": 0.9798993588378234,
+          "accepted": 0.40687498450279236
+        },
+        {
+          "step": 100,
+          "selection_score": 0.9890943020515938,
+          "accepted": 0.6743749976158142
+        },
+        {
+          "step": 150,
+          "selection_score": 0.987696323510972,
+          "accepted": 0.7702083587646484
+        },
+        {
+          "step": 200,
+          "selection_score": 0.9891317077466283,
+          "accepted": 0.8213281035423279
+        },
+        {
+          "step": 250,
+          "selection_score": 0.9891338974449397,
+          "accepted": 0.8503125309944153
+        },
+        {
+          "step": 300,
+          "selection_score": 0.9905319515394589,
+          "accepted": 0.8702083826065063
+        },
+        {
+          "step": 350,
+          "selection_score": 0.990532772435364,
+          "accepted": 0.8851785659790039
+        },
+        {
+          "step": 400,
+          "selection_score": 0.989192955580673,
+          "accepted": 0.8967187404632568
+        }
+      ]
+    },
+    "tabm_rcus_labeled": {
+      "step": 150,
+      "parameters": 229642,
+      "history": [
+        {
+          "step": 1,
+          "selection_score": 0.24119535499954403,
+          "accepted": null
+        },
+        {
+          "step": 50,
+          "selection_score": 0.9838548332154332,
+          "accepted": null
+        },
+        {
+          "step": 100,
+          "selection_score": 0.9891965960437297,
+          "accepted": null
+        },
+        {
+          "step": 150,
+          "selection_score": 0.9905834417303355,
+          "accepted": null
+        },
+        {
+          "step": 200,
+          "selection_score": 0.989067803144507,
+          "accepted": null
+        },
+        {
+          "step": 250,
+          "selection_score": 0.9891242405536719,
+          "accepted": null
+        },
+        {
+          "step": 300,
+          "selection_score": 0.9891016209795037,
+          "accepted": null
+        },
+        {
+          "step": 350,
+          "selection_score": 0.989067803144507,
+          "accepted": null
+        },
+        {
+          "step": 400,
+          "selection_score": 0.987773440170552,
+          "accepted": null
+        }
+      ]
+    },
+    "tabm_rcus": {
+      "step": 100,
+      "parameters": 229642,
+      "history": [
+        {
+          "step": 1,
+          "selection_score": 0.24119535499954403,
+          "accepted": 0.0
+        },
+        {
+          "step": 50,
+          "selection_score": 0.9877871930735745,
+          "accepted": 0.3984375
+        },
+        {
+          "step": 100,
+          "selection_score": 0.991911622539287,
+          "accepted": 0.6495312452316284
+        },
+        {
+          "step": 150,
+          "selection_score": 0.9906574521002481,
+          "accepted": 0.74197918176651
+        },
+        {
+          "step": 200,
+          "selection_score": 0.9877973497557786,
+          "accepted": 0.7934374809265137
+        },
+        {
+          "step": 250,
+          "selection_score": 0.9891365363175335,
+          "accepted": 0.8221250176429749
+        },
+        {
+          "step": 300,
+          "selection_score": 0.989067803144507,
+          "accepted": 0.8421354293823242
+        },
+        {
+          "step": 350,
+          "selection_score": 0.9918767072012571,
+          "accepted": 0.8571428656578064
+        },
+        {
+          "step": 400,
+          "selection_score": 0.989067803144507,
+          "accepted": 0.8690234422683716
+        }
+      ]
+    },
+    "tabm_rcus_angular": {
+      "step": 350,
+      "parameters": 229642,
+      "history": [
+        {
+          "step": 1,
+          "selection_score": 0.24119535499954403,
+          "accepted": 0.0
+        },
+        {
+          "step": 50,
+          "selection_score": 0.9835571348785324,
+          "accepted": 0.4099999964237213
+        },
+        {
+          "step": 100,
+          "selection_score": 0.987694800965739,
+          "accepted": 0.6864062547683716
+        },
+        {
+          "step": 150,
+          "selection_score": 0.991947331569644,
+          "accepted": 0.7828125357627869
+        },
+        {
+          "step": 200,
+          "selection_score": 0.9877396223355556,
+          "accepted": 0.8332030773162842
+        },
+        {
+          "step": 250,
+          "selection_score": 0.9904680469373377,
+          "accepted": 0.8631250262260437
+        },
+        {
+          "step": 300,
+          "selection_score": 0.9904867378208586,
+          "accepted": 0.8832291960716248
+        },
+        {
+          "step": 350,
+          "selection_score": 0.9945574602944223,
+          "accepted": 0.8982589244842529
+        },
+        {
+          "step": 400,
+          "selection_score": 0.993158655117084,
+          "accepted": 0.9093749523162842
+        }
+      ]
+    },
+    "blend_selection": {
+      "head": "mlp_rcus_angular",
+      "head_weight": 0.25
+    }
+  }
+}

@@ -1,0 +1,3242 @@
+[
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -0.029703792555990094
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.005990898796369493
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.022970168338424912
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.01763850229500974
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.015996279504808864
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 42,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -0.03240348844044716
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 101,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.04434559932370963
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 202,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.0005151260761306897
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 303,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.03716384875018286
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 404,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.004936442129293339
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.0073979872755000065
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": -0.008965512427569156
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.022970168338424912
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": -0.015495739973772182
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 42,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": -0.01379966978294156
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 101,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.015777716179589785
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 202,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.0005151260761306897
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 303,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 404,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": -0.020860620519835837
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.04126441628849142
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.009088499650224735
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.01763850229500974
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.006348733487475666
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 42,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.0174071115238964
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 101,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.005836024082937485
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 202,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 303,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.03716384875018286
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 404,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.010086803365965014
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.03397786138735037
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": -0.0010682556401606647
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": -0.01692513600410428
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.002396089642548227
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 42,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.016945565876902435
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 101,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": -0.014940382523552453
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 202,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": -0.04152019142201113
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 303,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 1,
+    "mask": 404,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.006395667860287557
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.0035697722231768925
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -0.02865571292600777
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -0.027631947168965443
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -0.0010951748483917223
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 42,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.016387964843885938
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 101,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 202,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -0.021013948938009896
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 303,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -0.00990061538645215
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 404,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -0.00938810116579325
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.0035697722231768925
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": -0.008655282071046377
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": -0.0010951748483917223
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 42,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.016387964843885938
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 101,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 202,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.006065795289144416
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 303,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 404,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": -0.00938810116579325
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.013002419088281592
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.006883924107558115
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.0010951748483917223
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 42,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 101,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 202,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.027750907228802357
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 303,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.008368665248150164
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 404,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.00938810116579325
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0035697722231768925
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.002782595300513835
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": -0.007614188986364345
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 42,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.016387964843885938
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 101,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 202,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": -0.00789390985736127
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 303,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.001308624734595698
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 10,
+    "mask": 404,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -0.01573089410311257
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -0.008238426318129322
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -0.005329176150323578
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.0061039536564140295
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -0.009789202072808756
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 42,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -0.008142000478578604
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 101,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.00318739628741449
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 202,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.012723487326130156
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 303,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -0.0032933833904901233
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 404,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.002286695050829568
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": -0.008238426318129322
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": -0.005329176150323578
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.002919620833877423
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": -0.009789202072808756
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 42,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 101,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.00318739628741449
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 202,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.012723487326130156
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 303,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": -0.002741270445285715
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 404,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.002286695050829568
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.009078293045079122
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.002919620833877423
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.009789202072808756
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 42,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.01080611493501693
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 101,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 202,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 303,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.002741270445285715
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 404,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.002286695050829568
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": -0.0020476412809341538
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.008238426318129322
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": -0.005329176150323578
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": -0.0017434933936650854
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 42,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0005491506673995783
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 101,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": -0.00318739628741449
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 202,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.012723487326130156
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 303,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0018041962250096022
+  },
+  {
+    "dataset": "nhanes",
+    "percent": 30,
+    "mask": 404,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.03155467796433553
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.022609954666360066
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.048798092162290474
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.04234935637288828
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.034816512487582885
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 42,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.043404944136121726
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 101,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.03724814746028893
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 202,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.05568233487769447
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 303,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.057898369698709096
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 404,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.035577170289400106
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.02823070009903894
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.01661082617392262
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.025940149057042117
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.04321551275586455
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.03319304376051324
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 42,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.0363664715831552
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 101,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.023727385194980855
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 202,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.043126304245747704
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 303,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.0554621736155112
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 404,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.03448213992210725
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.019213508048150252
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.016653061390562218
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.019700217497381933
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.013662041847343653
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.02196632050157965
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 42,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.0304693244047618
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 101,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.016074077933231457
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 202,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.025420132828005593
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 303,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.030909306760425026
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 404,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.02322445415611729
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 42,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 101,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 202,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 303,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 1,
+    "mask": 404,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -0.003878192595988539
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.0013889558717145034
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 6.605374959556265e-06
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.0013250369701981457
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 42,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -0.005519138334581286
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 101,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -0.0020543187783393924
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 202,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -0.0021257929411958587
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 303,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.0006064763055080302
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 404,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -4.0437039898755245e-05
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": -0.0026025678745841274
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.0013889558717145034
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 42,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": -0.0027076928409178747
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 101,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": -0.0020543187783393924
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 202,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 303,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 404,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.00023614922913850478
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 42,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 101,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 202,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 303,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 404,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 42,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 101,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 202,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 303,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 10,
+    "mask": 404,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 42,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 101,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.00024198292911015162
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 202,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 303,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 404,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -0.0011950716438645648
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 42,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 101,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 202,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 303,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 404,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 42,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 101,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 202,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 303,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 404,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 42,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 101,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 202,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 303,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "pendigits",
+    "percent": 30,
+    "mask": 404,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -0.69671630859375
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -0.4071044921875
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -2.1807098388671875
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 1.005706787109375
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.911529244130918
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 42,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.7589111328125
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 101,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 2.45111083984375
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 202,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -2.8797607421875
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 303,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.76544189453125
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 404,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.8017376540406076
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": -1.907470703125
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": -0.4071044921875
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": -2.1807098388671875
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 1.005706787109375
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 42,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.295867919921875
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 101,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 2.45111083984375
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 202,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": -2.8797607421875
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 303,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.76544189453125
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 404,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -1.21075439453125
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 42,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.463043212890625
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 101,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 202,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 303,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 404,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.3416748046875
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.903167724609375
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 2.1807098388671875
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": -1.005706787109375
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 42,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 1.2930908203125
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 101,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 2.76898193359375
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 202,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 2.8797607421875
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 303,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": -0.76544189453125
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 1,
+    "mask": 404,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.2492523193359375
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -0.18638684323025245
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.76861572265625
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 42,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 101,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.3309326171875
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 202,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.15095699400689
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 303,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 404,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -0.4489593505859375
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.2492523193359375
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.76861572265625
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 42,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 101,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.3309326171875
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 202,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 303,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 404,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": -0.4489593505859375
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 42,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 101,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 202,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 303,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 404,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": -0.2492523193359375
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": -0.76861572265625
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 42,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 101,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": -0.3309326171875
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 202,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 303,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 10,
+    "mask": 404,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.4489593505859375
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.117462158203125
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.34717559814453125
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.7214889526367188
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 42,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -0.1646270751953125
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 101,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -0.15201568603515625
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 202,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 303,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 404,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "tabpfn",
+    "improvement": 0.257171630859375
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.117462158203125
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.2534027099609375
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.7214889526367188
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 42,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": -0.1646270751953125
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 101,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": -0.41573333740234375
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 202,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 303,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 404,
+    "split": "test",
+    "method": "ssl_ensemble",
+    "control": "supervised_ensemble",
+    "improvement": 0.257171630859375
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.09377288818359375
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 42,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 101,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.2637176513671875
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 202,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 303,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 404,
+    "split": "test",
+    "method": "residual_ssl",
+    "control": "residual_labeled",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 42,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": -0.06420135498046875
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 101,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": -0.06287384033203125
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 202,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 303,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 404,
+    "split": "validation_audit",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": -0.226715087890625
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 42,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.33560943603515625
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 101,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": 0.17281341552734375
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 202,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 303,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": -0.0
+  },
+  {
+    "dataset": "superconductivity",
+    "percent": 30,
+    "mask": 404,
+    "split": "test",
+    "method": "selftrain_graph",
+    "control": "selftrain_teacher",
+    "improvement": -0.0587921142578125
+  }
+]

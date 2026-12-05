@@ -1,0 +1,38 @@
+{
+  "dataset": "pendigits",
+  "percent": 1,
+  "seed": 456,
+  "method": "head_only",
+  "selected_epoch": 0,
+  "trainable_parameters": 5015936,
+  "history": [
+    {
+      "epoch": 0,
+      "validation_score": 0.9069674743991228,
+      "mean_train_loss": null
+    },
+    {
+      "epoch": 4,
+      "validation_score": 0.9069674743991228,
+      "mean_train_loss": 0.5172712206840515
+    },
+    {
+      "epoch": 8,
+      "validation_score": 0.9069674743991228,
+      "mean_train_loss": 1.0296602249145508
+    },
+    {
+      "epoch": 12,
+      "validation_score": 0.9069674743991228,
+      "mean_train_loss": 0.9584544897079468
+    }
+  ],
+  "validation": {
+    "macro_f1": 0.9069674743991228,
+    "accuracy": 0.9072715143428952
+  },
+  "test": {
+    "macro_f1": 0.8699080981857101,
+    "accuracy": 0.8693539165237278
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "dataset": "pendigits",
+  "percent": 10,
+  "seed": 456,
+  "method": "tabpfn",
+  "selected_epoch": 0,
+  "trainable_parameters": 0,
+  "history": [],
+  "validation": {
+    "macro_f1": 0.9886400869081381,
+    "accuracy": 0.9886591060707138
+  },
+  "test": {
+    "macro_f1": 0.9721788872929411,
+    "accuracy": 0.9719839908519153
+  }
+}

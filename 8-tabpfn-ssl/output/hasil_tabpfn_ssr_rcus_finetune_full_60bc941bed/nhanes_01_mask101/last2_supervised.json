@@ -1,0 +1,115 @@
+{
+  "metrics": {
+    "validation_selection": {
+      "mse": 1.2027292251586914,
+      "mae": 0.8826423287391663,
+      "r2": -0.24234473705291748,
+      "spearman": 0.24539051662197128,
+      "qwk": 0.10746812386156646,
+      "ordinal_mae": 0.8367346938775511,
+      "accuracy": 0.3520408163265306,
+      "qwk_calibrated": 0.22266139657444006
+    },
+    "validation_audit": {
+      "mse": 1.227773904800415,
+      "mae": 0.8987180590629578,
+      "r2": -0.24860787391662598,
+      "spearman": 0.28158323149149145,
+      "qwk": 0.13361781810979667,
+      "ordinal_mae": 0.8494897959183674,
+      "accuracy": 0.336734693877551,
+      "qwk_calibrated": 0.267595608968217
+    },
+    "test": {
+      "mse": 1.167506456375122,
+      "mae": 0.8759504556655884,
+      "r2": -0.19653522968292236,
+      "spearman": 0.31256578603045154,
+      "qwk": 0.14646668378011662,
+      "ordinal_mae": 0.8316326530612245,
+      "accuracy": 0.3405612244897959,
+      "qwk_calibrated": 0.2904965594197507
+    }
+  },
+  "training": {
+    "best_step": 100,
+    "history": [
+      {
+        "step": 1,
+        "selection_score": 0.13833992094861658,
+        "loss": 0.7415618896484375,
+        "acceptance": null
+      },
+      {
+        "step": 25,
+        "selection_score": 0.21739130434782605,
+        "loss": 0.6722285151481628,
+        "acceptance": null
+      },
+      {
+        "step": 50,
+        "selection_score": 0.21212121212121215,
+        "loss": 0.6547644138336182,
+        "acceptance": null
+      },
+      {
+        "step": 75,
+        "selection_score": 0.20685111989459815,
+        "loss": 0.7586144208908081,
+        "acceptance": null
+      },
+      {
+        "step": 100,
+        "selection_score": 0.22266139657444006,
+        "loss": 0.6269886493682861,
+        "acceptance": null
+      }
+    ],
+    "backbone_trainable": 16932608,
+    "head_trainable": 141827,
+    "first_backbone_update": {
+      "parameter": "icl_blocks.22.icl_attention.softmax_scaling_layer.base_mlp.0.weight",
+      "max_abs_change_first_step": 2.002716064453125e-05
+    },
+    "eval_context_rows": [
+      29,
+      18,
+      13,
+      33,
+      26,
+      24,
+      16,
+      7,
+      27,
+      19,
+      3,
+      9,
+      2,
+      0,
+      22,
+      20,
+      12,
+      25,
+      8,
+      10,
+      1,
+      30,
+      4,
+      23,
+      35,
+      28,
+      14,
+      21,
+      31,
+      32,
+      5,
+      15,
+      6,
+      11,
+      34,
+      17
+    ],
+    "seconds": 11.579320472000006,
+    "peak_cuda_bytes": 1132325376
+  }
+}

@@ -1,0 +1,103 @@
+\documentclass[border=12pt]{standalone}
+\usepackage{mathptmx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+
+\definecolor{ink}{HTML}{263247}
+\definecolor{muted}{HTML}{637186}
+\definecolor{blue}{HTML}{3274BE}
+\definecolor{paleBlue}{HTML}{EAF2FC}
+\definecolor{purple}{HTML}{7051AE}
+\definecolor{palePurple}{HTML}{F1ECFA}
+\definecolor{orange}{HTML}{BC5926}
+\definecolor{paleOrange}{HTML}{FCEBDD}
+
+\tikzset{
+  every node/.style={text=ink,font=\small,align=center},
+  flow/.style={-{Stealth[length=2mm]},draw=ink,line width=.8pt,rounded corners=2pt},
+  guide/.style={flow,draw=purple,densely dashed},
+  model/.style={draw=blue,fill=paleBlue,rounded corners=4pt,line width=.8pt},
+  aug/.style={draw=orange,fill=paleOrange,rounded corners=4pt,line width=.8pt},
+  tag/.style={fill=palePurple,text=purple,rounded corners=3pt,inner xsep=5pt,inner ysep=3pt,font=\footnotesize\bfseries},
+  caption/.style={font=\footnotesize,text=muted},
+}
+\newcommand{\features}[3]{%
+  \begin{scope}[shift={(#1,#2)}]
+    \foreach \row in {0,...,3}
+      \foreach \col in {0,...,3} {
+        \pgfmathtruncatemacro{\tone}{29+mod(17*\row+31*\col,61)}
+        \fill[#3!\tone,rounded corners=.35pt]
+          (\col*.144-.27,\row*.144-.27) rectangle ++(.115,.115);
+      }
+  \end{scope}}
+\newcommand{\vectorstack}[3]{%
+  \begin{scope}[shift={(#1,#2)}]
+    \foreach \offset in {.11,.055,0}
+      \draw[fill=white,draw=#3,line width=.6pt,rounded corners=.7pt]
+        (-.22+\offset,-.31+\offset) rectangle ++(.42,.61);
+    \foreach \y in {-.21,-.11,-.01,.09,.19}
+      \fill[#3!55] (-.14,\y) rectangle ++(.26,.032);
+  \end{scope}}
+\newcommand{\mlpglyph}[2]{%
+  \begin{scope}[shift={(#1,#2)}]
+    \foreach \a in {-.18,0,.18}
+      \foreach \b in {-.12,.12}
+        \draw[blue!60,line width=.45pt] (-.19,\a) -- (.19,\b);
+    \foreach \a in {-.18,0,.18} \fill[blue] (-.19,\a) circle (.038);
+    \foreach \b in {-.12,.12} \fill[blue] (.19,\b) circle (.038);
+  \end{scope}}
+\begin{document}
+\begin{tikzpicture}
+\node[anchor=west,font=\large\bfseries] at (-.7,3.05) {TabPFN 3.5 with RankUp and Distillation};
+\node[caption,anchor=west] at (-.7,2.54) {MLP variant without angular augmentation};
+
+\features{0}{.45}{blue}
+\node[caption] at (0,-.05) {Unlabeled rows};
+\node[model,minimum width=2.35cm,minimum height=1.1cm] (teacher) at (2.2,.45)
+  {\textbf{TabPFN 3.5}\\{\footnotesize Frozen}};
+\draw[flow] (.41,.45) -- (teacher.west);
+\draw[flow] (teacher.east) -- (4.1,.45);
+\vectorstack{4.36}{.45}{blue}
+\node[caption] at (4.4,-.08) {Embedding};
+
+\draw[model] (6.95,-.92) rectangle (8.95,1.79);
+\node[font=\small\bfseries] at (7.95,1.50) {Student MLP};
+\mlpglyph{7.95}{1.0}
+\mlpglyph{7.95}{-.35}
+\node[caption] at (7.95,.34) {Shared weights\\{\scriptsize From scratch}};
+
+\draw[draw=ink,line width=.8pt,rounded corners=2pt] (4.72,.45) -- (5.08,.45);
+\fill[ink] (5.08,.45) circle (.035);
+\draw[flow] (5.08,.45) |- (6.95,1.0);
+\draw[flow] (5.08,.45) |- (6.95,-.35);
+\node[caption] at (5.9,1.26) {Weak};
+\node[caption] at (5.9,-.10) {Strong};
+
+\draw[flow] (8.95,1.0) -- (10.03,1.0);
+\draw[flow] (8.95,-.35) -- (10.03,-.35);
+\vectorstack{10.29}{1.0}{blue}
+\vectorstack{10.29}{-.35}{blue}
+
+\node[anchor=west,font=\footnotesize\bfseries,text=purple] at (11.05,1.53) {RankUp};
+\node[tag,minimum width=2.52cm] (pseudo) at (12.5,1.0)
+  {Pseudo-class \\ Pairwise order};
+\node[aug,minimum width=2.52cm,minimum height=.50cm] (gate) at (12.5,.25)
+  {$p_{\max}\geq 0.95$};
+\draw[guide] (10.67,1.0) -- (pseudo.west);
+\draw[guide] (pseudo.south) -- (gate.north);
+\node[tag,minimum width=2.52cm] (rankloss) at (12.5,-.35) {RankUp CE};
+\draw[guide] (gate.south) -- (rankloss.north);
+\draw[flow] (10.67,-.35) -- (rankloss.west);
+\node[caption] at (10.33,1.55) {Weak output};
+\node[caption] at (10.33,.18) {Strong output};
+
+\draw[guide] (teacher.south) -- (2.2,-1.80) -- (7.21,-1.80);
+\vectorstack{7.50}{-1.80}{purple}
+\node[caption] at (7.50,-2.29) {Teacher predictions};
+\node[tag,minimum width=2.52cm] (distill) at (10.30,-1.80)
+  {Distillation\\{\normalfont Soft CE / MSE}};
+\draw[guide] (7.86,-1.80) -- (distill.west);
+\draw[flow] (10.30,-.69) -- (distill.north);
+
+\end{tikzpicture}
+\end{document}
