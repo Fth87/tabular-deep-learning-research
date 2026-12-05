@@ -4,7 +4,7 @@
 
 A thesis research project comparing **semi-supervised learning methods** and measuring the **additional benefit of augmentation** on tabular data. It starts with RankUp (Huang et al., NeurIPS 2024) and follows comparisons with other SSL methods, TabM and TabPFN. The main experiments cover ordinal, classification, and regression tasks with 1%, 10%, and 30% labeled data.
 
-**Current experiment:** [Stage 8 notebook and results index](8-tabpfn-ssl/README.md) · [SSR-RCUS vs TabPFN 3.5 charts](8-tabpfn-ssl/output/perbandingan_ssr_rcus.md)
+**Current experiment:** [Stage 9 TabPFN RankUp for ordinal and regression tasks](9-tabpfn-rankup/) · [Stage 8 notebook and results index](8-tabpfn-ssl/README.md) · [SSR-RCUS vs TabPFN 3.5 charts](8-tabpfn-ssl/output/perbandingan_ssr_rcus.md)
 
 ![Architecture: weak/strong augmentation in the TabM latent space](5-augmentasi-latent/gambar/arsitektur/arsitektur_medium.png)
 
@@ -60,6 +60,7 @@ Folders are ordered by when the work was done.
 | 6 | Nov 2026 (21–) | [`6-ssr-rcus/`](6-ssr-rcus/) | Official SSR-RCUS code on the three tabular datasets with TabM (classification counterpart for Pen Digits): baseline, with angular augmentation, and with the earlier augmentations |
 | 7 | Nov 2026 (26–) | [`7-tabpfn-latent/`](7-tabpfn-latent/) | Frozen TabPFN embeddings and latent augmentation on Kaggle. [Paired results for TabPFN 2.5 and 3.5](7-tabpfn-latent/RINGKASAN_2_5_DAN_3_5.md), with TabM comparisons from stages 5–6 |
 | 8 | Nov 2026 (26–) | [`8-tabpfn-ssl/`](8-tabpfn-ssl/) | Controlled comparison of label-only, teacher distillation, and EMA self-training with identity, latent, and context views. Kaggle reports include historical RankUp, SSR-RCUS, and TabPFN controls |
+| 9 | Dec 2026 (5–) | [9-tabpfn-rankup/](9-tabpfn-rankup/) | Focused RankUp ablations on NHANES and Superconductivity using frozen TabPFN 3.5 embeddings |
 
 How the stages connect: the five ordinal datasets from stage 2 are reused in stages 3 and 4 (`4-augmentasi-input/config/datasets_semua.json` points to `3-pembanding-ssl/dataset/`), and stage 5 uses the RankUp training loop and data splits from stage 4 (copied into `5-augmentasi-latent/` so it can run on its own).
 
