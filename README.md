@@ -2,7 +2,7 @@
 
 A thesis research project comparing **semi-supervised learning methods** and measuring the **additional benefit of augmentation** on tabular data. It starts with RankUp (Huang et al., NeurIPS 2024) and follows comparisons with other SSL methods, TabM and TabPFN. The main experiments cover ordinal, classification, and regression tasks with 1%, 10%, and 30% labeled data.
 
-**Current experiment:** [Full methodology and results](8-tabpfn-ssl/dokumen/EKSPERIMEN_SSL_TABULAR.md) · [SSR-RCUS vs TabPFN 3.5 charts](8-tabpfn-ssl/output/perbandingan_ssr_rcus.md)
+**Current experiment:** [Stage 8 notebook and results index](8-tabpfn-ssl/README.md) · [SSR-RCUS vs TabPFN 3.5 charts](8-tabpfn-ssl/output/perbandingan_ssr_rcus.md)
 
 ![Architecture: weak/strong augmentation in the TabM latent space](5-augmentasi-latent/gambar/arsitektur/arsitektur_medium.png)
 
@@ -129,7 +129,7 @@ General prerequisites: Python 3.12 for stages 2 and 4 (3.10 or newer for the oth
 
 ### Stage 8: context augmentation on Kaggle
 
-Import [the stage 8 notebook](8-tabpfn-ssl/kaggle_tabpfn_konteks.ipynb) and attach the data already used for stage 7. The notebook starts with a smoke run on Kaggle. The [stage 8 README](8-tabpfn-ssl/README.md) covers the full grid, output archive, and resume.
+Import [the stage 8 notebook](8-tabpfn-ssl/notebook/kaggle_tabpfn_konteks.ipynb) and attach the data already used for stage 7. The notebook starts with a smoke run on Kaggle. The [stage 8 README](8-tabpfn-ssl/README.md) covers the full grid, output archive, and resume.
 
 ### Stage 5: latent-level augmentation
 

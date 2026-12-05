@@ -2,7 +2,7 @@
 
 Penelitian ini menguji dua pertanyaan. **Apakah data tanpa label meningkatkan akurasi saat label terbatas?** Setelah metode SSL ditetapkan, **apakah augmentasi memberi peningkatan tambahan?** Fokus perbandingan saat ini adalah SSR-RCUS dengan TabM dan dua pembanding TabPFN 3.5. Eksperimen ICS yang sudah selesai tetap tersedia dalam laporan Kaggle terpisah.
 
-[Grafik dan skor SSR-RCUS](../output/perbandingan_ssr_rcus.md) · [Perbandingan lintas metode](../output/perbandingan_metode_ssl.md) · [Notebook Kaggle](../kaggle_tabpfn_konteks.ipynb)
+[Grafik dan skor SSR-RCUS](../output/perbandingan_ssr_rcus.md) · [Perbandingan lintas metode](../output/perbandingan_metode_ssl.md) · [Notebook Kaggle](../notebook/kaggle_tabpfn_konteks.ipynb)
 
 ## Alur eksperimen
 
@@ -50,7 +50,7 @@ Pada Pen Digits, kelompok 1–3 menggunakan SSR-RCUS-CLS, adaptasi klasifikasi y
 
 Varian di laporan bernama `head_angular` pada tahap 8. Prediksi langsung bernama `tabpfn`. Kode juga memiliki `head_sup` untuk MLP berlabel saja, `head_distill` untuk distilasi tanpa augmentasi, dan `head_match` untuk self-training EMA. Varian yang sudah dijalankan memakai objective tersebut. Kombinasi TabPFN + RankUp adalah rancangan lanjutan.
 
-[Diagram detail versi Inggris](../gambar/arsitektur/tabpfn_distillation_angular_detail_en.pdf) · [Kode training](../tabpfn_konteks.py) · [Kode rotasi angular](../stage8_common.py)
+[Diagram detail versi Inggris](../gambar/arsitektur/tabpfn_distillation_angular_detail_en.pdf) · [Kode training](../kode/tabpfn_konteks.py) · [Kode rotasi angular](../kode/stage8_common.py)
 
 ## Hasil dan cara membacanya
 
@@ -79,13 +79,15 @@ Rerata validasi di bawah memakai run tahap 8. Tabel memasangkan baseline MLP, di
 
 Tahap 8 selesai dengan **45 run smoke** dan **468 run penuh**, terdiri dari 405 run inti dan 63 run ablasi konteks. Padanan baseline, latent, EMA, dan ICS dijalankan dalam pipeline yang sama. Hasil ICS tersedia di laporan Kaggle dan dikeluarkan dari grafik fokus saat ini, bersama Optuna dan TabPFN 2.5.
 
-Untuk mengulang, impor [notebook Kaggle](../kaggle_tabpfn_konteks.ipynb), pasang dataset split tahap 7, jalankan smoke, lalu grid penuh mengikuti [petunjuk Kaggle](../README.md#jalankan-di-kaggle). Skor, konfigurasi, dan ringkasan tiap run tersedia di [hasil penuh](../output/hasil_tabpfn_konteks/full/). Cache embedding, ZIP, serta prediksi dan diagnostik per baris disimpan lokal. Rekap statistik dan gambar yang dipakai oleh laporan tersedia di repositori.
+Untuk mengulang, impor [notebook Kaggle](../notebook/kaggle_tabpfn_konteks.ipynb), pasang dataset split tahap 7, jalankan smoke, lalu grid penuh mengikuti [petunjuk Kaggle](PANDUAN_KAGGLE.md#jalankan-di-kaggle). Skor, konfigurasi, dan ringkasan tiap run tersedia di [hasil penuh](../output/hasil_tabpfn_konteks/full/). Cache embedding, ZIP, serta prediksi dan diagnostik per baris disimpan lokal. Rekap statistik dan gambar yang dipakai oleh laporan tersedia di repositori.
 
 ## Eksperimen lanjutan
 
 1. **SSR-RCUS + Gaussian, Zero-out, SCARF di latent TabM.** Jalankan tiap operator pada strong dengan strength 0,5 dan pipeline SSR-RCUS yang sama. Ini menambah **81 run**. Bandingkan dengan baseline, angular, dan skor operator yang sama sebelum TabM.
 2. **TabPFN 3.5 + RankUp.** Pakai embedding TabPFN beku, latih MLP dengan objective RankUp atau RankUp-CLS, lalu uji matriks distilasi ya/tidak × angular ya/tidak. Pakai kontrol distilasi + angular dari pipeline MLP yang sama ketika mengukur kontribusi tambahan RankUp.
 3. **Posisi augmentasi dan fine-tuning.** Bandingkan rotasi pada embedding keluaran TabPFN dan pada hidden MLP. Fine-tuning menjadi eksperimen terpisah setelah jalur ekstraksi dengan gradien tersedia.
+
+[Notebook Kaggle TabPFN + RankUp](../notebook/kaggle_tabpfn_rankup.ipynb) menyiapkan RankUp dan perbandingan posisi rotasi, dengan paket opsional untuk linear head, TabM sebagai murid, dan bobot kelas. Skornya akan tersedia setelah notebook dijalankan.
 
 [Rincian konfigurasi lanjutan](../output/perbandingan_ssr_rcus.md#catatan-eksperimen-lanjutan--belum-dijalankan)
 
