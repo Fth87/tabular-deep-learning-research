@@ -1,5 +1,7 @@
 # Indeks hasil tahap 8
 
+[Progres, hasil, dan panduan untuk agen](../dokumen/PROGRES_DAN_HASIL_TAHAP_8.md)
+
 ## Benchmark tiga dataset
 
 | Eksperimen | Ringkasan |

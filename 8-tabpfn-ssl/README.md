@@ -1,5 +1,7 @@
 # Tahap 8 · TabPFN dan semi-supervised learning
 
+[Progres, hasil, dan panduan untuk agen](dokumen/PROGRES_DAN_HASIL_TAHAP_8.md)
+
 ## Mulai dari sini
 
 | Tujuan | Buka |

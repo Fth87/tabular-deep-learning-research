@@ -1,5 +1,7 @@
 # Semi-supervised learning and augmentation for tabular data
 
+[Stage 8 progress and results](8-tabpfn-ssl/dokumen/PROGRES_DAN_HASIL_TAHAP_8.md)
+
 A thesis research project comparing **semi-supervised learning methods** and measuring the **additional benefit of augmentation** on tabular data. It starts with RankUp (Huang et al., NeurIPS 2024) and follows comparisons with other SSL methods, TabM and TabPFN. The main experiments cover ordinal, classification, and regression tasks with 1%, 10%, and 30% labeled data.
 
 **Current experiment:** [Stage 8 notebook and results index](8-tabpfn-ssl/README.md) · [SSR-RCUS vs TabPFN 3.5 charts](8-tabpfn-ssl/output/perbandingan_ssr_rcus.md)
