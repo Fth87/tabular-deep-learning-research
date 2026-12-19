@@ -1,11 +1,45 @@
 # Tahap 9 · TabPFN RankUp untuk ordinal dan regresi
 
-Fokus tahap ini adalah mengukur kontribusi **RankUp** ketika TabPFN 3.5 menghasilkan embedding untuk MLP. Distilasi dan rotasi angular menjadi faktor ablasi. Run pertama memakai grid `core` tahap 8 sebagai acuan sebelum mengubah metode.
+Fokus tahap ini adalah mengukur kontribusi **RankUp** dengan backbone dan decoder native TabPFN 3.5. Base model memakai noise Gaussian pada latent ICL. Grid validasi menguji semua pasangan weak dan strong.
 
 | Dataset | Tugas | Metrik utama |
 |---|---|---|
 | NHANES | Ordinal, dipelajari sebagai regresi | QWK terkalibrasi ↑ |
+| Wine Quality Red | Ordinal, dipelajari sebagai regresi | QWK terkalibrasi ↑ |
 | Superconductivity | Regresi kontinu | MSE ↓ |
+| Elevators SSDKL | Regresi kontinu | MSE ↓ |
+
+## Rencana eksperimen augmentasi latent
+
+Eksperimen lanjutan memakai **TabPFN 3.5 + `rankup_distill`** dengan augmentasi pada representasi latent sebelum decoder native. Teacher TabPFN dibekukan untuk memberi target prediksi; student TabPFN dilatih dengan loss RankUp dan distilasi. Cakupannya empat dataset di atas dan tiga jumlah label: **1%, 10%, lalu 30%**.
+
+Delapan operator masuk rencana: Gaussian, zero-out, SCARF, TabCutMix, dropout, angular, serta adaptasi latent TabCutMix Plus dan range-limited. F-noise, `advrot`, dan `headrot` tidak dimasukkan.
+
+Untuk tiap persentase, cari pasangan weak/strong terbaik dari validation, lalu kunci parameternya dan latih ulang dengan seed 42, 123, dan 456. Test hanya dipakai untuk evaluasi akhir. Semua metode memakai `rankup_distill`; tidak ada run RankUp tanpa distilasi atau run tanpa augmentasi.
+
+| Gelombang pencarian | Akun 1 | Akun 2 | Akun 3 | Akun 4 |
+|---|---|---|---|---|
+| 1 | Gaussian | Zero-out | SCARF | TabCutMix |
+| 2 | Dropout | Angular | TabCutMix Plus | Range-limited |
+
+Setiap akun menangani satu augmentasi untuk **keempat dataset** pada persentase yang sedang dikerjakan. Selesaikan 1% sebelum pindah ke 10%, lalu 30%. Notebook siap unggah: [panduan dan pembagian akun](notebook/rankup_distill/README.md) · [ZIP delapan notebook](notebook/rankup_distill_notebooks.zip). Grid Gaussian lama tanpa distilasi tetap menjadi pembanding; sekarang ada grid `rankup_distill` Gaussian 1% yang parsial. Run grid lama memerlukan **5 jam 13 menit 27 detik** di T4 x2; distilasi menambah biaya menghitung target teacher, jadi ukur ulang dengan smoke run.
+
+### Status output saat ini
+
+| Operator | Hasil pencarian 1% | Status run Kaggle |
+|---|---:|---|
+| Gaussian | 70/80 skor validation | ✅ Selesai |
+| Dropout | 62/80 skor validation | ✅ Selesai |
+| Angular | Pilot lama: 26/36 skor; grid 20 pasangan: belum ada hasil | ✅ Pilot selesai |
+| Range-limited | 74/80 skor validation | ✅ Selesai |
+| Zero-out | Belum ada hasil | ⬜ Belum dijalankan |
+| SCARF | Belum ada hasil | ⬜ Belum dijalankan |
+| TabCutMix | Belum ada hasil | ⬜ Belum dijalankan |
+| TabCutMix Plus | Belum ada hasil | ⬜ Belum dijalankan |
+
+Run Kaggle untuk Gaussian, Dropout, Angular (pilot), dan Range-limited sudah selesai. Pencarian 10%/30% dan training akhir tiga seed belum dimulai. Grid lama Gaussian 80/80 memakai RankUp tanpa distilasi, jadi tidak dihitung untuk rencana ini. [Rincian ZIP dan status per operator](dokumen/RENCANA_TRAINING_RANKUP_AUGMENTASI.md#berkas-hasil-yang-sudah-diperiksa).
+
+Lihat [rencana rinci, tabel status implementasi, dan hasil yang tersedia](dokumen/RENCANA_TRAINING_RANKUP_AUGMENTASI.md). Runner dan notebook mendukung pencarian delapan operator dengan `rankup_distill`; hasil yang sudah ada mencakup tiga grid 20-pasangan secara parsial dan satu pilot Angular pada 1%.
 
 ## Riset dataset pembanding
 
@@ -17,7 +51,7 @@ Baca [riset dataset ordinal dan regresi](dokumen/RISET_DATASET_SSL_ORDINAL_REGRE
 
 [Paper RankUp, penjelasan metode, dan pemetaan ke kode Tahap 9](dokumen/PAPER_RANKUP_NEURIPS_2024.md).
 
-TabPFN 3.5 beku. MLP dilatih dari awal dengan label asli. Head ARC pada RankUp mempelajari urutan pasangan. Pada data tanpa label, pseudo-urutan weak dipakai pada jalur strong saat confidence mencapai 0,95. Distilasi menambahkan target numerik dari prediksi TabPFN. Rotasi angular diterapkan sebelum MLP pada varian embedding atau sebelum head pada varian hidden. [Runner RankUp](../8-tabpfn-ssl/kode/tabpfn_rankup.py)
+Di eksperimen tahap 8, TabPFN 3.5 beku dan MLP dilatih dari awal. Notebook baseline native tahap 9 memakai decoder TabPFN, bukan MLP eksternal. Head ARC pada RankUp mempelajari urutan pasangan; pada data tanpa label, pseudo-urutan weak dipakai pada jalur strong saat confidence mencapai 0,95. Varian distilasi menambah target numerik dari prediksi TabPFN beku.
 
 | Pertanyaan | Varian | Kontrol |
 |---|---|---|
@@ -29,21 +63,12 @@ TabPFN 3.5 beku. MLP dilatih dari awal dengan label asli. Head ARC pada RankUp m
 
 Gunakan `tabpfn` dalam run yang sama sebagai baseline langsung. Untuk perbandingan pertama, pasangkan baris `mlp_rankup` dan `mlp_sup` dari `skor_per_run.csv` berdasarkan dataset, fraksi dan seed. Perbandingan lain sudah ada di `selisih_berpasangan.csv`. Baca `rankup_acceptance` untuk melihat berapa banyak pasangan tanpa label lolos ambang. Pilih metode dan checkpoint berdasarkan validasi, lalu laporkan test untuk pilihan yang sama.
 
-Pada **tahap 8** dengan 1% label, `mlp_rankup_distill` mencapai QWK test **0,2811** di NHANES dan MSE test **312,5824** di Superconductivity. Kontrol `mlp_distill` dalam run yang sama mencapai **0,2744** dan **312,7107**. Hasil tahap 9 belum tersedia. [Skor tahap 8](../8-tabpfn-ssl/output/hasil_tabpfn_rankup_all_full_ace27a3df9/ringkasan.md)
+Pada tahap 8, eksperimen terpisah memakai `mlp_rankup_distill` dengan TabPFN beku sebagai teacher dan MLP sebagai student. Rencana tahap 9 memakai student TabPFN native yang jalur regresinya ikut dilatih. [Skor tahap 8](../8-tabpfn-ssl/output/hasil_tabpfn_rankup_all_full_ace27a3df9/ringkasan.md)
 
-## Baseline utama Tahap 9
+## Jalankan base model di Kaggle
 
-[Notebook RankUp murni vs RankUp + distilasi](notebook/kaggle_tabpfn_rankup_base_vs_distill.ipynb) menjalankan dua metode dengan backbone dan decoder asli TabPFN 3.5. Kedua run berbagi split, seed, jadwal dan ARC resmi. Distilasi menambah MSE berbobot 1,0 antara prediksi strong student dan prediksi TabPFN beku pada baris tanpa label. Teacher menerima label train sebagai konteks. Grid full memuat 72 hasil. Pakai [satu ZIP input empat dataset](tahap9_kaggle_4_dataset.zip).
+Impor [notebook grid RankUp](notebook/kaggle_tabpfn_rankup_noise_grid.ipynb) dan pasang [ZIP input empat dataset](tahap9_kaggle_4_dataset.zip) setelah diekstrak. Aktifkan GPU dan Internet.
 
-## Notebook RankUp resmi dengan TabPFN native
-
-[Notebook empat dataset](notebook/kaggle_tabpfn_rankup_paper_4_dataset.ipynb) · [Panduan Kaggle dan augmentasi paper](dokumen/KAGGLE_RANKUP_PAPER_4_DATASET.md)
-
-## Notebook acuan Tahap 8 dengan embedding beku
-
-1. Impor [notebook tahap 9](notebook/kaggle_tabpfn_rankup_ordinal_regresi.ipynb). Pasang input split lengkap tahap 7 dengan folder `label_01`, `label_10`, dan `label_30`. Pemeriksa input runner mengharuskan struktur lengkap, termasuk berkas Pen Digits. Eksperimen menjalankan NHANES dan Superconductivity.
-2. Aktifkan GPU dan Internet. Isi `DATA_DIR` jika input tidak terdeteksi otomatis.
-3. Default `MODE = "full"` menjalankan 10 varian pada 1%, 10%, dan 30% label dengan seed 42, 123, dan 456. Total 180 hasil. `pilot` fokus ke 1% dengan tiga seed. `smoke` memakai satu seed dan 200 langkah.
-4. Unduh `hasil_tahap9_tabpfn_rankup_*.zip` dari `/kaggle/working`. Buka `ringkasan.md`, `skor_per_run.csv`, dan `selisih_berpasangan.csv`.
+Setiap weak dari 0,1 sampai 0,5 dipasangkan dengan setiap strong dari 0,6 sampai 0,9 pada kelipatan 0,1. Default menjalankan 20 pasangan per dataset, empat dataset, seed 42, 1% label, dan 512 langkah per pasangan. Unduh ZIP hasil untuk membaca `validation_grid.csv`.
 
 [Progres dan hasil tahap 8](../8-tabpfn-ssl/dokumen/PROGRES_DAN_HASIL_TAHAP_8.md)
