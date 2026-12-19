@@ -3,7 +3,7 @@ import base64
 import io
 import json
 from pathlib import Path
-from textwrap import dedent
+from textwrap import dedent, indent
 from zipfile import ZIP_DEFLATED, ZipFile
 
 HERE = Path(__file__).resolve().parent
@@ -70,9 +70,16 @@ OUT.mkdir(parents=True, exist_ok=True)
 os.environ.update(TABPFN_NO_BROWSER="1", TABPFN_DISABLE_TELEMETRY="1")
 """)
 
+cell("markdown", """
+## Kode pendukung
+
+Cell implementasi panjang di bawah disembunyikan pada tampilan Viewer Kaggle agar konfigurasi dan eksekusi mudah ditemukan. Klik **Show code** pada cell jika perlu melihat atau mengeditnya.
+""")
+
 for source in (STAGE8 / "stage8_common.py", STAGE8 / "tabpfn_konteks.py",
                HERE / "rankup_paper_tabpfn.py"):
     cell("code", f"%%writefile /kaggle/working/{source.name}\n{source.read_text()}")
+    cells[-1]["metadata"]["_kg_hide-input"] = True
 
 paths = [
     "LICENSE",
@@ -103,6 +110,8 @@ with ZipFile(bundle, "w", compression=ZIP_DEFLATED) as archive:
         archive.writestr(relative, (UPSTREAM_SOURCE / relative).read_bytes())
 
 cell("code", "OFFICIAL_ZIP_B64 = " + repr(base64.b64encode(bundle.getvalue()).decode("ascii")))
+cells[-1]["metadata"]["_kg_hide-input"] = True
+cell("markdown", "## Jalankan training dan simpan ZIP hasil")
 cell("code", """
 import base64
 import io
@@ -158,41 +167,182 @@ notebook = dict(cells=cells, nbformat=4, nbformat_minor=5, metadata={
     "kernelspec": {"display_name": "Python 3", "language": "python", "name": "python3"},
     "language_info": {"name": "python", "file_extension": ".py"},
 })
-output = HERE.parent / "notebook" / "kaggle_tabpfn_rankup_paper_4_dataset.ipynb"
-output.write_text(json.dumps(notebook, ensure_ascii=False, indent=1) + "\n")
-print(output)
+grid = notebook
+grid["cells"][0]["source"] = dedent("""
+# Tahap 9 · Grid weak dan strong untuk TabPFN RankUp + distilasi
 
-baseline_title = """
-# Tahap 9 · TabPFN native: RankUp vs RankUp + distilasi
+Student TabPFN 3.5 dilatih dengan RankUp dan loss distilasi dari teacher TabPFN
+3.5 beku. Noise Gaussian diterapkan pada embedding ICL student. Setiap weak
+(0,1 / 0,2 / 0,3 / 0,4 / 0,5) dipasangkan dengan setiap strong
+(0,6 / 0,7 / 0,8 / 0,9). Ada 20 pasangan per dataset dan 80 run total.
 
-Dua metode memakai backbone dan decoder regresi bawaan TabPFN 3.5.
-RankUp menjalankan ARC dan loss resmi dari paper. RankUp + distilasi
-menambah MSE antara prediksi numerik strong dan prediksi TabPFN beku
-pada baris tanpa label yang sama. Teacher hanya menerima label train
-sebagai konteks. Kedua varian memakai embedding ICL internal,
-tanpa student MLP eksternal, RDA, dan augmentasi eksplisit.
+Tahap ini memakai seed 42, 1% label, dan 512 langkah per pasangan. Bandingkan
+QWK terkalibrasi untuk NHANES dan Wine Quality Red, serta MSE untuk
+Superconductivity dan Elevators SSDKL. Semua skor berasal dari validasi.
 
-**Input tunggal:** ekstrak tahap9_kaggle_4_dataset.zip dan pasang foldernya
-sebagai dataset Kaggle. Aktifkan GPU dan Internet.
+Pasang dataset dari `tahap9_kaggle_4_dataset.zip` dan aktifkan GPU serta Internet.
+Gunakan `SMOKE = True` untuk mencoba satu pasangan per dataset selama 8 langkah.
+Unduh ZIP hasil yang berisi `validation_grid.csv`, prediksi validasi, dan log.
+Bobot EMA disimpan jika `SAVE_CHECKPOINTS = True`. Cek kapasitas output Kaggle
+sebelum mengaktifkannya untuk grid penuh.
+Gunakan konfigurasi yang sama untuk melanjutkan jika folder hasil masih ada.
+""").strip().splitlines(keepends=True)
+grid["cells"][1]["source"] = dedent("""
+import os
+import subprocess
+import sys
+from pathlib import Path
 
-**Full:** 4 dataset × 3 fraksi label × 3 seed × 2 metode = 72 hasil.
-**Smoke:** 1% label, seed 42, 200 langkah. Batasi DATASETS untuk smoke satu dataset.
-Unduh ZIP hasil dari output notebook.
-"""
-with_intro = json.loads(json.dumps(notebook))
-with_intro["cells"][0]["source"] = dedent(baseline_title).strip().splitlines(keepends=True)
-for item in with_intro["cells"]:
-    code = "".join(item["source"])
-    if code.startswith("import os"):
-        code = code.replace('RUN_ID = "v1"', 'RUN_ID = "v1"\nDISTILL_WEIGHT = 1.0')
-        code = code.replace('("42",), 1025)', '("42",), 200)')
-        code = code.replace("tahap9_rankup_paper_", "tahap9_rankup_base_distill_")
-    elif code.startswith("import base64"):
-        code = code.replace('        "--context", str(TRAIN_CONTEXT),',
-                            '        "--context", str(TRAIN_CONTEXT), "--method", "rankup", "rankup_distill",\n'
-                            '        "--distill-weight", str(DISTILL_WEIGHT),')
-    item["source"] = code.splitlines(keepends=True)
+WORK = Path("/kaggle/working")
+DATA_DIR = ""
+RAW_DIR = "/kaggle/input"
+WEIGHTS = ""
+DATASETS = ("nhanes", "superconductivity", "wine_quality_red", "elevators_ssdkl")
+RUN_ID = "v3_rankup_distill"
+SMOKE = False
+STEPS = 8 if SMOKE else 512
+SAVE_CHECKPOINTS = False
+QUERY_CHUNK = 256
+TRAIN_CONTEXT = 64
+PARALLEL_GPUS = 2
 
-baseline = HERE.parent / "notebook" / "kaggle_tabpfn_rankup_base_vs_distill.ipynb"
-baseline.write_text(json.dumps(with_intro, ensure_ascii=False, indent=1) + "\n")
-print(baseline)
+DATASET_TAG = "-".join(DATASETS)
+MODE = "smoke" if SMOKE else "full"
+OUT = WORK / f"tahap9_rankup_noise_grid_{MODE}_{DATASET_TAG}_{RUN_ID}"
+OUT.mkdir(parents=True, exist_ok=True)
+os.environ.update(TABPFN_NO_BROWSER="1", TABPFN_DISABLE_TELEMETRY="1")
+""").strip().splitlines(keepends=True)
+run_cell = grid["cells"][-1]
+code = "".join(run_cell["source"]).replace(
+    '"--percent", *percents, "--seed", *seeds,',
+    '"--noise-grid", "--method", "rankup_distill", "--distill-weight", "1.0", "--percent", "1", "--seed", "42",',
+).replace('"--context", str(TRAIN_CONTEXT),', '"--context", str(TRAIN_CONTEXT), "--parallel-gpus", str(PARALLEL_GPUS),')
+code = code.replace("    run_logged(command)\nfinally:", """    if SMOKE:
+        command += ["--grid-smoke"]
+    if SAVE_CHECKPOINTS:
+        command += ["--save-checkpoints"]
+    run_logged(command)
+finally:""")
+run_cell["source"] = code.splitlines(keepends=True)
+grid_path = HERE.parent / "notebook" / "kaggle_tabpfn_rankup_noise_grid.ipynb"
+grid_path.write_text(json.dumps(grid, ensure_ascii=False, indent=1) + "\n")
+print(grid_path)
+
+# One uploadable Kaggle notebook per latent augmentation. Each notebook supports
+# both validation-grid search and the three-seed final run.
+import copy
+
+NOTEBOOK_OPS = (
+    "gaussian", "zero_out", "scarf", "tabcutmix", "dropout", "angular",
+    "tabcutmix_plus", "range_limited",
+)
+OPERATOR_NOTES = {
+    "gaussian": "Noise Gaussian relatif terhadap simpangan baku dimensi latent.",
+    "zero_out": "Menolkan dimensi latent yang terpilih.",
+    "scarf": "Mengganti dimensi latent dengan nilai dari baris lain dalam batch.",
+    "tabcutmix": "Mengganti dimensi latent dengan donor yang berada pada kelompok target teacher yang sama.",
+    "dropout": "Dropout pada dimensi latent.",
+    "angular": "Rotasi latent dengan cosine weak tinggi dan strong rendah.",
+    "tabcutmix_plus": "Adaptasi latent: kelompok dimensi berkorelasi dicampur dengan donor sekelompok target teacher.",
+    "range_limited": "Adaptasi latent: nilai dimensi disampel dari salah satu dari empat rentang kuantil batch training.",
+}
+
+for operator in NOTEBOOK_OPS:
+    book = copy.deepcopy(grid)
+    book["cells"][0]["source"] = dedent(f"""
+    # Tahap 9 · RankUp-distilasi + {operator}
+
+    Notebook ini menjalankan TabPFN 3.5 native sebagai student dengan RankUp dan
+    distilasi dari teacher TabPFN beku. Augmentasi **{operator}** dipasang pada
+    representasi latent sebelum decoder. {OPERATOR_NOTES[operator]}
+
+    Atur `PHASE = "search"` untuk mencari weak/strong dengan validation, atau
+    `PHASE = "final"` untuk menjalankan tiga seed setelah melampirkan CSV grid
+    hasil pencarian sebagai input Kaggle. Pilih satu persentase label per sesi.
+    Semua empat dataset diproses. Aktifkan GPU T4 x2 dan Internet.
+    """).strip().splitlines(keepends=True)
+    book["cells"][1]["source"] = dedent(f"""
+    import os
+    import subprocess
+    import sys
+    from pathlib import Path
+
+    WORK = Path("/kaggle/working")
+    PHASE = "search"  # search atau final
+    PERCENT = 1  # jalankan 1, lalu 10, lalu 30
+    GRID_RESULTS = ""  # final: path ZIP hasil pencarian operator ini
+    FINAL_SEEDS = ("42", "123", "456")
+    DATA_DIR = ""
+    RAW_DIR = "/kaggle/input"
+    DATA_ARCHIVES = list(Path(RAW_DIR).rglob("tahap9_kaggle_4_dataset.zip"))
+    if len(DATA_ARCHIVES) > 1:
+        raise ValueError("Ada lebih dari satu tahap9_kaggle_4_dataset.zip di input Kaggle")
+    if DATA_ARCHIVES:
+        DATA_ARCHIVE = DATA_ARCHIVES[0]
+        DATA_DIR = str(WORK / "rankup_data")
+        Path(DATA_DIR).mkdir(parents=True, exist_ok=True)
+        subprocess.run(["unzip", "-oq", str(DATA_ARCHIVE), "-d", DATA_DIR], check=True)
+        RAW_DIR = DATA_DIR
+    WEIGHTS = ""
+    DATASETS = ("nhanes", "superconductivity", "wine_quality_red", "elevators_ssdkl")
+    OPERATOR = "{operator}"
+    RUN_ID = "v1"
+    SMOKE = False  # search saja: satu pasangan, delapan langkah
+    STEPS = 8 if SMOKE else (512 if PHASE == "search" else 3072)
+    DISTILL_WEIGHT = 1.0
+    QUERY_CHUNK = 256
+    TRAIN_CONTEXT = 64
+    PARALLEL_GPUS = 2
+    SAVE_CHECKPOINTS = False
+
+    if PHASE not in ("search", "final"):
+        raise ValueError("PHASE harus search atau final")
+    if PHASE == "final" and not GRID_RESULTS:
+        raise ValueError("Isi GRID_RESULTS dengan path ZIP hasil pencarian sebelum PHASE=final")
+    if PHASE == "final" and str(GRID_RESULTS).lower().endswith(".zip"):
+        from zipfile import ZipFile
+        GRID_DIR = WORK / "grid_input"
+        GRID_DIR.mkdir(parents=True, exist_ok=True)
+        with ZipFile(GRID_RESULTS) as archive:
+            archive.extractall(GRID_DIR)
+        GRID_CSVS = list(GRID_DIR.rglob("validation_grid.csv"))
+        if len(GRID_CSVS) != 1:
+            raise ValueError(f"ZIP hasil harus berisi tepat satu validation_grid.csv, ditemukan {{len(GRID_CSVS)}}")
+        GRID_RESULTS = str(GRID_CSVS[0])
+    MODE = f"{{PHASE}}_{{OPERATOR}}_label{{PERCENT:02}}_{{RUN_ID}}"
+    OUT = WORK / f"tahap9_{{MODE}}"
+    OUT.mkdir(parents=True, exist_ok=True)
+    os.environ.update(TABPFN_NO_BROWSER="1", TABPFN_DISABLE_TELEMETRY="1")
+    """).strip().splitlines(keepends=True)
+
+    run_cell = book["cells"][-1]
+    code = "".join(run_cell["source"])
+    start, end = code.index("    command = ["), code.index("    if DATA_DIR:", code.index("    command = ["))
+    command_block = indent(dedent("""
+        command = [
+            sys.executable, "-u", str(WORK / "rankup_paper_tabpfn.py"),
+            "--out", str(OUT), "--upstream", str(SOURCE), "--raw", RAW_DIR,
+            "--dataset", *DATASETS, "--method", "rankup_distill", "--latent-op", OPERATOR,
+            "--distill-weight", str(DISTILL_WEIGHT), "--percent", str(PERCENT),
+            "--steps", str(STEPS), "--chunk", str(QUERY_CHUNK), "--context", str(TRAIN_CONTEXT),
+            "--parallel-gpus", str(PARALLEL_GPUS),
+        ]
+        if PHASE == "search":
+            command += ["--noise-grid", "--seed", "42"]
+            if SMOKE:
+                command += ["--grid-smoke"]
+        else:
+            command += ["--grid-results", GRID_RESULTS, "--seed", *FINAL_SEEDS]
+        if SAVE_CHECKPOINTS:
+            command += ["--save-checkpoints"]
+    """).strip(), "    ") + "\n"
+    code = code[:start] + command_block + code[end:]
+    run_cell["source"] = code.splitlines(keepends=True)
+    destination = HERE.parent / "notebook" / "rankup_distill"
+    destination.mkdir(parents=True, exist_ok=True)
+    path = destination / f"kaggle_rankup_distill_{operator}.ipynb"
+    path.write_text(json.dumps(book, ensure_ascii=False, indent=1) + "\n")
+    print(path)
+
+data_archive = HERE.parent / "tahap9_kaggle_4_dataset.zip"
+(HERE.parent / "notebook" / "rankup_distill" / data_archive.name).write_bytes(data_archive.read_bytes())
