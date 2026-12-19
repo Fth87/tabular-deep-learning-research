@@ -1,6 +1,8 @@
 # TabPFN 3.5 native dengan RankUp dan RDA resmi
 
-[Notebook Kaggle](../notebook/kaggle_tabpfn_rankup_paper_4_dataset.ipynb) membandingkan lima metode pada **NHANES, Wine Quality Red, Superconductivity, dan Elevators SSDKL**. Prediksi model terlatih keluar dari **decoder regresi bawaan TabPFN 3.5**. ARC adalah head tambahan resmi RankUp untuk training dan menerima representasi ICL dari TabPFN. Dengan ICL ikut dilatih, gradien ARC bisa mengubah fitur yang dibaca decoder regresi. Mode yang membekukan seluruh ICL akan memutus jalur tersebut.
+Notebook aktif tahap 9 adalah [grid base model RankUp](../notebook/kaggle_tabpfn_rankup_noise_grid.ipynb).
+
+Panduan ini mendokumentasikan konfigurasi lama yang membandingkan lima metode pada **NHANES, Wine Quality Red, Superconductivity, dan Elevators SSDKL**. Prediksi model terlatih keluar dari **decoder regresi bawaan TabPFN 3.5**. ARC adalah head tambahan resmi RankUp untuk training dan menerima representasi ICL dari TabPFN. Dengan ICL ikut dilatih, gradien ARC bisa mengubah fitur yang dibaca decoder regresi. Mode yang membekukan seluruh ICL akan memutus jalur tersebut.
 
 | Metode | Yang dilatih |
 |---|---|
@@ -37,8 +39,24 @@ Pada tabular, jenis view bergantung metode. **DiCoM** memakai noise Gaussian adi
 3. Default full menghasilkan 180 skor dari 4 dataset × 3 fraksi × 3 seed × 5 metode. Native fine-tuning jauh lebih berat dari embedding beku. Untuk menjalankan dalam beberapa sesi, isi DATASETS, PERCENT_OVERRIDE atau SEED_OVERRIDE dan gunakan RUN_ID berbeda per bagian. Smoke melewati epoch nol sehingga hook RDA sempat aktif.
 4. ZIP di /kaggle/working berisi console.log, training.jsonl per metode dan seed, gradient_probe.json, config dan hash input, skor CSV/JSON/Markdown, prediksi validasi dan test, mask indeks Wine/Elevators, serta snapshot kode resmi dan versi paket. Notebook mencoba membuat ZIP juga jika runner gagal. Aktifkan SAVE_CHECKPOINTS hanya jika perlu membawa bobot EMA karena ukuran checkpoint TabPFN dikalikan jumlah run.
 
-## Notebook khusus RankUp dan distilasi
+## Notebook baseline dua metode dengan augmentasi latent
 
-Gunakan [notebook baseline dua metode](../notebook/kaggle_tabpfn_rankup_base_vs_distill.ipynb) untuk mengisolasi kontribusi distilasi. Varian rankup_distill menjalankan training step RankUp yang sama dan mengambil prediksi numerik dari forward strong yang sudah dilakukan training step. Target teacher dihitung sekali per grup dari TabPFN 3.5 beku dengan konteks label asli train. MSE dihitung pada skala target training dengan bobot DISTILL_WEIGHT, default 1,0.
+Konfigurasi lama juga membandingkan RankUp dengan RankUp + distilasi melalui Optuna. Keduanya memakai TabPFN native dan kode RankUp yang sama. Distilasi menambah MSE berbobot 1,0 pada prediksi strong terhadap guru TabPFN beku. Guru membuat prediksi bersih untuk pool train tanpa label, memakai label train sebagai konteks.
 
-Grid full berisi 4 dataset × 3 fraksi × 3 seed × 2 metode = 72 skor. Grid smoke memakai 200 langkah, seed 42, 1% label; pilih satu DATASETS untuk run yang lebih kecil. Input sama dengan notebook lima metode. ZIP hasil menambah teacher_unlabeled.npz dan selisih_distilasi_vs_rankup.csv. Delta didefinisikan sebagai skor distilasi dikurangi skor RankUp, dengan seed yang sama. Delta MAE/MSE negatif dan delta QWK/Spearman positif berarti perbaikan.
+### Augmentasi dasar
+
+Noise Gaussian relatif terhadap skala latent dipasang pada representasi query ICL tepat sebelum decoder bawaan TabPFN. Skala noise dihitung sebagai RMS embedding per baris, lalu dikalikan level augmentasi. Pada view yang sama, ARC dan decoder membaca latent yang sama-sama telah diberi noise. Weak dipakai pada batch berlabel dan jalur weak tanpa label; strong dipakai pada jalur strong tanpa label. Validasi, test, dan guru memakai input bersih.
+
+| Parameter Optuna | Rentang |
+|---|---|
+| Level noise weak | 0–1 |
+| Level noise strong | 0–1; nilai efektif dibatasi agar tidak lebih kecil dari weak |
+
+Kandidat pertama memakai weak 0,10 dan strong 0,30. Ini titik awal untuk Optuna, bukan hasil eksperimen. Nilai 1 berarti simpangan baku noise sama dengan RMS latent per baris.
+
+### Pemilihan dan evaluasi
+
+- Optuna memakai **hanya seed training 42**, pada **1% label**, dengan RankUp tanpa distilasi sebagai metode pencarian. Default full: **20 trial × 512 langkah per dataset**. Level weak dan strong dibatasi ke kelipatan **0,01** pada rentang 0–1; strong efektif selalu ≥ weak. Pada T4 x2, dua proses menjalankan trial independen; tiap proses dibatasi ke satu GPU. Studi bersama memakai Optuna JournalStorage. Seed sampler TPE per worker adalah 42 dan 43; ini seed pengacak pencarian, bukan seed training. TPE memakai 10 startup trial, lalu melanjutkan pencarian adaptif. Pada satu GPU, runner otomatis memakai satu worker. Targetnya QWK terkalibrasi lebih tinggi untuk NHANES/Wine Quality Red dan MSE lebih rendah untuk Superconductivity/Elevators, seluruhnya di validasi. Checkpoint tiap trial tetap dipilih dengan MAE validasi seperti runner dasar. Test tidak diprediksi selama tuning.
+- Default notebook memilih **keempat dataset**: 80 trial tuning (20 per dataset), lalu 72 run evaluasi. Durasi ini berisiko melewati batas sesi Kaggle 12 jam. Jika perlu menyelesaikan tanpa timeout, batasi `DATASETS` ke satu atau dua dataset per sesi; tiap dataset memiliki 20 trial tuning dan 18 run evaluasi. Dua T4 mengurangi waktu dinding, bukan jumlah komputasi.
+- Mode smoke memakai dua trial × 32 langkah sebelum dua run 200 langkah pada 1% dan seed 42. Pilih satu DATASETS untuk membatasi biaya. Untuk tuning saja, pakai TUNE_ONLY=True; di sesi kerja Kaggle yang sama, lanjutkan dengan TUNE_ONLY=False dan konfigurasi lain serta RUN_ID yang sama agar studi dipakai ulang.
+- [ZIP input empat dataset](../tahap9_kaggle_4_dataset.zip) tetap menjadi input tunggal. Setiap ZIP hasil sesi memuat studi Optuna (JournalStorage, trials.csv, konfigurasi terbaik, dan log per trial), konfigurasi augmentasi per run, log, skor, prediksi, dan selisih_distilasi_vs_rankup.csv. Delta adalah skor distilasi dikurangi skor RankUp pada seed yang sama. Delta MAE/MSE negatif dan delta QWK/Spearman positif berarti perbaikan.
