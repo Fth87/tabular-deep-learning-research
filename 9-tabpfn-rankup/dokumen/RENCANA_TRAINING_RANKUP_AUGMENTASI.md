@@ -17,22 +17,22 @@ Status di bawah membedakan kode augmentasi di eksperimen terdahulu dari implemen
 
 | Augmentasi latent | Ada kode pada eksperimen sebelumnya | Implementasi di runner tahap 9 | Hasil tahap 9 |
 |---|---:|---:|---:|
-| Gaussian | ✅ Tahap 5 dan 7 | ✅ Grid dengan `rankup_distill` | ✅ Run selesai; 🟡 1%: skor valid pada 70/80 pasangan |
-| Zero-out | ✅ Tahap 5 dan 7 | ✅ | ⬜ Belum ada output |
-| SCARF | ✅ Tahap 5 dan 7 | ✅ | ⬜ Belum ada output |
-| TabCutMix | ✅ Tahap 5 dan 7 | ✅ | ⬜ Belum ada output |
-| Dropout | ✅ Tahap 5 dan 7 | ✅ | ✅ Run selesai; 🟡 1%: skor valid pada 62/80 pasangan |
-| Angular | ✅ Tahap 5 dan 7 | ✅ | 🟡 Pilot lama 26/36; grid setara 20 pasangan per dataset belum dijalankan |
-| TabCutMix Plus | ✅ Tahap 4, adaptasi latent | ✅ | ⬜ Belum ada output |
-| Range-limited | ✅ Tahap 4, adaptasi latent | ✅ | ✅ Run selesai; 🟡 1%: skor valid pada 74/80 pasangan |
+| Gaussian | ✅ Tahap 5 dan 7 | ✅ Grid dengan `rankup_distill` | ✅ Run Kaggle selesai; 1%: 70/80 skor valid |
+| Zero-out | ✅ Tahap 5 dan 7 | ✅ | ⬜ Belum dijalankan |
+| SCARF | ✅ Tahap 5 dan 7 | ✅ | ✅ Run Kaggle selesai; 1%: 73/80 skor valid |
+| TabCutMix | ✅ Tahap 5 dan 7 | ✅ | ✅ Run Kaggle selesai; 1%: 74/80 skor valid |
+| Dropout | ✅ Tahap 5 dan 7 | ✅ | ✅ Run Kaggle selesai; 1%: 62/80 skor valid |
+| Angular | ✅ Tahap 5 dan 7 | ✅ | ✅ Run Kaggle selesai; grid 20 pasangan/dataset, 64/80 skor valid |
+| TabCutMix Plus | ✅ Tahap 4, adaptasi latent | ✅ | ✅ Run Kaggle selesai; 1%: 71/80 skor valid |
+| Range-limited | ✅ Tahap 4, adaptasi latent | ✅ | ✅ Run Kaggle selesai; 1%: 74/80 skor valid |
 
 | Tahap kerja | Rencana | Status sekarang |
 |---|---|---|
-| Pencarian weak/strong | Per persentase: gelombang operator di empat akun, setiap operator mencakup 4 dataset | 🟡 Empat run Kaggle selesai pada 1% (Angular pilot); empat operator belum dijalankan. Pencarian 10%/30% belum dimulai |
+| Pencarian weak/strong | Per persentase: gelombang operator di empat akun, setiap operator mencakup 4 dataset | 🟡 Tujuh run Kaggle selesai pada 1%; Zero-out belum dijalankan. Pencarian 10%/30% belum dimulai |
 | Training akhir | Parameter terpilih, tiga seed (42, 123, 456), per persentase | ⬜ Belum dimulai |
 | Evaluasi test akhir | Setelah parameter dan checkpoint dipilih dari validation | ⬜ Belum ada dalam grid saat ini |
 
-Status run Kaggle dipisahkan dari cakupan hasilnya. Empat run yang tercantum selesai; Angular yang tersimpan adalah pilot lama dengan 9 pasangan per dataset. Grid final semua operator memakai 20 pasangan per dataset. Angka di bawah menghitung baris yang punya skor validation. Belum ada hasil pencarian 10%/30% atau training akhir tiga seed.
+Status run Kaggle dipisahkan dari cakupan hasilnya. Tujuh run yang tercantum selesai pada 1% dan seed 42. Semua memakai 20 pasangan per dataset; angka di bawah menghitung baris yang punya skor validation. Zero-out, pencarian 10%/30%, dan training akhir tiga seed belum dijalankan.
 
 ### Berkas hasil yang sudah diperiksa
 
@@ -40,12 +40,12 @@ Status run Kaggle dipisahkan dari cakupan hasilnya. Empat run yang tercantum sel
 |---|---|---:|---|
 | Gaussian | [`hasil_tahap9_search_gaussian_label01_v1.zip`](../output/hasil_tahap9_search_gaussian_label01_v1.zip) | 70/80 | ✅ Selesai |
 | Dropout | [`hasil_tahap9_search_dropout_label01_v1.zip`](../output/hasil_tahap9_search_dropout_label01_v1.zip) | 62/80 | ✅ Selesai |
-| Angular | [`hasil_tahap9_search_angular_label01_v1.zip`](../output/hasil_tahap9_search_angular_label01_v1.zip) | 26/36 pada pilot 9 pasangan/dataset | ✅ Pilot selesai; grid 20 pasangan belum dijalankan |
+| Angular | [`hasil_tahap9_search_angular_label01_v1.zip`](../output/hasil_tahap9_search_angular_label01_v1.zip) | 64/80 | ✅ Selesai; 20 pasangan/dataset |
 | Range-limited | [`hasil_tahap9_search_range_limited_label01_v1.zip`](../output/hasil_tahap9_search_range_limited_label01_v1.zip) | 74/80 | ✅ Selesai |
+| SCARF | [`hasil_tahap9_search_scarf_label01_v1.zip`](../output/hasil_tahap9_search_scarf_label01_v1.zip) | 73/80 | ✅ Selesai |
+| TabCutMix | [`hasil_tahap9_search_tabcutmix_label01_v1.zip`](../output/hasil_tahap9_search_tabcutmix_label01_v1.zip) | 74/80 | ✅ Selesai |
+| TabCutMix Plus | [`hasil_tahap9_search_tabcutmix_plus_label01_v1.zip`](../output/hasil_tahap9_search_tabcutmix_plus_label01_v1.zip) | 71/80 | ✅ Selesai |
 | Zero-out | — | — | ⬜ Belum dijalankan |
-| SCARF | — | — | ⬜ Belum dijalankan |
-| TabCutMix | — | — | ⬜ Belum dijalankan |
-| TabCutMix Plus | — | — | ⬜ Belum dijalankan |
 
 Ada dua arsip lama yang tidak dihitung sebagai hasil rencana saat ini: grid Gaussian 1% berisi 80/80 pasangan tetapi memakai RankUp tanpa distilasi; arsip Optuna lama mencatat pencarian Gaussian dan belum menyediakan hasil training akhir tiga seed/test.
 
@@ -100,7 +100,7 @@ Untuk setiap kombinasi **dataset × persentase label × augmentasi latent**, car
 - Pilih pasangan dengan metrik utama validasi: QWK terkalibrasi untuk dataset ordinal dan MSE untuk dataset regresi.
 - Simpan konfigurasi terbaik per dataset, persentase label, dan augmentasi.
 
-Pencarian nilai dilakukan terpisah untuk 1%, 10%, dan 30%, karena kekuatan augmentasi terbaik dapat berubah saat jumlah label berubah. Grid Gaussian lama menjadi pilot untuk RankUp tanpa distilasi. Pencarian `rankup_distill` 1% sudah berjalan untuk empat operator; empat operator lain belum dimulai.
+Pencarian nilai dilakukan terpisah untuk 1%, 10%, dan 30%, karena kekuatan augmentasi terbaik dapat berubah saat jumlah label berubah. Grid Gaussian lama menjadi pilot untuk RankUp tanpa distilasi. Pencarian `rankup_distill` 1% sudah berjalan untuk tujuh operator; Zero-out belum dimulai.
 
 ## Tahap 2 — training akhir tiga seed
 
@@ -137,4 +137,4 @@ Nama setiap run perlu memuat dataset, persentase label, augmentasi, seed, serta 
 
 Hasil grid weak/strong memilih kandidat berdasarkan validation, sehingga hasil validation terbaik bersifat selektif. Perbandingan akhir antaroperator didasarkan pada test dari training tiga seed dengan parameter yang sudah dikunci. Rencana ini membandingkan operator augmentasi latent di dalam RankUp-distilasi; karena tidak ada run tanpa augmentasi, eksperimen ini tidak mengukur besarnya manfaat augmentasi terhadap RankUp-distilasi biasa.
 
-Hasil pencarian `rankup_distill` yang tersedia saat ini hanya mencakup 1% dan seed 42: tiga operator memiliki grid 20-pasangan yang parsial, sementara Angular baru memiliki pilot 9-pasangan. Grid Gaussian lama tanpa distilasi dapat dipakai sebagai pembanding, tetapi tidak menggantikan hasil rencana ini.
+Hasil pencarian `rankup_distill` yang tersedia saat ini mencakup tujuh operator pada 1% dan seed 42, masing-masing dengan 20 pasangan per dataset. Zero-out dan persentase 10%/30% belum dijalankan. Grid Gaussian lama tanpa distilasi dapat dipakai sebagai pembanding, tetapi tidak menggantikan hasil rencana ini.

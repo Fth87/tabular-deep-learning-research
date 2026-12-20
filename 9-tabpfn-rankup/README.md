@@ -30,16 +30,16 @@ Setiap akun menangani satu augmentasi untuk **keempat dataset** pada persentase 
 |---|---:|---|
 | Gaussian | 70/80 skor validation | ✅ Selesai |
 | Dropout | 62/80 skor validation | ✅ Selesai |
-| Angular | Pilot lama: 26/36 skor; grid 20 pasangan: belum ada hasil | ✅ Pilot selesai |
+| Angular | 64/80 skor validation | ✅ Selesai; grid 20 pasangan/dataset |
 | Range-limited | 74/80 skor validation | ✅ Selesai |
+| SCARF | 73/80 skor validation | ✅ Selesai |
+| TabCutMix | 74/80 skor validation | ✅ Selesai |
+| TabCutMix Plus | 71/80 skor validation | ✅ Selesai |
 | Zero-out | Belum ada hasil | ⬜ Belum dijalankan |
-| SCARF | Belum ada hasil | ⬜ Belum dijalankan |
-| TabCutMix | Belum ada hasil | ⬜ Belum dijalankan |
-| TabCutMix Plus | Belum ada hasil | ⬜ Belum dijalankan |
 
-Run Kaggle untuk Gaussian, Dropout, Angular (pilot), dan Range-limited sudah selesai. Pencarian 10%/30% dan training akhir tiga seed belum dimulai. Grid lama Gaussian 80/80 memakai RankUp tanpa distilasi, jadi tidak dihitung untuk rencana ini. [Rincian ZIP dan status per operator](dokumen/RENCANA_TRAINING_RANKUP_AUGMENTASI.md#berkas-hasil-yang-sudah-diperiksa).
+Run Kaggle untuk tujuh operator sudah selesai pada 1% dan seed 42; setiap grid memuat 20 pasangan per dataset. Zero-out belum dijalankan. Pencarian 10%/30% dan training akhir tiga seed belum dimulai. Grid Gaussian lama 80/80 memakai RankUp tanpa distilasi, jadi tidak dihitung untuk rencana ini. [Rincian ZIP dan status per operator](dokumen/RENCANA_TRAINING_RANKUP_AUGMENTASI.md#berkas-hasil-yang-sudah-diperiksa).
 
-Lihat [rencana rinci, tabel status implementasi, dan hasil yang tersedia](dokumen/RENCANA_TRAINING_RANKUP_AUGMENTASI.md). Runner dan notebook mendukung pencarian delapan operator dengan `rankup_distill`; hasil yang sudah ada mencakup tiga grid 20-pasangan secara parsial dan satu pilot Angular pada 1%.
+Lihat [rencana rinci, tabel status implementasi, dan hasil yang tersedia](dokumen/RENCANA_TRAINING_RANKUP_AUGMENTASI.md). Runner dan notebook mendukung pencarian delapan operator dengan `rankup_distill`; hasil 1% tersedia untuk tujuh operator.
 
 ## Riset dataset pembanding
 
