@@ -346,3 +346,147 @@ for operator in NOTEBOOK_OPS:
 
 data_archive = HERE.parent / "tahap9_kaggle_4_dataset.zip"
 (HERE.parent / "notebook" / "rankup_distill" / data_archive.name).write_bytes(data_archive.read_bytes())
+
+# One-run notebooks for 10% and 30%. Each notebook searches weak/strong values,
+# then immediately trains the selected setup with all three final seeds.
+all_in_one = HERE.parent / "notebook" / "rankup_distill_10_30"
+all_in_one.mkdir(parents=True, exist_ok=True)
+for percent in (10, 30):
+    for operator in NOTEBOOK_OPS:
+        book = json.loads((HERE.parent / "notebook" / "rankup_distill" /
+                           f"kaggle_rankup_distill_{operator}.ipynb").read_text())
+        book["cells"][0]["source"] = dedent(f"""
+        # Tahap 9 · RankUp-distilasi {operator} · label {percent}%
+
+        Jalankan notebook ini sekali: ia mencari weak/strong pada validation,
+        lalu otomatis melatih konfigurasi terpilih dengan seed 42, 123, dan 456.
+        Satu operator dijalankan untuk empat dataset. Aktifkan GPU T4 x2 dan Internet.
+        """).strip().splitlines(keepends=True)
+        book["cells"][1]["source"] = dedent(f"""
+        import os
+        import subprocess
+        import sys
+        from pathlib import Path
+
+        WORK = Path("/kaggle/working")
+        PERCENT = {percent}
+        RUN_ID = "all_label{percent}_v1"
+        OPERATOR = "{operator}"
+        SEARCH_STEPS = 512
+        FINAL_STEPS = 3072
+        FINAL_SEEDS = ("42", "123", "456")
+        DISTILL_WEIGHT = 1.0
+        QUERY_CHUNK = 256
+        TRAIN_CONTEXT = 64
+        PARALLEL_GPUS = 2
+        SAVE_CHECKPOINTS = False
+        DATA_DIR = ""
+        RAW_DIR = "/kaggle/input"
+        DATA_ARCHIVES = list(Path(RAW_DIR).rglob("tahap9_kaggle_4_dataset.zip"))
+        if len(DATA_ARCHIVES) > 1:
+            raise ValueError("Ada lebih dari satu tahap9_kaggle_4_dataset.zip di input Kaggle")
+        if DATA_ARCHIVES:
+            DATA_DIR = str(WORK / "rankup_data")
+            Path(DATA_DIR).mkdir(parents=True, exist_ok=True)
+            subprocess.run(["unzip", "-oq", str(DATA_ARCHIVES[0]), "-d", DATA_DIR], check=True)
+            RAW_DIR = DATA_DIR
+        WEIGHTS = ""
+        DATASETS = ("nhanes", "superconductivity", "wine_quality_red", "elevators_ssdkl")
+        OUT = WORK / f"tahap9_rankup_distill_{{OPERATOR}}_label{{PERCENT:02}}_{{RUN_ID}}"
+        SEARCH_OUT = OUT / "search"
+        FINAL_OUT = OUT / "final"
+        SEARCH_OUT.mkdir(parents=True, exist_ok=True)
+        FINAL_OUT.mkdir(parents=True, exist_ok=True)
+        os.environ.update(TABPFN_NO_BROWSER="1", TABPFN_DISABLE_TELEMETRY="1")
+        """).strip().splitlines(keepends=True)
+
+        runner = dedent("""
+        import base64
+        import io
+        import shutil
+        from zipfile import ZipFile
+
+        UPSTREAM = "7ed6d267783d9dc8f99ae8188b126d125bf3ab79"
+        PROVENANCE = OUT / "provenance"
+        SOURCE = PROVENANCE / "rankup_official"
+        LOG = OUT / "console.log"
+
+        def run_logged(command):
+            with LOG.open("a", buffering=1) as log:
+                log.write(f"\\n> {' '.join(map(str, command))}\\n")
+                with subprocess.Popen(command, cwd=WORK, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                                      text=True, errors="replace", bufsize=1) as proc:
+                    for line in proc.stdout:
+                        print(line, end="", flush=True)
+                        log.write(line)
+                if proc.returncode:
+                    raise subprocess.CalledProcessError(proc.returncode, command)
+
+        archive = WORK / f"hasil_{OUT.name}.zip"
+        try:
+            with ZipFile(io.BytesIO(base64.b64decode(OFFICIAL_ZIP_B64))) as official_zip:
+                official_zip.extractall(SOURCE)
+            (PROVENANCE / "upstream_commit.txt").write_text(UPSTREAM + "\\n")
+            for name in ("rankup_paper_tabpfn.py", "stage8_common.py", "tabpfn_konteks.py"):
+                shutil.copy2(WORK / name, PROVENANCE / name)
+            run_logged([sys.executable, "-m", "pip", "install", "tabpfn==10.2.0"])
+            with (PROVENANCE / "pip-freeze.txt").open("w") as freeze:
+                subprocess.run([sys.executable, "-m", "pip", "freeze"], stdout=freeze, check=True, cwd=WORK)
+            run_logged([sys.executable, "-c", "import torch; assert torch.cuda.is_available(), 'Enable GPU in Kaggle'"])
+
+            common = [sys.executable, "-u", str(WORK / "rankup_paper_tabpfn.py"),
+                      "--upstream", str(SOURCE), "--raw", RAW_DIR, "--dataset", *DATASETS,
+                      "--method", "rankup_distill", "--latent-op", OPERATOR,
+                      "--distill-weight", str(DISTILL_WEIGHT), "--percent", str(PERCENT),
+                      "--chunk", str(QUERY_CHUNK), "--context", str(TRAIN_CONTEXT),
+                      "--parallel-gpus", str(PARALLEL_GPUS)]
+            search_command = [*common, "--out", str(SEARCH_OUT), "--noise-grid", "--seed", "42",
+                              "--steps", str(SEARCH_STEPS)]
+            run_logged(search_command)
+
+            grid_results = SEARCH_OUT / "validation_grid.csv"
+            if not grid_results.is_file():
+                raise FileNotFoundError(f"Grid validation tidak ditemukan: {grid_results}")
+            final_command = [*common, "--out", str(FINAL_OUT), "--grid-results", str(grid_results),
+                             "--seed", *FINAL_SEEDS, "--steps", str(FINAL_STEPS)]
+            if SAVE_CHECKPOINTS:
+                final_command += ["--save-checkpoints"]
+            run_logged(final_command)
+        finally:
+            shutil.make_archive(str(archive.with_suffix("")), "zip", root_dir=OUT)
+            print(f"ZIP gabungan search + final (termasuk hasil parsial bila gagal): {archive}", flush=True)
+        """).strip().splitlines(keepends=True)
+        book["cells"][-1]["source"] = runner
+        path = all_in_one / f"kaggle_rankup_distill_{operator}_all_label{percent:02}.ipynb"
+        path.write_text(json.dumps(book, ensure_ascii=False, indent=1) + "\n")
+
+guide = all_in_one / "README.md"
+guide.write_text(dedent("""
+# RankUp-distill 10% dan 30% · satu kali run per notebook
+
+Setiap notebook menjalankan **search weak/strong lalu training akhir tiga seed
+secara otomatis**. Tidak perlu mengganti mode atau memasang CSV grid secara
+manual. Satu notebook menangani satu operator dan empat dataset.
+
+## Pembagian akun
+
+| Gelombang | Akun 1 | Akun 2 | Akun 3 | Akun 4 |
+|---|---|---|---|---|
+| 1 | Gaussian | Zero-out | SCARF | TabCutMix |
+| 2 | Dropout | Angular | TabCutMix Plus | Range-limited |
+
+Jalankan semua notebook label 10% terlebih dahulu, lalu yang label 30%. Tiap
+notebook mencari 20 pasangan per dataset pada seed 42 dan 512 langkah, kemudian
+melatih pasangan terpilih dengan seed 42, 123, 456 dan 3.072 langkah.
+
+Tambahkan dataset Kaggle dari
+[`tahap9_kaggle_4_dataset.zip`](../rankup_distill/tahap9_kaggle_4_dataset.zip)
+sebagai input dan aktifkan GPU T4 x2 serta Internet. Setiap notebook menghasilkan
+satu ZIP gabungan di `/kaggle/working` yang berisi grid validation dan hasil
+training akhir.
+""").strip() + "\n")
+
+all_in_one_zip = HERE.parent / "notebook" / "rankup_distill_10_30.zip"
+with ZipFile(all_in_one_zip, "w", compression=ZIP_DEFLATED) as archive:
+    for path in sorted(all_in_one.iterdir()):
+        archive.write(path, path.relative_to(all_in_one.parent))

@@ -7,4 +7,5 @@
 
 # Paket notebook siap unggah dan salinan dataset yang dipakai notebook.
 !/notebook/rankup_distill_notebooks.zip
+!/notebook/rankup_distill_10_30.zip
 !/notebook/rankup_distill/tahap9_kaggle_4_dataset.zip

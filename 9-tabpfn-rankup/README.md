@@ -22,7 +22,7 @@ Untuk tiap persentase, cari pasangan weak/strong terbaik dari validation, lalu k
 | 1 | Gaussian | Zero-out | SCARF | TabCutMix |
 | 2 | Dropout | Angular | TabCutMix Plus | Range-limited |
 
-Setiap akun menangani satu augmentasi untuk **keempat dataset** pada persentase yang sedang dikerjakan. Selesaikan 1% sebelum pindah ke 10%, lalu 30%. Notebook siap unggah: [panduan dan pembagian akun](notebook/rankup_distill/README.md) · [ZIP delapan notebook](notebook/rankup_distill_notebooks.zip). Grid Gaussian lama tanpa distilasi tetap menjadi pembanding; sekarang ada grid `rankup_distill` Gaussian 1% yang parsial. Run grid lama memerlukan **5 jam 13 menit 27 detik** di T4 x2; distilasi menambah biaya menghitung target teacher, jadi ukur ulang dengan smoke run.
+Setiap akun menangani satu augmentasi untuk **keempat dataset** pada persentase yang sedang dikerjakan. Selesaikan 1% sebelum pindah ke 10%, lalu 30%. Notebook siap unggah: [panduan dan pembagian akun](notebook/rankup_distill/README.md) · [ZIP delapan notebook umum](notebook/rankup_distill_notebooks.zip) · [ZIP notebook 10% dan 30%: satu run otomatis](notebook/rankup_distill_10_30.zip). Grid Gaussian lama tanpa distilasi tetap menjadi pembanding; sekarang ada grid `rankup_distill` Gaussian 1% yang parsial. Run grid lama memerlukan **5 jam 13 menit 27 detik** di T4 x2; distilasi menambah biaya menghitung target teacher, jadi ukur ulang dengan smoke run.
 
 ### Status output saat ini
 

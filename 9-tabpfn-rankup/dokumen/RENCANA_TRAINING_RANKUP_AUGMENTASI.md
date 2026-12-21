@@ -28,11 +28,11 @@ Status di bawah membedakan kode augmentasi di eksperimen terdahulu dari implemen
 
 | Tahap kerja | Rencana | Status sekarang |
 |---|---|---|
-| Pencarian weak/strong | Per persentase: gelombang operator di empat akun, setiap operator mencakup 4 dataset | 🟡 Delapan run Kaggle selesai pada 1%. Pencarian 10%/30% belum dimulai |
+| Pencarian weak/strong | Per persentase: gelombang operator di empat akun, setiap operator mencakup 4 dataset | 🟡 Delapan run Kaggle selesai pada 1%. Notebook 10%/30% satu-run sudah siap; run belum dimulai |
 | Training akhir | Parameter terpilih, tiga seed (42, 123, 456), per persentase | ⬜ Belum dimulai |
 | Evaluasi test akhir | Setelah parameter dan checkpoint dipilih dari validation | ⬜ Belum ada dalam grid saat ini |
 
-Status run Kaggle dipisahkan dari cakupan hasilnya. Delapan run yang tercantum selesai pada 1% dan seed 42. Semua memakai 20 pasangan per dataset; angka di bawah menghitung baris yang punya skor validation. Pencarian 10%/30% dan training akhir tiga seed belum dijalankan.
+Status run Kaggle dipisahkan dari cakupan hasilnya. Delapan run yang tercantum selesai pada 1% dan seed 42. Semua memakai 20 pasangan per dataset; angka di bawah menghitung baris yang punya skor validation. Notebook 10%/30% sudah disiapkan untuk mengerjakan pencarian dan training tiga seed otomatis; notebook tersebut belum dijalankan.
 
 ### Berkas hasil yang sudah diperiksa
 
