@@ -18,7 +18,7 @@ Status di bawah membedakan kode augmentasi di eksperimen terdahulu dari implemen
 | Augmentasi latent | Ada kode pada eksperimen sebelumnya | Implementasi di runner tahap 9 | Hasil tahap 9 |
 |---|---:|---:|---:|
 | Gaussian | ✅ Tahap 5 dan 7 | ✅ Grid dengan `rankup_distill` | ✅ Run Kaggle selesai; 1%: 70/80 skor valid |
-| Zero-out | ✅ Tahap 5 dan 7 | ✅ | ⬜ Belum dijalankan |
+| Zero-out | ✅ Tahap 5 dan 7 | ✅ | ✅ Run Kaggle selesai; 1%: 57/80 skor valid |
 | SCARF | ✅ Tahap 5 dan 7 | ✅ | ✅ Run Kaggle selesai; 1%: 73/80 skor valid |
 | TabCutMix | ✅ Tahap 5 dan 7 | ✅ | ✅ Run Kaggle selesai; 1%: 74/80 skor valid |
 | Dropout | ✅ Tahap 5 dan 7 | ✅ | ✅ Run Kaggle selesai; 1%: 62/80 skor valid |
@@ -28,11 +28,11 @@ Status di bawah membedakan kode augmentasi di eksperimen terdahulu dari implemen
 
 | Tahap kerja | Rencana | Status sekarang |
 |---|---|---|
-| Pencarian weak/strong | Per persentase: gelombang operator di empat akun, setiap operator mencakup 4 dataset | 🟡 Tujuh run Kaggle selesai pada 1%; Zero-out belum dijalankan. Pencarian 10%/30% belum dimulai |
+| Pencarian weak/strong | Per persentase: gelombang operator di empat akun, setiap operator mencakup 4 dataset | 🟡 Delapan run Kaggle selesai pada 1%. Pencarian 10%/30% belum dimulai |
 | Training akhir | Parameter terpilih, tiga seed (42, 123, 456), per persentase | ⬜ Belum dimulai |
 | Evaluasi test akhir | Setelah parameter dan checkpoint dipilih dari validation | ⬜ Belum ada dalam grid saat ini |
 
-Status run Kaggle dipisahkan dari cakupan hasilnya. Tujuh run yang tercantum selesai pada 1% dan seed 42. Semua memakai 20 pasangan per dataset; angka di bawah menghitung baris yang punya skor validation. Zero-out, pencarian 10%/30%, dan training akhir tiga seed belum dijalankan.
+Status run Kaggle dipisahkan dari cakupan hasilnya. Delapan run yang tercantum selesai pada 1% dan seed 42. Semua memakai 20 pasangan per dataset; angka di bawah menghitung baris yang punya skor validation. Pencarian 10%/30% dan training akhir tiga seed belum dijalankan.
 
 ### Berkas hasil yang sudah diperiksa
 
@@ -45,7 +45,7 @@ Status run Kaggle dipisahkan dari cakupan hasilnya. Tujuh run yang tercantum sel
 | SCARF | [`hasil_tahap9_search_scarf_label01_v1.zip`](../output/hasil_tahap9_search_scarf_label01_v1.zip) | 73/80 | ✅ Selesai |
 | TabCutMix | [`hasil_tahap9_search_tabcutmix_label01_v1.zip`](../output/hasil_tahap9_search_tabcutmix_label01_v1.zip) | 74/80 | ✅ Selesai |
 | TabCutMix Plus | [`hasil_tahap9_search_tabcutmix_plus_label01_v1.zip`](../output/hasil_tahap9_search_tabcutmix_plus_label01_v1.zip) | 71/80 | ✅ Selesai |
-| Zero-out | — | — | ⬜ Belum dijalankan |
+| Zero-out | [`hasil_tahap9_search_zero_out_label01_v1.zip`](../output/hasil_tahap9_search_zero_out_label01_v1.zip) | 57/80 | ✅ Selesai |
 
 Ada dua arsip lama yang tidak dihitung sebagai hasil rencana saat ini: grid Gaussian 1% berisi 80/80 pasangan tetapi memakai RankUp tanpa distilasi; arsip Optuna lama mencatat pencarian Gaussian dan belum menyediakan hasil training akhir tiga seed/test.
 
@@ -100,7 +100,7 @@ Untuk setiap kombinasi **dataset × persentase label × augmentasi latent**, car
 - Pilih pasangan dengan metrik utama validasi: QWK terkalibrasi untuk dataset ordinal dan MSE untuk dataset regresi.
 - Simpan konfigurasi terbaik per dataset, persentase label, dan augmentasi.
 
-Pencarian nilai dilakukan terpisah untuk 1%, 10%, dan 30%, karena kekuatan augmentasi terbaik dapat berubah saat jumlah label berubah. Grid Gaussian lama menjadi pilot untuk RankUp tanpa distilasi. Pencarian `rankup_distill` 1% sudah berjalan untuk tujuh operator; Zero-out belum dimulai.
+Pencarian nilai dilakukan terpisah untuk 1%, 10%, dan 30%, karena kekuatan augmentasi terbaik dapat berubah saat jumlah label berubah. Grid Gaussian lama menjadi pilot untuk RankUp tanpa distilasi. Pencarian `rankup_distill` 1% sudah berjalan untuk semua delapan operator.
 
 ## Tahap 2 — training akhir tiga seed
 
@@ -137,4 +137,4 @@ Nama setiap run perlu memuat dataset, persentase label, augmentasi, seed, serta 
 
 Hasil grid weak/strong memilih kandidat berdasarkan validation, sehingga hasil validation terbaik bersifat selektif. Perbandingan akhir antaroperator didasarkan pada test dari training tiga seed dengan parameter yang sudah dikunci. Rencana ini membandingkan operator augmentasi latent di dalam RankUp-distilasi; karena tidak ada run tanpa augmentasi, eksperimen ini tidak mengukur besarnya manfaat augmentasi terhadap RankUp-distilasi biasa.
 
-Hasil pencarian `rankup_distill` yang tersedia saat ini mencakup tujuh operator pada 1% dan seed 42, masing-masing dengan 20 pasangan per dataset. Zero-out dan persentase 10%/30% belum dijalankan. Grid Gaussian lama tanpa distilasi dapat dipakai sebagai pembanding, tetapi tidak menggantikan hasil rencana ini.
+Hasil pencarian `rankup_distill` yang tersedia saat ini mencakup semua delapan operator pada 1% dan seed 42, masing-masing dengan 20 pasangan per dataset. Persentase 10%/30% belum dijalankan. Grid Gaussian lama tanpa distilasi dapat dipakai sebagai pembanding, tetapi tidak menggantikan hasil rencana ini.

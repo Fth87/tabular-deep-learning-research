@@ -35,11 +35,11 @@ Setiap akun menangani satu augmentasi untuk **keempat dataset** pada persentase 
 | SCARF | 73/80 skor validation | ✅ Selesai |
 | TabCutMix | 74/80 skor validation | ✅ Selesai |
 | TabCutMix Plus | 71/80 skor validation | ✅ Selesai |
-| Zero-out | Belum ada hasil | ⬜ Belum dijalankan |
+| Zero-out | 57/80 skor validation | ✅ Selesai |
 
-Run Kaggle untuk tujuh operator sudah selesai pada 1% dan seed 42; setiap grid memuat 20 pasangan per dataset. Zero-out belum dijalankan. Pencarian 10%/30% dan training akhir tiga seed belum dimulai. Grid Gaussian lama 80/80 memakai RankUp tanpa distilasi, jadi tidak dihitung untuk rencana ini. [Rincian ZIP dan status per operator](dokumen/RENCANA_TRAINING_RANKUP_AUGMENTASI.md#berkas-hasil-yang-sudah-diperiksa).
+Run Kaggle untuk semua delapan operator sudah selesai pada 1% dan seed 42; setiap grid memuat 20 pasangan per dataset. Pencarian 10%/30% dan training akhir tiga seed belum dimulai. Grid Gaussian lama 80/80 memakai RankUp tanpa distilasi, jadi tidak dihitung untuk rencana ini. [Rincian ZIP dan status per operator](dokumen/RENCANA_TRAINING_RANKUP_AUGMENTASI.md#berkas-hasil-yang-sudah-diperiksa).
 
-Lihat [rencana rinci, tabel status implementasi, dan hasil yang tersedia](dokumen/RENCANA_TRAINING_RANKUP_AUGMENTASI.md). Runner dan notebook mendukung pencarian delapan operator dengan `rankup_distill`; hasil 1% tersedia untuk tujuh operator.
+Lihat [rencana rinci, tabel status implementasi, dan hasil yang tersedia](dokumen/RENCANA_TRAINING_RANKUP_AUGMENTASI.md). Runner dan notebook mendukung pencarian delapan operator dengan `rankup_distill`; hasil 1% tersedia untuk semua operator.
 
 ## Riset dataset pembanding
 
